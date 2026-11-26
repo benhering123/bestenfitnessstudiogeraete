@@ -1,0 +1,176 @@
+{
+  "language": "de",
+  "profile": "article",
+  "words": 1782,
+  "sentences": 158,
+  "paragraphs": 35,
+  "checks": [
+    {
+      "check": "reading level",
+      "pass": true,
+      "detail": "Wiener Sachtextformel 6.3, cap 9, rewrite above 11",
+      "hard": true
+    },
+    {
+      "check": "sentence length",
+      "pass": true,
+      "detail": "longest 25 words, cap 25, 0 over",
+      "hard": true
+    },
+    {
+      "check": "length variety",
+      "pass": true,
+      "detail": "standard deviation 4.6, mean 11.3, longest 25",
+      "hard": false
+    },
+    {
+      "check": "no metronome",
+      "pass": true,
+      "detail": "7 runs of three near-identical sentence lengths, budget 19",
+      "hard": false
+    },
+    {
+      "check": "banned fillers",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned words",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned phrases",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "banned structures",
+      "pass": true,
+      "detail": "0 hits",
+      "hard": true
+    },
+    {
+      "check": "no em dash",
+      "pass": true,
+      "detail": "0 em dashes, 0 en dashes",
+      "hard": true
+    },
+    {
+      "check": "no landing sentence",
+      "pass": true,
+      "detail": "0 paragraphs end on 4 words or fewer",
+      "hard": true
+    },
+    {
+      "check": "fragment budget",
+      "pass": true,
+      "detail": "3 fragments, budget 4",
+      "hard": true
+    },
+    {
+      "check": "no rule of three",
+      "pass": false,
+      "detail": "6 three-item lists",
+      "hard": true
+    },
+    {
+      "check": "active voice",
+      "pass": true,
+      "detail": "0 passive sentences, 0% of the text",
+      "hard": true
+    },
+    {
+      "check": "wh- openers",
+      "pass": true,
+      "detail": "0 sentences open on a wh- word, 0%",
+      "hard": true
+    },
+    {
+      "check": "nominalisation",
+      "pass": true,
+      "detail": "1.9 per 100 words, cap 2.0",
+      "hard": false
+    },
+    {
+      "check": "noun stacks",
+      "pass": true,
+      "detail": "0 runs of 3+ stacked nouns",
+      "hard": false
+    },
+    {
+      "check": "formatting",
+      "pass": true,
+      "detail": "0 curly quotes, 0 emoji or symbols",
+      "hard": false
+    },
+    {
+      "check": "sentence case headings",
+      "pass": false,
+      "detail": "7 of 26 headings use title case",
+      "hard": false
+    }
+  ],
+  "hits": {
+    "long_sentences": [],
+    "fillers": [],
+    "words": [],
+    "phrases": [],
+    "structures": [],
+    "landing_sentences": [],
+    "fragments": [
+      "Stand 26.",
+      "Telju baut seit 1985 Fitnessgeräte.",
+      "in Moerdijk, Niederlande."
+    ],
+    "rule_of_three": [
+      "Seit 2025 liefert sie auch nach Deutschland, Österreich und in die Schweiz.",
+      "Für die Cardiozone liefern wir Laufbänder, Ergometer, Crosstrainer, Rudergeräte und Treppe",
+      "Boden, Wände, Akustik, Licht und Elektrik, Theke, Spinde und Umkleiden bauen wir selbst.",
+      "Die meisten liegen in Deutschland, Österreich, den Niederlanden oder Belgien.",
+      "Das Team von Telju Fitness spricht Deutsch, Niederländisch, Englisch und Spanisch.",
+      "Die Schritte sind Erstgespräch, 3D-Planung, Angebot, Bestellung mit Produktion und schließ"
+    ],
+    "passive": [],
+    "wh_openers": [],
+    "nominalisations": [
+      "auftragsbestätigung",
+      "beleuchtung",
+      "bestellung",
+      "bonitätsprüfung",
+      "eröffnung",
+      "genehmigung",
+      "grundausstattung",
+      "kraftübertragung",
+      "lieferung",
+      "lüftung",
+      "nutzungsänderung",
+      "planung",
+      "verpackung",
+      "zahlung"
+    ],
+    "noun_stacks": [],
+    "title_case_headings": [
+      "Was Telju Fitness macht",
+      "Heavy Lifters Line",
+      "Was Telju Fitness unterscheidet",
+      "Wer Telju Fitness nutzt",
+      "Das Team hinter Telju Fitness",
+      "So arbeitet Telju Fitness",
+      "Bietet Telju Fitness Leasing an?"
+    ]
+  },
+  "readability": {
+    "metric": "Wiener Sachtextformel",
+    "value": 6.3,
+    "direction": "lower"
+  },
+  "mean_sentence": 11.3,
+  "sd_sentence": 4.6,
+  "longest_sentence": 25,
+  "hard_failures": 1,
+  "pass": false
+}

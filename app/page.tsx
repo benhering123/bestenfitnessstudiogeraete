@@ -100,7 +100,7 @@ export default function Home() {
       <section className="lead">
         <div className="lead__text">
           <h1>Welche Geräte braucht Ihr Fitnessstudio?</h1>
-          <Byline author="[Autorenname folgt]" date="2026-11-25" />
+          <Byline author="Damian Stal" date="2026-11-25" />
           <div className="lead__intro">
             <p>
               Sie richten ein neues Studio ein oder bauen ein bestehendes um. Dieses Handbuch geht die

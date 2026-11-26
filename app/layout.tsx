@@ -100,6 +100,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                   <Link href={item.href}>{item.label}</Link>
                 </li>
               ))}
+              <li>
+                <Link href="/autor/damian-stal">Verfasser: Damian Stal</Link>
+              </li>
             </ul>
           </div>
         </footer>

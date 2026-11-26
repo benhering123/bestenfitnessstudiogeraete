@@ -1,0 +1,33 @@
+
+  DE  |  article  |  1782 words, 158 sentences, 35 paragraphs
+  Wiener Sachtextformel: 6.3
+  sentences: mean 11.3, spread 4.6, longest 25
+
+  pass  reading level           Wiener Sachtextformel 6.3, cap 9, rewrite above 11
+  pass  sentence length         longest 25 words, cap 25, 0 over
+  pass  length variety          standard deviation 4.6, mean 11.3, longest 25
+  pass  no metronome            7 runs of three near-identical sentence lengths, budget 19
+  pass  banned fillers          0 hits
+  pass  banned words            0 hits
+  pass  banned phrases          0 hits
+  pass  banned structures       0 hits
+  pass  no em dash              0 em dashes, 0 en dashes
+  pass  no landing sentence     0 paragraphs end on 4 words or fewer
+  pass  fragment budget         3 fragments, budget 4
+  FAIL  no rule of three        6 three-item lists
+  pass  active voice            0 passive sentences, 0% of the text
+  pass  wh- openers             0 sentences open on a wh- word, 0%
+  pass  nominalisation          1.9 per 100 words, cap 2.0
+  pass  noun stacks             0 runs of 3+ stacked nouns
+  pass  formatting              0 curly quotes, 0 emoji or symbols
+  note  sentence case headings  7 of 26 headings use title case
+
+    rule of three: Seit 2025 liefert sie auch nach Deutschland, Österreich und in die Schweiz.
+    rule of three: Für die Cardiozone liefern wir Laufbänder, Ergometer, Crosstrainer, Rudergeräte und Treppe
+    rule of three: Boden, Wände, Akustik, Licht und Elektrik, Theke, Spinde und Umkleiden bauen wir selbst.
+    rule of three: Die meisten liegen in Deutschland, Österreich, den Niederlanden oder Belgien.
+    rule of three: Das Team von Telju Fitness spricht Deutsch, Niederländisch, Englisch und Spanisch.
+    rule of three: Die Schritte sind Erstgespräch, 3D-Planung, Angebot, Bestellung mit Produktion und schließ
+
+  FAIL, 1 hard failures
+

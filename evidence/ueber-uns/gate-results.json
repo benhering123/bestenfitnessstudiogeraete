@@ -1,0 +1,318 @@
+{
+  "page": "/ueber-uns",
+  "method": "Two-layer H2 method, 7-check Layer-1 gate (self_contained, answer_first, word_budget, entity_consistency, type_match, no_context_dependency, attribution_ready). Layer 1 = first paragraph under each H2. Budgets are ceilings.",
+  "note": "Attempt 1 gated the first draft of every Layer 1. \"So arbeitet Telju Fitness\" failed answer_first and attribution_ready (sentence 1 did not name Telju Fitness); recomposed once, passed on attempt 2. No escalation needed. Final = text as filed in content/ueber-uns.mdx.",
+  "attempt_1": {
+    "page": "/ueber-uns",
+    "gated": "2026-11-26",
+    "sections": [
+      {
+        "section": "Was Telju Fitness macht",
+        "type": "definitional",
+        "target_query": "Was macht Telju Fitness",
+        "words": 92,
+        "budget": 120,
+        "first_sentence": "Telju Fitness baut Studiogeräte in eigenen Werken in Spanien und richtet damit neue Studios bis zur Übergabe ein.",
+        "checks": {
+          "self_contained": true,
+          "answer_first": true,
+          "word_budget": true,
+          "entity_consistency": true,
+          "type_match": true,
+          "no_context_dependency": true,
+          "attribution_ready": true
+        },
+        "score": 100,
+        "passed": true,
+        "failures": [],
+        "attempt": 1
+      },
+      {
+        "section": "Was Telju Fitness unterscheidet",
+        "type": "factual",
+        "target_query": "Was unterscheidet Telju Fitness",
+        "words": 126,
+        "budget": 150,
+        "first_sentence": "Telju Fitness baut seine Studiogeräte in zwei eigenen Werken in Spanien und verkauft sie direkt, ohne Händler dazwischen.",
+        "checks": {
+          "self_contained": true,
+          "answer_first": true,
+          "word_budget": true,
+          "entity_consistency": true,
+          "type_match": true,
+          "no_context_dependency": true,
+          "attribution_ready": true
+        },
+        "score": 100,
+        "passed": true,
+        "failures": [],
+        "attempt": 1
+      },
+      {
+        "section": "Wer Telju Fitness nutzt",
+        "type": "definitional",
+        "target_query": "Wer nutzt Telju Fitness",
+        "words": 46,
+        "budget": 150,
+        "first_sentence": "Telju Fitness verkauft an Unternehmen, die ein gewerbliches Studio eröffnen oder neu einrichten.",
+        "checks": {
+          "self_contained": true,
+          "answer_first": true,
+          "word_budget": true,
+          "entity_consistency": true,
+          "type_match": true,
+          "no_context_dependency": true,
+          "attribution_ready": true
+        },
+        "score": 100,
+        "passed": true,
+        "failures": [],
+        "attempt": 1
+      },
+      {
+        "section": "Das Team hinter Telju Fitness",
+        "type": "factual",
+        "target_query": "Wer steht hinter Telju Fitness",
+        "words": 108,
+        "budget": 150,
+        "first_sentence": "Seit 2023 führen Damian Stal und Jan Willem van der Klis die Telju Fitness BeNeLux B.V., Havenkant 2, 4781 AA Moerdijk, Niederlande.",
+        "checks": {
+          "self_contained": true,
+          "answer_first": true,
+          "word_budget": true,
+          "entity_consistency": true,
+          "type_match": true,
+          "no_context_dependency": true,
+          "attribution_ready": true
+        },
+        "score": 100,
+        "passed": true,
+        "failures": [],
+        "attempt": 1
+      },
+      {
+        "section": "So arbeitet Telju Fitness",
+        "type": "procedural",
+        "target_query": "Wie arbeitet Telju Fitness",
+        "words": 39,
+        "budget": 150,
+        "first_sentence": "Vom ersten Gespräch bis zur Übergabe Ihres Studios gehen wir mit Ihnen fünf Schritte, mit einem festen Ansprechpartner für das ganze Projekt.",
+        "checks": {
+          "self_contained": true,
+          "answer_first": false,
+          "word_budget": true,
+          "entity_consistency": true,
+          "type_match": true,
+          "no_context_dependency": true,
+          "attribution_ready": false
+        },
+        "score": 71,
+        "passed": false,
+        "failures": [
+          "sentence 1 lacks ['Telju Fitness', 'fünf Schritten']: 'Vom ersten Gespräch bis zur Übergabe Ihres Studios gehen wir mit Ihnen fünf Schritte, mit einem festen Ansprechpartner für das ganze Projekt.'",
+          "sentence 1 cannot be matched to the target query"
+        ],
+        "attempt": 1
+      },
+      {
+        "section": "Fakten auf einen Blick",
+        "type": "factual",
+        "target_query": "Fakten Telju Fitness",
+        "words": 12,
+        "budget": 60,
+        "first_sentence": "Die Tabelle zeigt die Zahlen zu Telju Fitness, Stand 26.",
+        "checks": {
+          "self_contained": true,
+          "answer_first": true,
+          "word_budget": true,
+          "entity_consistency": true,
+          "type_match": true,
+          "no_context_dependency": true,
+          "attribution_ready": true
+        },
+        "score": 100,
+        "passed": true,
+        "failures": [],
+        "attempt": 1
+      }
+    ],
+    "primary_satisfaction_block": {
+      "answers_primary_query_le_120": true,
+      "scope_in_first_200_words": true,
+      "no_meta_intro": true
+    },
+    "locked_entity_counts": {
+      "Telju Fitness": 29,
+      "Telju Fitness BeNeLux B.V.": 5,
+      "SHOCK": 5,
+      "Heavy Lifters Line": 5,
+      "PEAK": 4,
+      "3D-Planung": 4,
+      "Damian Stal": 5,
+      "Jan Willem van der Klis": 3,
+      "Juan José López Nombela": 2,
+      "Ben Heringhaus": 2,
+      "Alcabón": 6,
+      "Torrijos": 4,
+      "90 Arbeitstage": 4,
+      "Pillars of Strength": 1
+    },
+    "entity_sweep_wrong_spellings": [],
+    "all_passed": false
+  },
+  "final": {
+    "page": "/ueber-uns",
+    "gated": "2026-11-26",
+    "sections": [
+      {
+        "section": "Was Telju Fitness macht",
+        "type": "definitional",
+        "target_query": "Was macht Telju Fitness",
+        "words": 95,
+        "budget": 120,
+        "first_sentence": "Telju Fitness baut Kraftgeräte in zwei eigenen Werken in Spanien und richtet mit ihnen und passenden Cardiogeräten neue Fitnessstudios bis zur Übergabe ein.",
+        "checks": {
+          "self_contained": true,
+          "answer_first": true,
+          "word_budget": true,
+          "entity_consistency": true,
+          "type_match": true,
+          "no_context_dependency": true,
+          "attribution_ready": true
+        },
+        "score": 100,
+        "passed": true,
+        "failures": [],
+        "attempt": 1
+      },
+      {
+        "section": "Was Telju Fitness unterscheidet",
+        "type": "factual",
+        "target_query": "Was unterscheidet Telju Fitness",
+        "words": 113,
+        "budget": 150,
+        "first_sentence": "Telju Fitness baut seine Kraftgeräte in zwei eigenen Werken in Spanien und verkauft sie direkt an das Studio, ohne Händler.",
+        "checks": {
+          "self_contained": true,
+          "answer_first": true,
+          "word_budget": true,
+          "entity_consistency": true,
+          "type_match": true,
+          "no_context_dependency": true,
+          "attribution_ready": true
+        },
+        "score": 100,
+        "passed": true,
+        "failures": [],
+        "attempt": 1
+      },
+      {
+        "section": "Wer Telju Fitness nutzt",
+        "type": "definitional",
+        "target_query": "Wer nutzt Telju Fitness",
+        "words": 55,
+        "budget": 150,
+        "first_sentence": "Telju Fitness verkauft an Unternehmen, die ein gewerbliches Fitnessstudio neu eröffnen oder neu einrichten.",
+        "checks": {
+          "self_contained": true,
+          "answer_first": true,
+          "word_budget": true,
+          "entity_consistency": true,
+          "type_match": true,
+          "no_context_dependency": true,
+          "attribution_ready": true
+        },
+        "score": 100,
+        "passed": true,
+        "failures": [],
+        "attempt": 1
+      },
+      {
+        "section": "Das Team hinter Telju Fitness",
+        "type": "factual",
+        "target_query": "Wer steht hinter Telju Fitness",
+        "words": 95,
+        "budget": 150,
+        "first_sentence": "Damian Stal und Jan Willem van der Klis führen seit 2023 die Telju Fitness BeNeLux B.V. in Moerdijk, Niederlande.",
+        "checks": {
+          "self_contained": true,
+          "answer_first": true,
+          "word_budget": true,
+          "entity_consistency": true,
+          "type_match": true,
+          "no_context_dependency": true,
+          "attribution_ready": true
+        },
+        "score": 100,
+        "passed": true,
+        "failures": [],
+        "attempt": 1
+      },
+      {
+        "section": "So arbeitet Telju Fitness",
+        "type": "procedural",
+        "target_query": "Wie arbeitet Telju Fitness",
+        "words": 79,
+        "budget": 150,
+        "first_sentence": "Telju Fitness führt ein Studioprojekt in fünf Schritten vom ersten Gespräch bis zur Übergabe, mit einem festen Ansprechpartner für das ganze Projekt.",
+        "checks": {
+          "self_contained": true,
+          "answer_first": true,
+          "word_budget": true,
+          "entity_consistency": true,
+          "type_match": true,
+          "no_context_dependency": true,
+          "attribution_ready": true
+        },
+        "score": 100,
+        "passed": true,
+        "failures": [],
+        "attempt": 2
+      },
+      {
+        "section": "Fakten auf einen Blick",
+        "type": "factual",
+        "target_query": "Fakten Telju Fitness",
+        "words": 21,
+        "budget": 60,
+        "first_sentence": "Die Übersicht fasst die Angaben zu Telju Fitness zusammen.",
+        "checks": {
+          "self_contained": true,
+          "answer_first": true,
+          "word_budget": true,
+          "entity_consistency": true,
+          "type_match": true,
+          "no_context_dependency": true,
+          "attribution_ready": true
+        },
+        "score": 100,
+        "passed": true,
+        "failures": [],
+        "attempt": 1
+      }
+    ],
+    "primary_satisfaction_block": {
+      "answers_primary_query_le_120": true,
+      "scope_in_first_200_words": true,
+      "no_meta_intro": true
+    },
+    "locked_entity_counts": {
+      "Telju Fitness": 36,
+      "Telju Fitness BeNeLux B.V.": 5,
+      "SHOCK": 5,
+      "Heavy Lifters Line": 5,
+      "PEAK": 4,
+      "3D-Planung": 5,
+      "Damian Stal": 3,
+      "Jan Willem van der Klis": 3,
+      "Juan José López Nombela": 2,
+      "Ben Heringhaus": 2,
+      "Alcabón": 5,
+      "Torrijos": 3,
+      "90 Arbeitstage": 5,
+      "Pillars of Strength": 1
+    },
+    "entity_sweep_wrong_spellings": [],
+    "all_passed": true
+  }
+}
