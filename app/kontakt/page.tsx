@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Byline } from "../byline";
 import ContactForm from "@/components/ContactForm";
+import { breadcrumbSchema, jsonLd, organizationSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
   title: "Kontakt: Studioplanung besprechen",
@@ -122,6 +123,7 @@ const sheetCss = `
 export default function KontaktPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(breadcrumbSchema([{ name: "Startseite", path: "/" }, { name: "Kontakt", path: "/kontakt" }])) }} />
       <style>{sheetCss}</style>
       <h1>Sprechen wir über Ihre Studioplanung</h1>
       <Byline author="Redaktion" date="2026-11-26" />

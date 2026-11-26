@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Byline } from "./byline";
+import { breadcrumbSchema, jsonLd, organizationSchema } from "@/lib/schema";
 
 const REGISTER = [
   { sheet: "A-01", title: "Geräteliste für ein neues Studio", scope: "Welche Geräte jede Zone braucht." },
@@ -98,6 +99,7 @@ function FloorPlan() {
 export default function Home() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(organizationSchema()) }} />
       <section className="lead">
         <div className="lead__text">
           <h1>Welche Geräte braucht Ihr Fitnessstudio?</h1>
