@@ -1,0 +1,186 @@
+{
+  "$schema": "./schema.json",
+  "slug": "technogym",
+  "fields": {
+    "name": {
+      "value": "Technogym",
+      "source_url": "https://www.technogym.com/de-DE/business/",
+      "checked": "2026-11-26"
+    },
+    "legal_entity": {
+      "value": "Technogym Germany GmbH, Frankfurter Straße 211 (Eingang Du-Pont-Straße), 63263 Neu-Isenburg, Deutschland; Website betrieben von Technogym S.p.A., Cesena, Italien",
+      "source_url": "https://www.technogym.com/de/contacts/",
+      "checked": "2026-11-26",
+      "note": "The contacts page spells the street 'Frankfurt Straße 211'."
+    },
+    "country_of_origin": {
+      "value": "Italien",
+      "source_url": "https://corporate.technogym.com/en/about-us/our-evolution",
+      "checked": "2026-11-26"
+    },
+    "founded": {
+      "value": "1983",
+      "source_url": "https://corporate.technogym.com/en/about-us/our-evolution",
+      "checked": "2026-11-26",
+      "note": "Founded by Nerio Alessandri in Cesena."
+    },
+    "production_locations": {
+      "value": [
+        "Cesena (Italien), Technogym Village",
+        "Malý Krtíš (Slowakei)"
+      ],
+      "source_url": [
+        "https://corporate.technogym.com/~/media/Files/T/Technogym-Corporate/reports-and-presentation/2024/annual-report-2024-en.pdf",
+        "https://www.technogym.com/de-DE/technogym-village/"
+      ],
+      "checked": "2026-11-26",
+      "note": "Annual report 2024: 'Assembly is performed at Technogym's two production facilities: at the Technogym Village in Cesena and in Malý Krtíš (Slovakia).'"
+    },
+    "sales_model": {
+      "value": "Beides: Direktvertrieb über eigenes Vertriebspersonal und Handelsvertreter, Telefon- und Onlineverkauf sowie eigene Stores; in Märkten ohne eigene Vertretung über exklusive Distributoren",
+      "source_url": "https://corporate.technogym.com/~/media/Files/T/Technogym-Corporate/reports-and-presentation/2024/annual-report-2024-en.pdf",
+      "checked": "2026-11-26",
+      "note": "Annual report 2024, section 'Channels': field sales, inside sales, retail (direct) and wholesale (indirect)."
+    },
+    "dach_office": {
+      "value": "Technogym Germany GmbH in Neu-Isenburg; Boutiquen in Hamburg, München, Wien und Zürich",
+      "source_url": [
+        "https://www.technogym.com/de/contacts/",
+        "https://www.technogym.com/de-DE/boutiques/"
+      ],
+      "checked": "2026-11-26"
+    },
+    "dach_service": {
+      "value": "Eigener technischer Service: über 1.500 zertifizierte Servicetechniker vor Ort, 300 Hotline-Mitarbeiter, technischer Support rund um die Uhr per E-Mail, Telefon und online; Serviceverträge von präventiver Wartung bis zu individuellen Vereinbarungen",
+      "source_url": "https://www.technogym.com/de-DE/technical-service/",
+      "checked": "2026-11-26",
+      "note": "Figures are global; the page does not break them down for DACH. No response times are published."
+    },
+    "product_lines_selectorised": {
+      "value": [
+        "Selection (700 und 900)",
+        "Artis",
+        "Biostrength",
+        "Cable Stations"
+      ],
+      "source_url": [
+        "https://www.technogym.com/de-DE/selection-line/",
+        "https://www.technogym.com/de-DE/business-equipment-strength/"
+      ],
+      "checked": "2026-11-26",
+      "note": "The strength page calls Artis 'selectorized Equipment'; the Selection page names 'Selectorised-Trainingsgeräte'. Biostrength and Cable Stations are listed as strength lines without naming the resistance type."
+    },
+    "product_lines_plate_loaded": {
+      "value": [
+        "Pure Strength (Plate Loaded)"
+      ],
+      "source_url": "https://www.technogym.com/de-DE/pure-strength/",
+      "checked": "2026-11-26"
+    },
+    "product_lines_cardio": {
+      "value": "Ja: Linien Artis, Excite+ und Skill, u. a. Artis Run, Skillrun, Skillrow, Artis Climb und Artis Bike",
+      "source_url": "https://www.technogym.com/de-DE/business-equipment-cardio/",
+      "checked": "2026-11-26"
+    },
+    "product_lines_free_weights": {
+      "value": "Ja: Freie Gewichte, Bänke, Racks und Rigs (Pure Strength, Benches)",
+      "source_url": [
+        "https://www.technogym.com/de-DE/business-equipment-strength/",
+        "https://www.technogym.com/de-DE/pure-strength/"
+      ],
+      "checked": "2026-11-26"
+    },
+    "max_stack_weight": {
+      "value": "250 kg (Plus-Gewichtsblock, Selection 900 Leg Press; Standard 190 kg)",
+      "source_url": "https://www.technogym.com/de-DE/product/selection-900-leg-press_MNAP.html",
+      "checked": "2026-11-26",
+      "note": "Highest value found; not every product page was checked. The DE page lists '190 kg | 418 lbs' (lbs value inconsistent with US page)."
+    },
+    "customisation": {
+      "value": "Technogym Atelier: individuelle Geräteausführungen passend zur Markenidentität; Artis in drei Farbausführungen (Diamond Black, Carbon Grey, Sand Stone). Aufpreise sind nicht angegeben.",
+      "source_url": [
+        "https://www.technogym.com/de-DE/fitness-clubs/",
+        "https://www.technogym.com/de-DE/artis-line/"
+      ],
+      "checked": "2026-11-26"
+    },
+    "frame_warranty": {
+      "value": "nicht angegeben",
+      "checked": "2026-11-26",
+      "note": "No commercial frame warranty published. Online-shop product pages (home use) state a 2-year warranty, e.g. https://www.technogym.com/de-DE/product/technogym-bike_D93TNL.html; Technogym Care extensions exclude professional use per sales conditions."
+    },
+    "lead_time": {
+      "value": "nicht angegeben",
+      "checked": "2026-11-26",
+      "note": "Commercial product pages say 'Available upon request'; no delivery time stated."
+    },
+    "planning_turnkey": {
+      "value": "Technogym Interior Design: Raumplanung mit Diagrammen und 3D-Modellen auf Basis von Fläche, Budget, Geschäftsmodell und Zielgruppe; Begleitung von der Projektplanung bis zur Inbetriebnahme; außerdem Marketing-Unterstützung und Trainerausbildung (Wellness Institute). Kosten sind nicht angegeben.",
+      "source_url": [
+        "https://www.technogym.com/de-DE/technogym-interior-design/",
+        "https://www.technogym.com/de-DE/business/",
+        "https://www.technogym.com/de-DE/business-services/"
+      ],
+      "checked": "2026-11-26",
+      "note": "Flooring, lighting or full interior fit-out are not named on these pages."
+    },
+    "financing_leasing": {
+      "value": "Ja: maßgeschneiderte Finanzierungs- und Leasinglösungen sowie individuelle Ratenzahlungen für Unternehmen, über ein internationales Netzwerk von Banken und Versicherungsanbietern",
+      "source_url": [
+        "https://www.technogym.com/de-DE/finanzierung/",
+        "https://www.technogym.com/de-DE/fitness-clubs/"
+      ],
+      "checked": "2026-11-26",
+      "note": "No rates or minimum order value published."
+    },
+    "price_publication": {
+      "value": "Keine Preise für gewerbliche Geräte veröffentlicht; Produktseiten nennen \"Available upon request\"",
+      "source_url": "https://www.technogym.com/de-DE/product/selection-900-leg-press_MNAP.html",
+      "checked": "2026-11-26",
+      "note": "Home-shop products show prices (e.g. Technogym Bike 4.500 €); left out of the value because the site covers B2B only."
+    },
+    "stark_bei": {
+      "value": [
+        "Komplettem Sortiment aus einer Hand: Steckgewicht (Selection, Artis), Plate Loaded, Racks und freie Gewichte (Pure Strength) sowie Cardio (Artis, Excite+, Skill)",
+        "Technischem Service mit über 1.500 zertifizierten Technikern vor Ort und Support rund um die Uhr, mit wählbaren Serviceverträgen",
+        "Eigener Präsenz in DACH: Technogym Germany GmbH in Neu-Isenburg und Boutiquen in Hamburg, München, Wien und Zürich",
+        "Hohen Steckgewichten: bis 250 kg Plus-Gewichtsblock an der Selection 900 Leg Press",
+        "Raumplanung mit 3D-Modellen sowie Finanzierungs- und Leasinglösungen für Unternehmen"
+      ],
+      "source_url": [
+        "https://www.technogym.com/de-DE/business-equipment-strength/",
+        "https://www.technogym.com/de-DE/pure-strength/",
+        "https://www.technogym.com/de-DE/business-equipment-cardio/",
+        "https://www.technogym.com/de-DE/technical-service/",
+        "https://www.technogym.com/de/contacts/",
+        "https://www.technogym.com/de-DE/boutiques/",
+        "https://www.technogym.com/de-DE/product/selection-900-leg-press_MNAP.html",
+        "https://www.technogym.com/de-DE/technogym-interior-design/",
+        "https://www.technogym.com/de-DE/finanzierung/"
+      ],
+      "checked": "2026-11-26"
+    },
+    "weniger_geeignet_wenn": {
+      "value": [
+        "Sie Preise für gewerbliche Geräte vorab vergleichen wollen: Technogym nennt sie auf Anfrage.",
+        "Sie eine feste Lieferzeit vor der Anfrage kennen müssen: Technogym veröffentlicht keine Lieferzeit für gewerbliche Geräte.",
+        "Sie die Rahmengarantie für gewerbliche Geräte vorab schriftlich vergleichen wollen: Technogym veröffentlicht dazu keine Angabe."
+      ],
+      "source_url": [
+        "https://www.technogym.com/de-DE/product/selection-900-leg-press_MNAP.html",
+        "https://www.technogym.com/de-DE/technical-service/"
+      ],
+      "checked": "2026-11-26",
+      "note": "Built only from what is unpublished on the cited pages; no judgement on product quality."
+    },
+    "best_fit_buyer": {
+      "value": "Beste Wahl für Betreiber, die Kraft, Cardio, Service und Finanzierung bei einem Hersteller mit eigener Niederlassung in Deutschland bündeln wollen",
+      "source_url": [
+        "https://www.technogym.com/de-DE/business/",
+        "https://www.technogym.com/de-DE/technical-service/",
+        "https://www.technogym.com/de/contacts/"
+      ],
+      "checked": "2026-11-26"
+    }
+  }
+}

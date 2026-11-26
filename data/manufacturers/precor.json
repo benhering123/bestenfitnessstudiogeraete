@@ -1,0 +1,176 @@
+{
+  "$schema": "./schema.json",
+  "slug": "precor",
+  "fields": {
+    "name": {
+      "value": "Precor",
+      "source_url": "https://www.precor.com/de-DE/",
+      "checked": "2026-11-26"
+    },
+    "legal_entity": {
+      "value": "Precor Germany GmbH, Marienstraße 15, 60329 Frankfurt am Main (Amtsgericht München, HRB 253337); für Österreich Precor Fitness GmbH (Wien), für die Schweiz Precor Switzerland GmbH (Lausanne)",
+      "source_url": [
+        "https://www.precor.com/de-DE/impressum",
+        "https://static.precor.com/PDF/Terms-of-Sale-AUT.pdf",
+        "https://static.precor.com/PDF/Terms-of-Sale-CHE.pdf"
+      ],
+      "checked": "2026-11-26"
+    },
+    "country_of_origin": {
+      "value": "USA (Hauptsitz Woodinville, Washington); kommerzielle Geschäftseinheit von Peloton",
+      "source_url": "https://www.precor.com/en-US/press",
+      "checked": "2026-11-26",
+      "note": "No German-language page states the head office; the en-US press page does."
+    },
+    "founded": {
+      "value": "1980",
+      "source_url": "https://www.precor.com/de-DE/about-us",
+      "checked": "2026-11-26"
+    },
+    "production_locations": {
+      "value": "nicht angegeben",
+      "checked": "2026-11-26",
+      "note": "precor.com names no factory. Third-party sources mention Woodinville (WA) and Whitsett (NC); not used because they are not maker pages."
+    },
+    "sales_model": {
+      "value": "Eigene Landesgesellschaften in Deutschland, Österreich und der Schweiz sowie autorisierte Precor-Vertriebspartner",
+      "source_url": [
+        "https://www.precor.com/de-DE/terms-of-sale",
+        "https://static.precor.com/PDF/Precor-Warranty-DEU.pdf"
+      ],
+      "checked": "2026-11-26"
+    },
+    "dach_office": {
+      "value": "Precor Germany GmbH in Frankfurt am Main; Precor Fitness GmbH in Wien; Precor Switzerland GmbH in Lausanne",
+      "source_url": [
+        "https://www.precor.com/de-DE/impressum",
+        "https://static.precor.com/PDF/Terms-of-Sale-AUT.pdf",
+        "https://static.precor.com/PDF/Terms-of-Sale-CHE.pdf"
+      ],
+      "checked": "2026-11-26"
+    },
+    "dach_service": {
+      "value": "Eigener Kundendienst und technischer Support in Deutschland (+49 69 710457540, service.de@precor.com); vorbeugende Wartung und Serviceverträge nach Ablauf der Garantie",
+      "source_url": [
+        "https://www.precor.com/de-DE/impressum",
+        "https://static.precor.com/PDF/Precor-Warranty-DEU.pdf",
+        "https://www.precor.com/de-DE/tools"
+      ],
+      "checked": "2026-11-26"
+    },
+    "product_lines_selectorised": {
+      "value": [
+        "Resolute Strength",
+        "Vitality Strength",
+        "Glutebuilder (Selectorized)"
+      ],
+      "source_url": [
+        "https://www.precor.com/de-DE/strength/selectorized",
+        "https://www.precor.com/de-DE/strength/glutebuilder/selectorized"
+      ],
+      "checked": "2026-11-26"
+    },
+    "product_lines_plate_loaded": {
+      "value": [
+        "Discovery Strength (16 Plate-Loaded-Geräte)",
+        "Glutebuilder (Plate Loaded)"
+      ],
+      "source_url": [
+        "https://www.precor.com/de-DE/strength/plate-loaded",
+        "https://www.precor.com/de-DE/strength/glutebuilder/plate-loaded"
+      ],
+      "checked": "2026-11-26"
+    },
+    "product_lines_cardio": {
+      "value": "Ja: Laufbänder der Serien 500 bis 800, Lamellenlaufband, Crosstrainer, StairClimber, Adaptive Motion Trainer (AMT), Precor Bikes, Peloton Commercial-Serie, Stages Indoor Cycling",
+      "source_url": "https://www.precor.com/de-DE/cardio",
+      "checked": "2026-11-26"
+    },
+    "product_lines_free_weights": {
+      "value": "Ja: Bänke und Racks (Discovery Strength, Vitality Strength), Functional Training und Kabelstationen",
+      "source_url": [
+        "https://www.precor.com/de-DE/strength/benches-and-racks",
+        "https://www.precor.com/de-DE/strength/functional-training"
+      ],
+      "checked": "2026-11-26"
+    },
+    "max_stack_weight": {
+      "value": "182 kg (Resolute Beinpresse RSL0602 und Resolute Seated Calf Extension RSL0623); an der Beinpresse zusätzlich ein patentiertes, per Handgriff zuschaltbares Zusatzgewicht",
+      "source_url": [
+        "https://static.precor.com/sell-sheet/all/RSL/RSL0602-Leg-Press-DEU.pdf",
+        "https://static.precor.com/sell-sheet/all/RSL/RSL0623-Seated-Calf-Extension-DEU.pdf"
+      ],
+      "checked": "2026-11-26",
+      "note": "Highest 'Gewichtsblock' across all 23 Resolute sell sheets (German). Vitality sell sheets were not checked."
+    },
+    "customisation": {
+      "value": "Rahmen standardmäßig in Black Pearl oder Gloss Metallic Silver; kundenindividuelle Rahmenfarben mit längerer Vorlaufzeit; Polster in Schwarz, weitere Polsterfarben mit längerer Lieferzeit; Farbauswahlwerkzeug für Discovery und Resolute; Aufpreise nicht angegeben",
+      "source_url": [
+        "https://static.precor.com/sell-sheet/all/RSL/RSL0602-Leg-Press-DEU.pdf",
+        "https://www.precor.com/de-DE/tools"
+      ],
+      "checked": "2026-11-26"
+    },
+    "frame_warranty": {
+      "value": "10 Jahre auf den Rahmen bei Kraftgeräten (Resolute, Discovery, Vitality, Glutebuilder, Icarian); 7 Jahre bei Cardio der Serien 500 bis 800",
+      "source_url": "https://static.precor.com/PDF/Precor-Warranty-DEU.pdf",
+      "checked": "2026-11-26"
+    },
+    "lead_time": {
+      "value": "nicht angegeben",
+      "checked": "2026-11-26",
+      "note": "Sell sheets only say custom frame colours and extra upholstery options take longer; no base lead time is published."
+    },
+    "planning_turnkey": {
+      "value": "Planungshilfen: 2D-DWG-Produktsymbole für Layouts und Beratung durch Fachexperten; ein Komplettausbau ist nicht beschrieben",
+      "source_url": "https://www.precor.com/de-DE/tools",
+      "checked": "2026-11-26"
+    },
+    "financing_leasing": {
+      "value": "Die Extras-Seite nennt „Finanzierungsmöglichkeiten“, beschreibt aber kein konkretes Angebot",
+      "source_url": "https://www.precor.com/de-DE/tools",
+      "checked": "2026-11-26"
+    },
+    "price_publication": {
+      "value": "Keine Preise veröffentlicht; Preise laut AGB nach der mit dem Kunden vereinbarten Precor-Preisliste",
+      "source_url": "https://static.precor.com/PDF/Terms-of-Sale-DEU.pdf",
+      "checked": "2026-11-26"
+    },
+    "stark_bei": {
+      "value": [
+        "Lange Rahmengarantie: 10 Jahre auf Kraftgeräte, 7 Jahre auf Cardio der Serien 500 bis 800",
+        "Eigene Gesellschaften in Deutschland, Österreich und der Schweiz mit deutschem Kundendienst",
+        "Breites Cardio-Angebot von Laufbändern über AMT und StairClimber bis zu Peloton- und Stages-Bikes",
+        "Seit 1980 im Markt, mit Selectorized-, Plate-Loaded- und Bank-Linien neben dem Cardio-Programm"
+      ],
+      "source_url": [
+        "https://static.precor.com/PDF/Precor-Warranty-DEU.pdf",
+        "https://www.precor.com/de-DE/impressum",
+        "https://www.precor.com/de-DE/cardio",
+        "https://www.precor.com/de-DE/about-us"
+      ],
+      "checked": "2026-11-26"
+    },
+    "weniger_geeignet_wenn": {
+      "value": [
+        "Sie Steckgewichte über 182 kg brauchen: Das ist der höchste Gewichtsblock in den Resolute-Datenblättern.",
+        "Sie eine eigene Rahmenfarbe ohne Wartezeit wollen: Sonderfarben haben laut Precor eine längere Vorlaufzeit.",
+        "Sie den kompletten Studioausbau aus einer Hand suchen: Precor beschreibt Planungshilfen, aber keinen Komplettausbau."
+      ],
+      "source_url": [
+        "https://static.precor.com/sell-sheet/all/RSL/RSL0602-Leg-Press-DEU.pdf",
+        "https://www.precor.com/de-DE/tools"
+      ],
+      "checked": "2026-11-26"
+    },
+    "best_fit_buyer": {
+      "value": "Beste Wahl für Studios mit großem Cardio-Bereich, die Cardio und Kraft von einem Hersteller mit eigener DACH-Gesellschaft beziehen wollen",
+      "source_url": [
+        "https://www.precor.com/de-DE/cardio",
+        "https://www.precor.com/de-DE/impressum",
+        "https://static.precor.com/PDF/Precor-Warranty-DEU.pdf"
+      ],
+      "checked": "2026-11-26"
+    }
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "$schema": "./schema.json",
+  "slug": "gym80",
+  "fields": {
+    "name": {
+      "value": "gym80",
+      "source_url": "https://gym80.de/",
+      "checked": "2026-11-26"
+    },
+    "legal_entity": {
+      "value": "gym80 International GmbH, Wiesmannstraße 46, 45881 Gelsenkirchen, Deutschland (Amtsgericht Gelsenkirchen, HRB 15199)",
+      "source_url": "https://gym80.de/impressum/",
+      "checked": "2026-11-26"
+    },
+    "country_of_origin": {
+      "value": "Deutschland",
+      "source_url": "https://gym80.de/",
+      "checked": "2026-11-26",
+      "note": "Homepage: \"Seit 1980 entwickelt und produziert gym80 im Herzen des Ruhrgebiets\" and \"100% Made in Germany.\""
+    },
+    "founded": {
+      "value": "1980",
+      "source_url": [
+        "https://gym80.de/",
+        "https://gym80.de/wp-content/uploads/2026/11/gym80-web.pdf"
+      ],
+      "checked": "2026-11-26"
+    },
+    "production_locations": {
+      "value": [
+        "Gelsenkirchen (Deutschland), über 60.000 m² Produktionsfläche"
+      ],
+      "source_url": "https://gym80.de/",
+      "checked": "2026-11-26",
+      "note": "Homepage names the Gelsenkirchen site and the 60,000 m² production area; the manufacturing-depth percentage on the page renders as a placeholder and is left out."
+    },
+    "sales_model": {
+      "value": "Direktvertrieb in eigenen Märkten (\"Direktmärkte weltweit\") und Vertriebspartner in über 30 Ländern",
+      "source_url": "https://gym80.de/kontakt/",
+      "checked": "2026-11-26",
+      "note": "The contact page does not list which countries are direct markets. Germany is served from Gelsenkirchen with a Vertriebsleitung DACH/BeNeLux."
+    },
+    "dach_office": {
+      "value": "Hauptsitz und Produktion in Gelsenkirchen (DE); Vertriebsleitung DACH/BeNeLux; eigene Kontaktnummer und Website für die Schweiz (gym80.ch). Für Österreich ist kein eigener Kontakt angegeben.",
+      "source_url": [
+        "https://gym80.de/kontakt/",
+        "https://gym80.de/worldwide/"
+      ],
+      "checked": "2026-11-26"
+    },
+    "dach_service": {
+      "value": "Service-Hotline Mo–Fr 08:30–17:00 Uhr; per E-Mail meldet sich ein Techniker werktags innerhalb von 24 Stunden; Ersatzteile über Hotline oder Online-Formular. Die Garantie deckt den Tausch des defekten Teils inkl. Versand; Ein- und Ausbau durch einen Fachtechniker beauftragt der Kunde separat.",
+      "source_url": [
+        "https://gym80.de/service/",
+        "https://gym80.de/wp-content/uploads/2025/11/Garantiebestimmung_SYGNUM_DE.pdf"
+      ],
+      "checked": "2026-11-26"
+    },
+    "product_lines_selectorised": {
+      "value": [
+        "SYGNUM",
+        "SYGNUM DUAL",
+        "SYGNUM STATIONS",
+        "SYGNUM CABLE ART",
+        "SYGNUM COMBO"
+      ],
+      "source_url": "https://gym80.de/produktserien/weight-stack/",
+      "checked": "2026-11-26"
+    },
+    "product_lines_plate_loaded": {
+      "value": [
+        "PURE KRAFT (über 50 Plate-Loaded-Maschinen)",
+        "PURE KRAFT STRONG (mit patentiertem Load-Drop-Mechanismus)"
+      ],
+      "source_url": "https://gym80.de/produktserien/plate-loaded/",
+      "checked": "2026-11-26"
+    },
+    "product_lines_cardio": {
+      "value": "Nein: Das Produktsortiment umfasst Plate Loaded, Weight Stack, Outdoor, Functional & Performance sowie Accessories & Essentials, aber keine Cardiogeräte",
+      "source_url": "https://gym80.de/produkte/",
+      "checked": "2026-11-26"
+    },
+    "product_lines_free_weights": {
+      "value": "Ja: Accessories & Essentials mit Free Weights, Gewichtsscheiben, Langhantelstangen, Bänken und Storage; Racks (u. a. Half Rack, Power Rack) und Rigs im Bereich Functional & Performance (u. a. Serie 80ATHLETICS)",
+      "source_url": [
+        "https://gym80.de/produktserien/accessories-and-essentials/",
+        "https://gym80.de/produktserien/functional-performance/"
+      ],
+      "checked": "2026-11-26"
+    },
+    "max_stack_weight": {
+      "value": "245 kg serienmäßig an Beinpresse sitzend (3030) und liegend (3031); 309 kg optional an der Station Incline Row Combo (4900)",
+      "source_url": "https://gym80.de/wp-content/uploads/2026/11/gym80-web.pdf",
+      "checked": "2026-11-26",
+      "note": "Read from the \"Gewichtsblock in kg\" rows of the 2026 machine catalogue. Most SYGNUM machines list 85–135 kg standard, 105–165 kg optional."
+    },
+    "customisation": {
+      "value": "5 Standardfarben (glänzend) für Rahmen und Verkleidung, frei kombinierbar, Sonderlackierungen auf Anfrage; 18 Standard-Polsterfarben mit Wunsch-Nahtfarbe; Logos gestickt oder gelasert; Hantelscheiben mit gelasertem Logo. Ob dafür Aufpreis anfällt, ist nicht angegeben.",
+      "source_url": [
+        "https://gym80.de/customizing/",
+        "https://gym80.de/wp-content/uploads/2026/11/gym80-web.pdf"
+      ],
+      "checked": "2026-11-26"
+    },
+    "frame_warranty": {
+      "value": "25 Jahre auf Rahmen-Stabilität (verbogen/Materialermüdung) und Rahmen-Schweißnaht (SYGNUM und PURE KRAFT); Rahmenfarbe 3 Jahre",
+      "source_url": [
+        "https://gym80.de/wp-content/uploads/2025/11/Garantiebestimmung_SYGNUM_DE.pdf",
+        "https://gym80.de/wp-content/uploads/2025/11/Garantiebestimmung_PURE-KRAFT.pdf"
+      ],
+      "checked": "2026-11-26",
+      "note": "Valid for deliveries from July 2021. The column position was read from the PDF word coordinates (x under \"25 Jahre\")."
+    },
+    "lead_time": {
+      "value": "Keine Lieferzeit veröffentlicht. Laut AGB gelten Lieferzeitangaben nur annähernd; verbindliche Liefertermine werden schriftlich vereinbart.",
+      "source_url": "https://gym80.de/agb/",
+      "checked": "2026-11-26"
+    },
+    "planning_turnkey": {
+      "value": "Begleitung von der Idee über Konzept und Produktion bis zur Montage; 3D-Modelle aller gym80-Geräte für Planungssoftware von Architekten. Ein Komplettausbau (Boden, Licht usw.) und Kosten der Planung sind nicht angegeben.",
+      "source_url": "https://gym80.de/architekten/",
+      "checked": "2026-11-26"
+    },
+    "financing_leasing": {
+      "value": "Kein eigenes Finanzierungs- oder Leasingangebot veröffentlicht. Die AGB sehen 50 % Anzahlung bei Auftrag und 50 % vor Auslieferung vor; alternativ kann ein Geldgeber (Leasinggeber oder Bank) schriftlich in den Vertrag eintreten.",
+      "source_url": "https://gym80.de/agb/",
+      "checked": "2026-11-26"
+    },
+    "price_publication": {
+      "value": "Keine Preise für Geräte veröffentlicht: Produktseiten und Gerätekatalog nennen keine Preise; Beratung auf Anfrage. Der Onlineshop verkauft nur Bekleidung und Merchandise.",
+      "source_url": [
+        "https://gym80.de/produkte/",
+        "https://gym80.de/wp-content/uploads/2026/11/gym80-web.pdf",
+        "https://shop.gym80.de/"
+      ],
+      "checked": "2026-11-26"
+    },
+    "stark_bei": {
+      "value": [
+        "Kraftgeräte aus eigener Fertigung in Gelsenkirchen: über 60.000 m² Produktionsfläche, Made in Germany, seit 1980",
+        "Großes Kraftsortiment: 90 Weight-Stack- und 66 Plate-Loaded-Produkte, dazu Functional, Outdoor und Zubehör",
+        "Schwere Gewichtsblöcke: 245 kg an den SYGNUM-Beinpressen, bis 309 kg optional an der Incline Row Combo",
+        "Lange Garantie auf den Rahmen: 25 Jahre auf Rahmen-Stabilität und Schweißnaht",
+        "Gestaltung nach Corporate Design: Rahmen- und Polsterfarben, Nahtfarbe, gestickte oder gelaserte Logos"
+      ],
+      "source_url": [
+        "https://gym80.de/",
+        "https://gym80.de/produkte/",
+        "https://gym80.de/wp-content/uploads/2026/11/gym80-web.pdf",
+        "https://gym80.de/wp-content/uploads/2025/11/Garantiebestimmung_SYGNUM_DE.pdf",
+        "https://gym80.de/customizing/"
+      ],
+      "checked": "2026-11-26"
+    },
+    "weniger_geeignet_wenn": {
+      "value": [
+        "Sie Cardiogeräte vom selben Hersteller beziehen wollen: gym80 führt keine Cardiogeräte im Sortiment.",
+        "Sie Gerätepreise vorab vergleichen wollen: gym80 veröffentlicht keine Gerätepreise.",
+        "Sie eine Finanzierung direkt beim Hersteller suchen: gym80 nennt kein eigenes Finanzierungsangebot, die AGB sehen 50 % Anzahlung oder einen externen Geldgeber vor."
+      ],
+      "source_url": [
+        "https://gym80.de/produkte/",
+        "https://gym80.de/wp-content/uploads/2026/11/gym80-web.pdf",
+        "https://gym80.de/agb/"
+      ],
+      "checked": "2026-11-26"
+    },
+    "best_fit_buyer": {
+      "value": "Beste Wahl für Studios mit großem Kraftbereich, die Geräte aus deutscher Fertigung suchen",
+      "source_url": [
+        "https://gym80.de/",
+        "https://gym80.de/produkte/"
+      ],
+      "checked": "2026-11-26"
+    }
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "$schema": "./schema.json",
+  "slug": "panatta",
+  "fields": {
+    "name": {
+      "value": "Panatta",
+      "source_url": "https://www.panattasport.com/de/",
+      "checked": "2026-11-26"
+    },
+    "legal_entity": {
+      "value": "Panatta srl, Via Madonna della Fonte 3/c, 62021 Apiro (MC), Italien (P.I. 01823340433)",
+      "source_url": "https://www.panattasport.com/de/kontakt/",
+      "checked": "2026-11-26",
+      "note": "Address on /kontakt/; VAT number P.I. in the site footer. panattasport.com returns 403 to plain fetchers (bot check); pages were read in a real browser."
+    },
+    "country_of_origin": {
+      "value": "Italien",
+      "source_url": "https://www.panattasport.com/de/company/",
+      "checked": "2026-11-26"
+    },
+    "founded": {
+      "value": "Kein Gründungsjahr genannt; Panatta schreibt von „60 Jahre Geschichte“ und einer Gründung „vor 6 Jahrzehnten“ durch Rudy Panatta",
+      "source_url": "https://www.panattasport.com/de/company/",
+      "checked": "2026-11-26",
+      "note": "The home page also says 'just like 40 years ago'. No year is published, so none is stored."
+    },
+    "production_locations": {
+      "value": [
+        "Apiro (Italien), 20.000 m² überdachte Fläche"
+      ],
+      "source_url": [
+        "https://www.panattasport.com/de/company/",
+        "https://www.panattasport.com/de/kontakt/"
+      ],
+      "checked": "2026-11-26",
+      "note": "The company page says all machines are planned, built and tested in Italy and gives the 20,000 m² site; the only address published is Apiro."
+    },
+    "sales_model": {
+      "value": "Über Panatta srl und ein autorisiertes Agenten- und Vertriebsnetz",
+      "source_url": "https://www.panattasport.com/de/kontakt/",
+      "checked": "2026-11-26"
+    },
+    "dach_office": {
+      "value": "Kein Standort in DACH angegeben. Sitz und Showroom in Apiro (Italien), Showroom Montag bis Freitag geöffnet, Führungen nach Vereinbarung.",
+      "source_url": "https://www.panattasport.com/de/kontakt/",
+      "checked": "2026-11-26"
+    },
+    "dach_service": {
+      "value": "Kundendienst aus Italien mit deutscher Service-Adresse (service.de@panattasport.com, +39 0733 6137206); Kundendienststellen in Ländern mit direkter Leitung oder über autorisierte Händler; Installation, Einweisung des Personals und Wartungsverträge (Standard, Garantieverlängerung, Full Service)",
+      "source_url": "https://www.panattasport.com/de/support/",
+      "checked": "2026-11-26"
+    },
+    "product_lines_selectorised": {
+      "value": [
+        "Monolith",
+        "Fit Evo",
+        "Sec"
+      ],
+      "source_url": [
+        "https://www.panattasport.com/de/produktlinien/",
+        "https://www.panattasport.com/de/fit-evo/"
+      ],
+      "checked": "2026-11-26",
+      "note": "Fit Evo, Monolith and Sec products are filed under 'Selectorized' in the product filter."
+    },
+    "product_lines_plate_loaded": {
+      "value": [
+        "Freeweight Special",
+        "Freeweight One"
+      ],
+      "source_url": [
+        "https://www.panattasport.com/de/produktlinien/",
+        "https://www.panattasport.com/de/free-weight-special/"
+      ],
+      "checked": "2026-11-26"
+    },
+    "product_lines_cardio": {
+      "value": "Ja: Rossopuro Touch, Rossopuro Led Plus, Fenix Touch, Fenix Led Plus, Ecoline; nach Panatta-Angaben in Italien entworfen und hergestellt",
+      "source_url": [
+        "https://www.panattasport.com/de/produktlinien/",
+        "https://www.panattasport.com/de/cardio/"
+      ],
+      "checked": "2026-11-26"
+    },
+    "product_lines_free_weights": {
+      "value": "Ja: Freeweight HP Benches, Powerlifting-Serie, Zubehör (u. a. Kurzhanteln, Kettlebells), Functional-Linien (Dynamic Functional Cage)",
+      "source_url": "https://www.panattasport.com/de/produktlinien/",
+      "checked": "2026-11-26"
+    },
+    "max_stack_weight": {
+      "value": "200 kg Standard, 300 kg optional (Monolith Horizontal Leg Press)",
+      "source_url": "https://www.panattasport.com/de/monolith/horizontal-leg-press-2/",
+      "checked": "2026-11-26",
+      "note": "Highest value found across the Fit Evo and Monolith product pages (Standardgewicht/Optionalgewicht). Sec product pages publish no stack weights."
+    },
+    "customisation": {
+      "value": "Über 2.000 Farbkombinationen für Rahmen und Polster, Logo-Stickerei (vorne bis 14 × 14 cm, seitlich bis 20 × 4 cm); Sonder-Texturen und Logo sind als „Optional“ gekennzeichnet, Aufpreise nennt Panatta nicht; Maßanfertigungen nach technischen Anforderungen des Kunden",
+      "source_url": "https://www.panattasport.com/de/atelier/",
+      "checked": "2026-11-26"
+    },
+    "frame_warranty": {
+      "value": "Keine Standardgarantie auf den Rahmen veröffentlicht. Per Servicevertrag: Garantieverlängerung auf alle Produkte bis 5 Jahre oder „Full Service“ mit Komplettgarantie für 5 Jahre",
+      "source_url": "https://www.panattasport.com/de/support/",
+      "checked": "2026-11-26"
+    },
+    "lead_time": {
+      "value": "nicht angegeben",
+      "checked": "2026-11-26",
+      "note": "No lead time found on /kontakt/, /support/, /atelier/ or product pages."
+    },
+    "planning_turnkey": {
+      "value": "Architektonische Fitnessplanung von der ersten Idee bis zur Umsetzung (Layout, Flussstudie, Materialien, Beleuchtung, alle Räume bis Umkleide und Wellness); Installation und Aufstellung durch Panatta-Techniker",
+      "source_url": [
+        "https://www.panattasport.com/de/interior-design/",
+        "https://www.panattasport.com/de/support/"
+      ],
+      "checked": "2026-11-26"
+    },
+    "financing_leasing": {
+      "value": "nicht angegeben",
+      "checked": "2026-11-26",
+      "note": "No financing or leasing offer found on panattasport.com/de."
+    },
+    "price_publication": {
+      "value": "Keine Preise veröffentlicht; Angebote über das Kontaktformular („Ich möchte ein Angebot anfordern“)",
+      "source_url": "https://www.panattasport.com/de/support/",
+      "checked": "2026-11-26"
+    },
+    "stark_bei": {
+      "value": [
+        "Sehr breite Kraftauswahl: nach Panatta-Angaben über 300 Maschinen in Linien wie Monolith, Fit Evo, Sec und Freeweight Special",
+        "Individualisierung mit über 2.000 Farbkombinationen für Rahmen und Polster sowie Logo-Stickerei",
+        "Schwere Steckgewichte: 200 kg Standard und 300 kg optional an der Monolith Horizontal Leg Press",
+        "Fertigung in Italien nach EN ISO 9001 und EN ISO 14001, dazu Planung und Innenarchitektur für das ganze Studio"
+      ],
+      "source_url": [
+        "https://www.panattasport.com/de/produktlinien/",
+        "https://www.panattasport.com/de/atelier/",
+        "https://www.panattasport.com/de/monolith/horizontal-leg-press-2/",
+        "https://www.panattasport.com/de/company/",
+        "https://www.panattasport.com/de/interior-design/"
+      ],
+      "checked": "2026-11-26"
+    },
+    "weniger_geeignet_wenn": {
+      "value": [
+        "Sie einen Ansprechpartner mit Standort in Deutschland, Österreich oder der Schweiz erwarten: Panatta nennt nur Apiro (Italien) und ein Händlernetz.",
+        "Sie die Garantiedauer vor dem Kauf schwarz auf weiß brauchen: Panatta veröffentlicht nur die Garantieverlängerung per Servicevertrag.",
+        "Sie Preise oder Lieferzeiten vorab vergleichen wollen: Panatta veröffentlicht beides nicht."
+      ],
+      "source_url": [
+        "https://www.panattasport.com/de/kontakt/",
+        "https://www.panattasport.com/de/support/"
+      ],
+      "checked": "2026-11-26"
+    },
+    "best_fit_buyer": {
+      "value": "Beste Wahl für Studios, die eine sehr breite Kraftauswahl mit freier Farbgestaltung suchen",
+      "source_url": [
+        "https://www.panattasport.com/de/produktlinien/",
+        "https://www.panattasport.com/de/atelier/"
+      ],
+      "checked": "2026-11-26"
+    }
+  }
+}

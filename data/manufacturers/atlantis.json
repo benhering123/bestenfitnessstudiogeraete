@@ -1,0 +1,171 @@
+{
+  "$schema": "./schema.json",
+  "slug": "atlantis",
+  "fields": {
+    "name": {
+      "value": "Atlantis Strength",
+      "source_url": "https://atlantisstrength.com/about",
+      "checked": "2026-11-26"
+    },
+    "legal_entity": {
+      "value": "Atlantis Strength Inc. (französisch: Atlantis Force Inc.), 4745 avenue des Industries, Laval, Québec H7C 1A1, Kanada",
+      "source_url": "https://atlantisstrength.com/terms-and-conditions",
+      "checked": "2026-11-26",
+      "note": "No separate European or DACH entity is named on atlantisstrength.com. DACH buyers would buy through an authorised dealer."
+    },
+    "country_of_origin": {
+      "value": "Kanada",
+      "source_url": "https://atlantisstrength.com/manufacturing",
+      "checked": "2026-11-26"
+    },
+    "founded": {
+      "value": "1982",
+      "source_url": [
+        "https://atlantisstrength.com/about",
+        "https://atlantisstrength.com/our-heritage"
+      ],
+      "checked": "2026-11-26",
+      "note": "Founded by Raymond Sansoucy."
+    },
+    "production_locations": {
+      "value": [
+        "Laval, Québec (Kanada)"
+      ],
+      "source_url": [
+        "https://atlantisstrength.com/manufacturing",
+        "https://atlantisstrength.com/about"
+      ],
+      "checked": "2026-11-26",
+      "note": "Design, fabrication, welding, finishing and upholstery under one roof in Laval; about 150 employees per /about."
+    },
+    "sales_model": {
+      "value": "Überwiegend über autorisierte Händler und Value-Added-Reseller (laut Atlantis mehr als 45 autorisierte Händler); Direktkauf beim Hersteller ist möglich",
+      "source_url": [
+        "https://atlantisstrength.com/distributor",
+        "https://atlantisstrength.com/about",
+        "https://atlantisstrength.com/customer-service/faq"
+      ],
+      "checked": "2026-11-26",
+      "note": "Country count differs between pages: /about says 80+ countries, /our-heritage says 65+, the home page says more than 65. Not used in a value."
+    },
+    "dach_office": {
+      "value": "nicht angegeben",
+      "checked": "2026-11-26",
+      "note": "No office, showroom or named dealer in Germany, Austria or Switzerland appears on atlantisstrength.com (/about, /distributor, /contact-us checked). Address listed is Laval, Canada only."
+    },
+    "dach_service": {
+      "value": "Installation und Wartung über autorisierte Händler, Installateure und Servicepartner, die Atlantis schult; welcher Partner Kunden in DACH betreut, ist nicht angegeben",
+      "source_url": "https://atlantisstrength.com/customer-service/faq",
+      "checked": "2026-11-26"
+    },
+    "product_lines_selectorised": {
+      "value": [
+        "Precision Series (Steckgewicht, 39 Geräte)",
+        "Natural Motion Series (Funktionsstationen mit Steckgewicht, NM200 und NM205)"
+      ],
+      "source_url": "https://atlantisstrength.com/gym-equipment/selectorized-equipment",
+      "checked": "2026-11-26"
+    },
+    "product_lines_plate_loaded": {
+      "value": [
+        "Power Series (Plate Loaded, 25 Geräte)",
+        "Pro Series (Plate Loaded, 5 Geräte)"
+      ],
+      "source_url": "https://atlantisstrength.com/gym-equipment/plate-loaded-machines",
+      "checked": "2026-11-26"
+    },
+    "product_lines_cardio": {
+      "value": "Nein: Der Gerätekatalog umfasst Kraftgeräte, Bänke, Multistationen, Racks und Zubehör, aber keine Laufbänder, Ergometer oder Crosstrainer",
+      "source_url": "https://atlantisstrength.com/gym-equipment",
+      "checked": "2026-11-26"
+    },
+    "product_lines_free_weights": {
+      "value": "Ja: Bänke, Squat Racks mit Zubehör, Smith Machine, Hantel- und Scheibenablagen, Gewichtheberplattformen, Strongman-Geräte",
+      "source_url": "https://atlantisstrength.com/gym-equipment",
+      "checked": "2026-11-26",
+      "note": "Dumbbells, barbells and plates themselves are not listed in the catalogue."
+    },
+    "max_stack_weight": {
+      "value": "186 kg (410 lb) an der horizontalen Beinpresse C403 und am Gerät C329 (Precision Series)",
+      "source_url": [
+        "https://atlantisstrength.com/gym-equipment/c403",
+        "https://atlantisstrength.com/gym-equipment/c329"
+      ],
+      "checked": "2026-11-26",
+      "note": "All 41 selectorised product pages scanned on 2026-11-26. The NM205 functional trainer lists 363 kg (800 lb) as the total of several stacks (each stack gives up to 46 kg applied resistance), so it is not a single stack and is left out."
+    },
+    "customisation": {
+      "value": "12 Standard-Polsterfarben (44 weitere auf Anfrage), 13 Rahmenfarben (6 Standard, 7 Premium), weitere Sonderfarben für den Rahmen und Logos auf dem Polster; Fertigung auf Bestellung. Ob Sonderfarben oder Logos Aufpreis kosten, ist nicht angegeben.",
+      "source_url": "https://atlantisstrength.com/customer-service/faq",
+      "checked": "2026-11-26"
+    },
+    "frame_warranty": {
+      "value": "10 Jahre auf Rahmen, tragende bewegliche Teile, Schweißnähte und Gewichtsscheiben des Stapels; 5 Jahre auf Rollen, Lager, Bronzebuchsen und Führungsstangen; 1 Jahr auf Seile, Riemen, Steckstifte und übrige Teile; 180 Tage auf Polster",
+      "source_url": "https://atlantisstrength.com/customer-service/warranty",
+      "checked": "2026-11-26"
+    },
+    "lead_time": {
+      "value": "nicht angegeben",
+      "checked": "2026-11-26",
+      "note": "FAQ says shipping estimates come with the quote; no production or delivery time is published (/customer-service/faq, /manufacturing checked)."
+    },
+    "planning_turnkey": {
+      "value": "Angebot auf Basis einer Projektliste („My project“); Berater stellen das Angebot einzeln zusammen, inklusive Ausführung, Oberflächen, Bodenbelag, Lieferung und Installation. Ein Planungs- oder 3D-Layout-Service ist nicht angegeben.",
+      "source_url": "https://atlantisstrength.com/my-project",
+      "checked": "2026-11-26"
+    },
+    "financing_leasing": {
+      "value": "nicht angegeben",
+      "checked": "2026-11-26",
+      "note": "Only a general blog guide on equipment financing for Canadian gym owners exists (/build-yourself/gym-equipment-financing); it does not say Atlantis offers or arranges financing."
+    },
+    "price_publication": {
+      "value": "Keine Preise veröffentlicht. Preise unterscheiden sich je Land und kommen vom autorisierten Händler oder vom Atlantis-Vertrieb; jedes Projekt wird einzeln kalkuliert.",
+      "source_url": [
+        "https://atlantisstrength.com/customer-service/faq",
+        "https://atlantisstrength.com/my-project"
+      ],
+      "checked": "2026-11-26"
+    },
+    "stark_bei": {
+      "value": [
+        "Lange Strukturgarantie: 10 Jahre auf Rahmen, Schweißnähte und Gewichtsscheiben",
+        "Schwere Steckgewichte bis 186 kg, zum Beispiel an der horizontalen Beinpresse C403",
+        "Breites Kraftsortiment mit 41 Steckgewichts- und 31 Plate-Loaded-Geräten",
+        "Fertigung unter einem Dach in Laval, Kanada, mit 13 Rahmen- und 12 Standard-Polsterfarben sowie Logos auf Wunsch"
+      ],
+      "source_url": [
+        "https://atlantisstrength.com/customer-service/warranty",
+        "https://atlantisstrength.com/gym-equipment/c403",
+        "https://atlantisstrength.com/gym-equipment/selectorized-equipment",
+        "https://atlantisstrength.com/gym-equipment/plate-loaded-machines",
+        "https://atlantisstrength.com/manufacturing",
+        "https://atlantisstrength.com/customer-service/faq"
+      ],
+      "checked": "2026-11-26"
+    },
+    "weniger_geeignet_wenn": {
+      "value": [
+        "Sie Kraft- und Cardiogeräte vom selben Hersteller wollen: Atlantis führt kein Cardio-Sortiment.",
+        "Sie einen festen Liefertermin vorab planen wollen: Atlantis veröffentlicht keine Lieferzeit.",
+        "Sie einen Ansprechpartner oder Servicepartner in DACH vorab kennen wollen: Atlantis nennt keinen.",
+        "Sie Finanzierung oder Leasing vom Hersteller erwarten: Atlantis nennt kein eigenes Angebot."
+      ],
+      "source_url": [
+        "https://atlantisstrength.com/gym-equipment",
+        "https://atlantisstrength.com/customer-service/faq",
+        "https://atlantisstrength.com/distributor",
+        "https://atlantisstrength.com/build-yourself/gym-equipment-financing"
+      ],
+      "checked": "2026-11-26"
+    },
+    "best_fit_buyer": {
+      "value": "Beste Wahl für Kraftstudios, die schwere Steckgewichte und eine 10-Jahres-Rahmengarantie suchen",
+      "source_url": [
+        "https://atlantisstrength.com/customer-service/warranty",
+        "https://atlantisstrength.com/gym-equipment/c403"
+      ],
+      "checked": "2026-11-26"
+    }
+  }
+}

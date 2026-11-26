@@ -1,0 +1,176 @@
+{
+  "$schema": "./schema.json",
+  "slug": "gymleco",
+  "fields": {
+    "name": {
+      "value": "Gymleco",
+      "source_url": "https://gymleco.com/pages/about-us",
+      "checked": "2026-11-26"
+    },
+    "legal_entity": {
+      "value": "Fitness Trade Europe AB (Org.-Nr. 556953-9611), Klargöringsvägen 4, 635 06 Eskilstuna, Schweden",
+      "source_url": "https://gymleco.com/pages/kopvillkor",
+      "checked": "2026-11-26",
+      "note": "Named as the contracting party in the Swedish terms of sale, which apply to deliveries within Sweden. DACH buyers buy through the listed distributors (see dach_office)."
+    },
+    "country_of_origin": {
+      "value": "Schweden",
+      "source_url": "https://gymleco.com/pages/about-us",
+      "checked": "2026-11-26"
+    },
+    "founded": {
+      "value": "1994",
+      "source_url": [
+        "https://gymleco.com/pages/about-us",
+        "https://gymleco.com/pages/our-history"
+      ],
+      "checked": "2026-11-26",
+      "note": "Founded by Kari Jernvall."
+    },
+    "production_locations": {
+      "value": [
+        "Eskilstuna (Schweden)"
+      ],
+      "source_url": "https://cdn.shopify.com/s/files/1/0850/4147/9946/files/Gymleco_Catalog_Machines_2027_Digital.pdf",
+      "checked": "2026-11-26",
+      "note": "Catalogue 2027, p. 7: head office in Eskilstuna with production, warehouse and showroom under one roof; all products produced in-house (p. 11)."
+    },
+    "sales_model": {
+      "value": "Über Vertriebspartner (laut Gymleco über 60 weltweit, in über 50 Ländern); in Ländern ohne Vertriebspartner auch direkt ab Schweden, Auslandskunden gegen Vorkasse",
+      "source_url": [
+        "https://gymleco.com/",
+        "https://gymleco.com/pages/about-us",
+        "https://gymleco.com/pages/distributors",
+        "https://gymleco.com/pages/common-questions-and-answers"
+      ],
+      "checked": "2026-11-26",
+      "note": "Distributor counts vary by page: home page 60+ distributors, /about-us distributors in over 50 countries, /our-history over 45 distributors as of 2024."
+    },
+    "dach_office": {
+      "value": "Kein eigenes Büro in DACH angegeben. Vertriebspartner: Whatmachines GmbH (Deutschland, gymleco.de), Bodyfit Handels KG (Österreich und Schweiz, gymleco.at und gymleco.ch)",
+      "source_url": "https://gymleco.com/pages/distributors",
+      "checked": "2026-11-26"
+    },
+    "dach_service": {
+      "value": "Maschinen kommen meist fertig montiert. In Ländern mit offiziellem Vertriebspartner regelt der Partner Lieferung, Installation und Betreuung; Standard-Ersatzteile hält Gymleco auf Lager.",
+      "source_url": [
+        "https://cdn.shopify.com/s/files/1/0850/4147/9946/files/Gymleco_Catalog_Machines_2027_Digital.pdf",
+        "https://gymleco.com/pages/start-a-gym"
+      ],
+      "checked": "2026-11-26",
+      "note": "Catalogue 2027, pp. 10-11 (Assistance, Warranty)."
+    },
+    "product_lines_selectorised": {
+      "value": [
+        "300-Serie (Steckgewicht, PowerBand statt Stahlseil)",
+        "200-Serie (Kabelzüge und Multi-Gyms mit Steckgewicht)"
+      ],
+      "source_url": "https://cdn.shopify.com/s/files/1/0850/4147/9946/files/Gymleco_Catalog_Machines_2027_Digital.pdf",
+      "checked": "2026-11-26",
+      "note": "The 900 series (circuit machines) uses hydraulic resistance, not weight stacks, so it is not listed here."
+    },
+    "product_lines_plate_loaded": {
+      "value": [
+        "010-Serie (Plate Loaded)"
+      ],
+      "source_url": "https://cdn.shopify.com/s/files/1/0850/4147/9946/files/Gymleco_Catalog_Machines_2027_Digital.pdf",
+      "checked": "2026-11-26"
+    },
+    "product_lines_cardio": {
+      "value": "Ja: Laufbänder (u. a. Gymleco Alpha Runner), Crosstrainer, Ergometer, Airbike, Stepper; dazu Fremdmarken wie Concept2 RowErg und SkiErg",
+      "source_url": "https://gymleco.com/collections/cardio-machines",
+      "checked": "2026-11-26",
+      "note": "The page does not say which cardio machines Gymleco builds itself; it calls them carefully selected."
+    },
+    "product_lines_free_weights": {
+      "value": "Ja: Hantelbänke, Racks und Rigs, Kurz- und Langhanteln, Kettlebells, Gewichtsscheiben, Zubehör; außerdem Bodenbeläge und Spinde",
+      "source_url": [
+        "https://gymleco.com/collections/gym-equipment",
+        "https://gymleco.com/collections/racks-rigs"
+      ],
+      "checked": "2026-11-26"
+    },
+    "max_stack_weight": {
+      "value": "150 kg serienmäßig (u. a. 343 Seated Leg Press, 344 Horizontal Lying Leg Press, 347 Standing Calf Press); größere Stapel optional, ohne veröffentlichten Wert",
+      "source_url": "https://cdn.shopify.com/s/files/1/0850/4147/9946/files/Gymleco_Catalog_Machines_2027_Digital.pdf",
+      "checked": "2026-11-26",
+      "note": "Catalogue 2027, pp. 44-45 (300 series). The catalogue says machines can be ordered with larger weight stacks but gives no figure."
+    },
+    "customisation": {
+      "value": "Standard: Polster Schwarz, Rot oder Braun, Rahmen Schwarz oder Weiß; Sonderfarben für den Rahmen gegen 10 % Aufpreis. Logo-Optionen sind nicht angegeben.",
+      "source_url": "https://cdn.shopify.com/s/files/1/0850/4147/9946/files/Gymleco_Catalog_Machines_2027_Digital.pdf",
+      "checked": "2026-11-26",
+      "note": "Catalogue 2027, pp. 8-9 (Customizable Design Options, Standard Colors)."
+    },
+    "frame_warranty": {
+      "value": "Lebenslang auf Stahlrahmen und Schweißteile; 10 Jahre auf mechanische Teile wie Rollen, Griffe und Lager sowie auf PowerBand (300-Serie); 1 Jahr auf Polster und PowerBand (200-Serie)",
+      "source_url": "https://cdn.shopify.com/s/files/1/0850/4147/9946/files/Gymleco_Catalog_Machines_2027_Digital.pdf",
+      "checked": "2026-11-26",
+      "note": "Catalogue 2027, p. 11 (Warranty)."
+    },
+    "lead_time": {
+      "value": "nicht angegeben",
+      "checked": "2026-11-26",
+      "note": "FAQ: delivery time depends on destination, ask Gymleco. The Swedish webshop terms (/pages/kopvillkor) give 3-7 working days for stocked products delivered in Sweden only; not applicable to DACH projects."
+    },
+    "planning_turnkey": {
+      "value": "Kostenloses 3D-Layout des Studios; Beratung zu Fläche, Layout und Geräteauswahl; Lieferung und Installation durch Gymleco-Mitarbeiter oder zugelassene Partner, in Ländern mit Vertriebspartner über diesen",
+      "source_url": [
+        "https://gymleco.com/pages/common-questions-and-answers",
+        "https://cdn.shopify.com/s/files/1/0850/4147/9946/files/Gymleco_Catalog_Machines_2027_Digital.pdf"
+      ],
+      "checked": "2026-11-26"
+    },
+    "financing_leasing": {
+      "value": "Kein eigenes Leasing für Auslandskunden angegeben: Bei Lieferungen ins Ausland nutzen Kunden meist eine lokale Leasinggesellschaft, Gymleco berät dazu",
+      "source_url": "https://gymleco.com/pages/common-questions-and-answers",
+      "checked": "2026-11-26"
+    },
+    "price_publication": {
+      "value": "Keine Preise für Studiogeräte auf gymleco.com: Geräte zeigen „Price on Quotation“; Preise kommen per Angebot oder vom lokalen Vertriebspartner",
+      "source_url": [
+        "https://gymleco.com/collections/selectorized-gym-machines",
+        "https://gymleco.com/pages/common-questions-and-answers",
+        "https://gymleco.com/pages/start-a-gym"
+      ],
+      "checked": "2026-11-26"
+    },
+    "stark_bei": {
+      "value": [
+        "Lebenslange Garantie auf Stahlrahmen und Schweißteile, 10 Jahre auf mechanische Teile",
+        "Wartungsarme Technik: PowerBand statt Stahlseil, das sich laut Gymleco nicht nachstellen muss",
+        "Komplettes Sortiment aus einer Hand: Kraftgeräte, Cardio, Racks, Freigewichte, Bodenbeläge und Spinde",
+        "Kostenloses 3D-Layout und Maschinen, die meist fertig montiert geliefert werden",
+        "Vertriebspartner in Deutschland, Österreich und der Schweiz"
+      ],
+      "source_url": [
+        "https://cdn.shopify.com/s/files/1/0850/4147/9946/files/Gymleco_Catalog_Machines_2027_Digital.pdf",
+        "https://gymleco.com/",
+        "https://gymleco.com/pages/common-questions-and-answers",
+        "https://gymleco.com/pages/distributors"
+      ],
+      "checked": "2026-11-26"
+    },
+    "weniger_geeignet_wenn": {
+      "value": [
+        "Sie serienmäßig Stapel über 150 kg brauchen: Größere Stapel sind optional, ein Wert ist nicht veröffentlicht.",
+        "Sie Sonderfarben für den Rahmen ohne Aufpreis wollen: Gymleco berechnet dafür 10 %.",
+        "Sie Leasing direkt vom Hersteller erwarten: Für Auslandskunden verweist Gymleco auf lokale Leasinggesellschaften.",
+        "Sie eine veröffentlichte Lieferzeit für Ihre Planung brauchen: Gymleco nennt sie erst auf Anfrage."
+      ],
+      "source_url": [
+        "https://cdn.shopify.com/s/files/1/0850/4147/9946/files/Gymleco_Catalog_Machines_2027_Digital.pdf",
+        "https://gymleco.com/pages/common-questions-and-answers"
+      ],
+      "checked": "2026-11-26"
+    },
+    "best_fit_buyer": {
+      "value": "Beste Wahl für Studios, die wartungsarme, platzsparende Geräte mit lebenslanger Rahmengarantie aus einem Komplettsortiment suchen",
+      "source_url": [
+        "https://cdn.shopify.com/s/files/1/0850/4147/9946/files/Gymleco_Catalog_Machines_2027_Digital.pdf",
+        "https://gymleco.com/"
+      ],
+      "checked": "2026-11-26"
+    }
+  }
+}

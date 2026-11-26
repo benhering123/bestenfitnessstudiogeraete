@@ -1,0 +1,189 @@
+{
+  "$schema": "./schema.json",
+  "slug": "matrix-fitness",
+  "fields": {
+    "name": {
+      "value": "Matrix Fitness",
+      "source_url": "https://de.matrixfitness.com/deu/about-us",
+      "checked": "2026-11-26"
+    },
+    "legal_entity": {
+      "value": "Johnson Health Tech GmbH, Europaallee 51, 50226 Frechen, Deutschland; in der Schweiz Johnson Health Tech. (Schweiz) GmbH, Riedthofstrasse 214, CH-8105 Regensdorf",
+      "source_url": [
+        "https://de.matrixfitness.com/deu/contact-us",
+        "https://ch.matrixfitness.com/deu/contact-us"
+      ],
+      "checked": "2026-11-26",
+      "note": "Matrix is a brand of Johnson Health Tech. No Austrian entity or Austrian country site found; the hreflang list has de-DE and de-CH only."
+    },
+    "country_of_origin": {
+      "value": "Taiwan (Muttergesellschaft Johnson Health Tech, gegründet in Taichung)",
+      "source_url": "https://www.johnsonhealthtech.com/de/deu/about-us/our-story",
+      "checked": "2026-11-26"
+    },
+    "founded": {
+      "value": "2001 (Marke Matrix); Muttergesellschaft Johnson Health Tech 1975",
+      "source_url": "https://www.johnsonhealthtech.com/de/deu/about-us/our-story",
+      "checked": "2026-11-26",
+      "note": "Source text: 'Die Geschichte von Johnson Health Tech begann 1975 in Taichung, Taiwan' and 'Johnson Health Tech führte 2001 Matrix ein'."
+    },
+    "production_locations": {
+      "value": [
+        "Taichung (Taiwan), Fabrik von Johnson Health Tech",
+        "Produktionsnetzwerk mit 2,5 Mio. m² Fläche in vier Ländern (Länder nicht einzeln genannt)"
+      ],
+      "source_url": [
+        "https://www.johnsonhealthtech.com/de/deu/about-us/our-story",
+        "https://de.matrixfitness.com/deu/about-us"
+      ],
+      "checked": "2026-11-26"
+    },
+    "sales_model": {
+      "value": "Eigene Tochtergesellschaften und Vertriebspartner; in Deutschland über die Johnson Health Tech GmbH",
+      "source_url": [
+        "https://de.matrixfitness.com/deu/about-us",
+        "https://de.matrixfitness.com/deu/contact-us"
+      ],
+      "checked": "2026-11-26",
+      "note": "About page: more than 40 own branch offices on six continents, distribution through wholly owned subsidiaries and distribution partners. Whether commercial sales in DACH run direct or through dealers is not stated."
+    },
+    "dach_office": {
+      "value": "Johnson Health Tech GmbH in Frechen (Deutschland) und Johnson Health Tech. (Schweiz) GmbH in Regensdorf (Schweiz); kein Showroom angegeben",
+      "source_url": [
+        "https://de.matrixfitness.com/deu/contact-us",
+        "https://ch.matrixfitness.com/deu/contact-us"
+      ],
+      "checked": "2026-11-26"
+    },
+    "dach_service": {
+      "value": "Service-Anfragen über das Portal und die App MATRIX SERVICE DIRECT; Reaktionszeitfenster von 48 Stunden mit Ferndiagnose oder Diagnose vor Ort; Schulungen für das Personal",
+      "source_url": [
+        "https://de.matrixfitness.com/deu/support",
+        "https://de.matrixfitness.com/deu/total-solutions-partners"
+      ],
+      "checked": "2026-11-26",
+      "note": "Whether repairs are done by own technicians or partners is not stated."
+    },
+    "product_lines_selectorised": {
+      "value": [
+        "Ultra (G7)",
+        "Aura (G3)",
+        "Versa (inkl. Versa MD)",
+        "Go"
+      ],
+      "source_url": [
+        "https://de.matrixfitness.com/deu/strength/catalog?series=ultra",
+        "https://de.matrixfitness.com/deu/strength/catalog?modalities=single-station",
+        "https://de.matrixfitness.com/deu/strength/catalog?series=versa",
+        "https://de.matrixfitness.com/deu/strength/catalog?series=go"
+      ],
+      "checked": "2026-11-26",
+      "note": "Listed as 'Kraftgeräte mit Steckgewichten' / Einzelstationen on https://de.matrixfitness.com/deu/strength."
+    },
+    "product_lines_plate_loaded": {
+      "value": [
+        "Magnum (Plate Loaded)"
+      ],
+      "source_url": "https://de.matrixfitness.com/deu/strength/catalog?modalities=plate-loaded",
+      "checked": "2026-11-26"
+    },
+    "product_lines_cardio": {
+      "value": "Ja: ONYX Collection, Performance Serie und Endurance-Serie; Konsolen von Basis bis WLAN-vernetzt (Engage 360, Community 360, Asset Management)",
+      "source_url": "https://de.matrixfitness.com/deu/cardio",
+      "checked": "2026-11-26"
+    },
+    "product_lines_free_weights": {
+      "value": "Ja: Bänke, Racks und Power Station (Magnum), Hantel- und Zubehörablagen (Xult), Racks, Rigs und Plattformen",
+      "source_url": [
+        "https://de.matrixfitness.com/deu/strength/catalog?modalities=free-weights",
+        "https://de.matrixfitness.com/deu/strength"
+      ],
+      "checked": "2026-11-26",
+      "note": "No standalone dumbbells or weight plates are listed in the free-weights catalog."
+    },
+    "max_stack_weight": {
+      "value": "188 kg (Versa Beinpresse / Wadenpresse VS-S70); Ultra Beinpresse G7-S70: 180 kg Gewichtsblock, max. Trainingsgewicht 186,8 kg",
+      "source_url": [
+        "https://de.matrixfitness.com/deu/strength/single-station/vs-s70-leg-press-calf-press",
+        "https://de.matrixfitness.com/deu/strength/single-station/g7-s70-leg-press"
+      ],
+      "checked": "2026-11-26",
+      "note": "Highest value found on the leg press pages checked (Ultra, Versa, Versa MD 136 kg). Not every product page was checked."
+    },
+    "customisation": {
+      "value": "Rahmenfarben Iced Silver, Matte Black, Gloss Black, Lace White und Polarized Titanium (Verfügbarkeit je nach Markt); Polsterfarben und Aufpreise nicht angegeben",
+      "source_url": "https://de.matrixfitness.com/deu/strength/single-station/g7-s70-leg-press",
+      "checked": "2026-11-26",
+      "note": "Colour list confirmed on Ultra G7-S70 and Versa MD-S70 pages. The Total Solutions page offers custom promotional materials, not equipment colours."
+    },
+    "frame_warranty": {
+      "value": "nicht angegeben",
+      "checked": "2026-11-26",
+      "note": "https://de.matrixfitness.com/deu/support states a full warranty on all products incl. wear parts, spare parts, travel and labour costs, plus extension options, but gives no duration for the frame. A 10-year frame term appears only on a US page and is not used."
+    },
+    "lead_time": {
+      "value": "nicht angegeben",
+      "checked": "2026-11-26"
+    },
+    "planning_turnkey": {
+      "value": "Planung von der Geräteauswahl bis zur Raumaufteilung, Installation mit pünktlicher Inbetriebnahme, Schulungen und individuelle Werbematerialien (Total Solutions Partner)",
+      "source_url": "https://de.matrixfitness.com/deu/total-solutions-partners",
+      "checked": "2026-11-26",
+      "note": "Flooring, mirrors or lighting are not mentioned."
+    },
+    "financing_leasing": {
+      "value": "Ja, mit Einschränkung: 'Wo es möglich ist', prüft Matrix mit dem Kunden finanzielle Optionen; Konditionen und Partner nicht angegeben",
+      "source_url": "https://de.matrixfitness.com/deu/total-solutions-partners",
+      "checked": "2026-11-26"
+    },
+    "price_publication": {
+      "value": "Keine Preise für gewerbliche Geräte auf der deutschen Website",
+      "source_url": [
+        "https://de.matrixfitness.com/deu/strength/catalog?series=ultra",
+        "https://de.matrixfitness.com/deu/strength/single-station/g7-s70-leg-press"
+      ],
+      "checked": "2026-11-26",
+      "note": "Absence of prices observed on the catalog and product pages; the site has no statement about pricing."
+    },
+    "stark_bei": {
+      "value": [
+        "Breites Programm von einem Hersteller: vier Steckgewicht-Serien (Ultra, Aura, Versa, Go), Plate Loaded (Magnum), Racks, Bänke und drei Cardio-Serien",
+        "Vernetzte Cardio-Konsolen mit Engage 360, Community 360 und Asset Management",
+        "Eigene Landesgesellschaften in Deutschland (Frechen) und der Schweiz (Regensdorf), weltweit mehr als 40 eigene Niederlassungen",
+        "Garantie inklusive Verschleißteile, Ersatzteile, Anfahrt und Arbeitszeit; Service-Reaktionszeitfenster von 48 Stunden"
+      ],
+      "source_url": [
+        "https://de.matrixfitness.com/deu/strength",
+        "https://de.matrixfitness.com/deu/cardio",
+        "https://de.matrixfitness.com/deu/contact-us",
+        "https://ch.matrixfitness.com/deu/contact-us",
+        "https://de.matrixfitness.com/deu/about-us",
+        "https://de.matrixfitness.com/deu/support",
+        "https://de.matrixfitness.com/deu/total-solutions-partners"
+      ],
+      "checked": "2026-11-26"
+    },
+    "weniger_geeignet_wenn": {
+      "value": [
+        "Sie die Lieferzeit schon vor der Anfrage kennen wollen: Matrix nennt auf der deutschen Website keine Lieferzeit.",
+        "Sie Gerätepreise vorab vergleichen wollen: Die deutsche Website nennt für gewerbliche Geräte keine Preise.",
+        "Sie die Garantielaufzeit für den Rahmen vorab vergleichen wollen: Die deutsche Website nennt dafür keine Dauer.",
+        "Sie feste Finanzierungskonditionen vorab brauchen: Matrix prüft Finanzierungsoptionen nur 'wo es möglich ist' und nennt keine Konditionen."
+      ],
+      "source_url": [
+        "https://de.matrixfitness.com/deu/total-solutions-partners",
+        "https://de.matrixfitness.com/deu/strength/catalog?series=ultra",
+        "https://de.matrixfitness.com/deu/support"
+      ],
+      "checked": "2026-11-26"
+    },
+    "best_fit_buyer": {
+      "value": "Beste Wahl für Studios, die Kraftgeräte, Cardio und vernetzte Konsolen aus einem Programm beziehen wollen",
+      "source_url": [
+        "https://de.matrixfitness.com/deu/strength",
+        "https://de.matrixfitness.com/deu/cardio"
+      ],
+      "checked": "2026-11-26"
+    }
+  }
+}

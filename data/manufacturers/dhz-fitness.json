@@ -1,0 +1,177 @@
+{
+  "$schema": "./schema.json",
+  "slug": "dhz-fitness",
+  "fields": {
+    "name": {
+      "value": "DHZ Fitness",
+      "source_url": "https://dhz-fitness.de/",
+      "checked": "2026-11-26"
+    },
+    "legal_entity": {
+      "value": "DHZ Fitness Europe GmbH, Berliner Straße 8d, 16727 Velten, Deutschland (Amtsgericht Neuruppin, HRB 11017 OPR)",
+      "source_url": "https://dhz-fitness.de/impressum/",
+      "checked": "2026-11-26"
+    },
+    "country_of_origin": {
+      "value": "China",
+      "source_url": "https://dhz-fitness.de/fabrik/",
+      "checked": "2026-11-26"
+    },
+    "founded": {
+      "value": "2002",
+      "source_url": "https://dhz-fitness.de/fabrik/",
+      "checked": "2026-11-26"
+    },
+    "production_locations": {
+      "value": [
+        "China (eigene Fabrik; über 95 % der Komponenten werden selbst gefertigt)"
+      ],
+      "source_url": [
+        "https://dhz-fitness.de/fabrik/",
+        "https://www.dhzfitness.com/about-us/"
+      ],
+      "checked": "2026-11-26",
+      "note": "dhz-fitness.de names no factory town. The maker's own site dhzfitness.com gives the company address Ningjin Development Zone, Ningjin County, Dezhou, Shandong; it does not call that address the factory."
+    },
+    "sales_model": {
+      "value": "Verkauf über die europäische Gesellschaft DHZ Fitness Europe GmbH (Anfrage per Kontaktformular); ob zusätzlich Händler verkaufen, ist nicht angegeben",
+      "source_url": [
+        "https://dhz-fitness.de/impressum/",
+        "https://dhz-fitness.de/"
+      ],
+      "checked": "2026-11-26"
+    },
+    "dach_office": {
+      "value": "Hauptsitz in Velten bei Berlin; Showroom in Berlin (Eisenhutweg 122) auf über 700 m²",
+      "source_url": [
+        "https://dhz-fitness.de/impressum/",
+        "https://dhz-fitness.de/showroom/"
+      ],
+      "checked": "2026-11-26"
+    },
+    "dach_service": {
+      "value": "Serviceformular und eigenes Serviceteam; Ersatzteile im deutschen Zentrallager; Transport und Montage im Studio auf Angebot",
+      "source_url": "https://dhz-fitness.de/service/",
+      "checked": "2026-11-26"
+    },
+    "product_lines_selectorised": {
+      "value": [
+        "EVOST III",
+        "FUSION PRO",
+        "PRESTIGE PRO",
+        "S FORCE",
+        "S FORCE DUAL"
+      ],
+      "source_url": "https://dhz-fitness.de/kraftgeraete/",
+      "checked": "2026-11-26"
+    },
+    "product_lines_plate_loaded": {
+      "value": [
+        "P Force",
+        "Titan Mechanix",
+        "Titan Extreme",
+        "Flex",
+        "600",
+        "Y900"
+      ],
+      "source_url": "https://dhz-fitness.de/plate-loaded/",
+      "checked": "2026-11-26"
+    },
+    "product_lines_cardio": {
+      "value": "Ja: eigene Cardio-Linie USAEON, dazu die Partnermarke Intenza; u. a. Laufbänder, Stepper, Ellipsentrainer und Fahrradergometer",
+      "source_url": "https://dhz-fitness.de/cardio/",
+      "checked": "2026-11-26"
+    },
+    "product_lines_free_weights": {
+      "value": "Ja: Gewichte, Trainingsböden, Powerlifting und LIVEPRO; dazu Tower & Racks sowie Kabelzüge und -stationen",
+      "source_url": [
+        "https://dhz-fitness.de/freeweights-gym-supply/",
+        "https://dhz-fitness.de/"
+      ],
+      "checked": "2026-11-26"
+    },
+    "max_stack_weight": {
+      "value": "140 kg Standardstapel (EVOST III Leg Press U2003, PRESTIGE PRO Leg Press E7003A); laut DHZ meist zwei Optionen für den Gewichtsturm",
+      "source_url": [
+        "https://dhz-fitness.de/kraftgeraete/evost-3-kraft/u2003-leg-press/",
+        "https://dhz-fitness.de/kraftgeraete/prestige-pro-kraft/e7003a-leg-press/",
+        "https://dhz-fitness.de/kraftgeraete/"
+      ],
+      "checked": "2026-11-26",
+      "note": "Highest 'Stapel (Standard)' across 59 product pages of the five selectorised series. The 'Extra Stapelgewicht' field on these pages carries no kg value."
+    },
+    "customisation": {
+      "value": "Logo-Branding auf den Geräten; Rahmen-, Applikations- und Polsterfarben je Serie zur Auswahl (z. B. S FORCE: 5 Rahmenfarben, 7 Applikationsfarben, 5 Polsterfarben); Aufpreise nicht angegeben",
+      "source_url": [
+        "https://dhz-fitness.de/",
+        "https://dhz-fitness.de/kraftgeraete/s-force/seated-leg-press/"
+      ],
+      "checked": "2026-11-26"
+    },
+    "frame_warranty": {
+      "value": "5 Jahre auf Rahmen und Schweißnähte (Polster 6 Monate, sonstige Komponenten 1 Jahr)",
+      "source_url": "https://dhz-fitness.de/service/",
+      "checked": "2026-11-26"
+    },
+    "lead_time": {
+      "value": "nicht angegeben",
+      "checked": "2026-11-26",
+      "note": "The factory page says pre-produced parts allow fast delivery ('so können wir schnell ausliefern') but gives no time."
+    },
+    "planning_turnkey": {
+      "value": "3D-Planungssoftware GymDesigner zum kostenlosen Download; nach Zusendung des Grundrisses ein erster Entwurf innerhalb von 1–3 Tagen; Transport und Montage auf Angebot",
+      "source_url": [
+        "https://dhz-fitness.de/gymdesigner/",
+        "https://dhz-fitness.de/service/"
+      ],
+      "checked": "2026-11-26"
+    },
+    "financing_leasing": {
+      "value": "Leasing wird erwähnt: Der GymDesigner zeigt gewerblichen Interessenten mögliche Kosten und Leasing für einen Gerätepark; Konditionen nicht angegeben",
+      "source_url": "https://dhz-fitness.de/gymdesigner/",
+      "checked": "2026-11-26"
+    },
+    "price_publication": {
+      "value": "Keine Preise auf den Produktseiten; Anfrage über „Mehr Infos anfragen“",
+      "source_url": "https://dhz-fitness.de/kraftgeraete/s-force/seated-leg-press/",
+      "checked": "2026-11-26"
+    },
+    "stark_bei": {
+      "value": [
+        "Eigene Fertigung: über 95 % der Komponenten entstehen in der eigenen Fabrik, laut DHZ mit Preisvorteil für Kunden",
+        "Ansprechpartner in Deutschland: Sitz bei Berlin, Showroom mit über 700 m² und Ersatzteillager in Deutschland",
+        "Schnelle Planung: kostenloser 3D-GymDesigner und ein erster Entwurf 1–3 Tage nach Eingang des Grundrisses",
+        "Breites Sortiment von Einstiegs- bis Premiumserien in Kraft, Plate Loaded, Cardio und Freihantel"
+      ],
+      "source_url": [
+        "https://dhz-fitness.de/fabrik/",
+        "https://dhz-fitness.de/showroom/",
+        "https://dhz-fitness.de/service/",
+        "https://dhz-fitness.de/gymdesigner/",
+        "https://dhz-fitness.de/"
+      ],
+      "checked": "2026-11-26"
+    },
+    "weniger_geeignet_wenn": {
+      "value": [
+        "Sie Steckgewichte über 140 kg brauchen: Das ist der höchste veröffentlichte Standardstapel.",
+        "Sie lange Garantien auf Verschleißteile erwarten: DHZ gibt 6 Monate auf Polster und 1 Jahr auf sonstige Komponenten.",
+        "Sie Preise oder Lieferzeiten vorab vergleichen wollen: DHZ veröffentlicht beides nicht."
+      ],
+      "source_url": [
+        "https://dhz-fitness.de/kraftgeraete/evost-3-kraft/u2003-leg-press/",
+        "https://dhz-fitness.de/service/",
+        "https://dhz-fitness.de/kraftgeraete/s-force/seated-leg-press/"
+      ],
+      "checked": "2026-11-26"
+    },
+    "best_fit_buyer": {
+      "value": "Beste Wahl für preisbewusste Studios, die Geräte vorab in einem Showroom in Deutschland testen wollen",
+      "source_url": [
+        "https://dhz-fitness.de/fabrik/",
+        "https://dhz-fitness.de/showroom/"
+      ],
+      "checked": "2026-11-26"
+    }
+  }
+}

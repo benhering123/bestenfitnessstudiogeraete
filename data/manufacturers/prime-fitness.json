@@ -1,0 +1,163 @@
+{
+  "$schema": "./schema.json",
+  "slug": "prime-fitness",
+  "fields": {
+    "name": {
+      "value": "PRIME Fitness",
+      "source_url": "https://www.primefitnessusa.com/",
+      "checked": "2026-11-26"
+    },
+    "legal_entity": {
+      "value": "Hersteller: Specialty Fitness Systems (PRIME Fitness USA), 455 Allegheny Blvd., Franklin, PA 16323, USA. Händler für Deutschland, Österreich und die Schweiz: Staffs Fitness Ltd, Stoke-on-Trent (Großbritannien)",
+      "source_url": [
+        "https://www.primefitnessusa.com/pages/contact-form",
+        "https://www.primefitnessusa.com/pages/about-us",
+        "https://www.primefitnessusa.com/pages/dealers"
+      ],
+      "checked": "2026-11-26"
+    },
+    "country_of_origin": {
+      "value": "USA",
+      "source_url": "https://www.primefitnessusa.com/pages/about-us",
+      "checked": "2026-11-26"
+    },
+    "founded": {
+      "value": "2014 (Marktstart der Marke PRIME durch Specialty Fitness Systems)",
+      "source_url": "https://www.primefitnessusa.com/blogs/news/prime-fitness-poised-for-success",
+      "checked": "2026-11-26",
+      "note": "The about page says SFS has built Strive Strength equipment since 2009 and acquired it in 2013; the 2015 news post says early 2014. Only the brand launch year is stored."
+    },
+    "production_locations": {
+      "value": [
+        "Nordwest-Pennsylvania (USA)"
+      ],
+      "source_url": [
+        "https://www.primefitnessusa.com/",
+        "https://www.primefitnessusa.com/blogs/news/prime-fitness-poised-for-success"
+      ],
+      "checked": "2026-11-26",
+      "note": "Home page: 'Hand-crafted in Northwestern Pennsylvania'. The 2015 news post names the plant in Rouseville, PA; the current contact address is Franklin, PA."
+    },
+    "sales_model": {
+      "value": "Über Händler; in den USA zusätzlich Onlineshop und Angebotsformular",
+      "source_url": [
+        "https://www.primefitnessusa.com/pages/dealers",
+        "https://www.primefitnessusa.com/pages/quote-form"
+      ],
+      "checked": "2026-11-26"
+    },
+    "dach_office": {
+      "value": "Kein Standort in DACH angegeben; Händler für Deutschland, Österreich und die Schweiz ist Staffs Fitness Ltd in Großbritannien",
+      "source_url": "https://www.primefitnessusa.com/pages/dealers",
+      "checked": "2026-11-26"
+    },
+    "dach_service": {
+      "value": "nicht angegeben",
+      "checked": "2026-11-26",
+      "note": "No service arrangement for DACH is published; the dealer page only lists Staffs Fitness Ltd (UK) for Austria, Germany and Switzerland."
+    },
+    "product_lines_selectorised": {
+      "value": [
+        "Evolution",
+        "Hybrid",
+        "Prodigy HLP Selectorized (Rack und Single Stack)"
+      ],
+      "source_url": [
+        "https://www.primefitnessusa.com/",
+        "https://www.primefitnessusa.com/pages/smart-strength-technology"
+      ],
+      "checked": "2026-11-26"
+    },
+    "product_lines_plate_loaded": {
+      "value": [
+        "Plate Loaded",
+        "Prodigy HLP Plate Loaded (Rack und Single Stack)"
+      ],
+      "source_url": "https://www.primefitnessusa.com/",
+      "checked": "2026-11-26"
+    },
+    "product_lines_cardio": {
+      "value": "Nein: Das Geräteangebot umfasst Evolution, Hybrid, Plate Loaded, Prodigy Racks und Specialty, aber kein Cardio",
+      "source_url": "https://www.primefitnessusa.com/",
+      "checked": "2026-11-26"
+    },
+    "product_lines_free_weights": {
+      "value": "Ja: Prodigy Half Rack und Power Rack, Bänke, Hantelstangen, Hantelscheiben und Kurzhanteln (Intek Strength)",
+      "source_url": "https://www.primefitnessusa.com/",
+      "checked": "2026-11-26"
+    },
+    "max_stack_weight": {
+      "value": "229 kg (505 lbs) Standardstapel an der Evolution Leg Press",
+      "source_url": "https://www.primefitnessusa.com/products/evolution-leg-press",
+      "checked": "2026-11-26",
+      "note": "Highest 'Weight Stack' across all Evolution and Hybrid products in the shop; the Hybrid Leg Press also lists 505 lbs."
+    },
+    "customisation": {
+      "value": "nicht angegeben",
+      "checked": "2026-11-26",
+      "note": "No frame or upholstery colour options for machines are published. The 2023 brochure lists green or black only for RO-T8 accessories."
+    },
+    "frame_warranty": {
+      "value": "nicht angegeben",
+      "checked": "2026-11-26",
+      "note": "No warranty terms for strength equipment found on primefitnessusa.com or in the 2023 brochure. The 12-month warranty on the site belongs to the ReGen cold plunge products."
+    },
+    "lead_time": {
+      "value": "nicht angegeben",
+      "checked": "2026-11-26",
+      "note": "Product pages say 'Made to Order' without a time."
+    },
+    "planning_turnkey": {
+      "value": "nicht angegeben",
+      "checked": "2026-11-26",
+      "note": "No planning or fit-out service is described on primefitnessusa.com."
+    },
+    "financing_leasing": {
+      "value": "nicht angegeben",
+      "checked": "2026-11-26",
+      "note": "'0% Financing Available' appears only on ReGen cold plunge products, not on strength equipment."
+    },
+    "price_publication": {
+      "value": "Listenpreise in US-Dollar je Gerät im Onlineshop; Preise für Europa nicht angegeben",
+      "source_url": [
+        "https://www.primefitnessusa.com/products/evolution-leg-press",
+        "https://www.primefitnessusa.com/pages/dealers"
+      ],
+      "checked": "2026-11-26"
+    },
+    "stark_bei": {
+      "value": [
+        "Einstellbare Widerstandskurve: Die patentierte SmartStrength- und SmartCam-Technik verschiebt den Lastpunkt im Bewegungsablauf",
+        "Schwere Steckgewichte bis 229 kg (505 lbs) an der Leg Press",
+        "In den USA auf Bestellung handgefertigt (Nordwest-Pennsylvania)",
+        "Transparente Listenpreise in US-Dollar im eigenen Onlineshop"
+      ],
+      "source_url": [
+        "https://www.primefitnessusa.com/pages/smart-strength-technology",
+        "https://www.primefitnessusa.com/products/evolution-leg-press",
+        "https://www.primefitnessusa.com/"
+      ],
+      "checked": "2026-11-26"
+    },
+    "weniger_geeignet_wenn": {
+      "value": [
+        "Sie einen Ansprechpartner oder Service in DACH brauchen: PRIME nennt für Deutschland, Österreich und die Schweiz nur einen Händler in Großbritannien.",
+        "Sie Cardiogeräte vom selben Hersteller wollen: PRIME baut nur Kraftgeräte und Zubehör.",
+        "Sie Garantie, Lieferzeit oder Farbauswahl vorab kennen müssen: PRIME veröffentlicht diese Angaben nicht."
+      ],
+      "source_url": [
+        "https://www.primefitnessusa.com/pages/dealers",
+        "https://www.primefitnessusa.com/"
+      ],
+      "checked": "2026-11-26"
+    },
+    "best_fit_buyer": {
+      "value": "Beste Wahl für Kraftstudios, die Geräte mit einstellbarer Widerstandskurve suchen",
+      "source_url": [
+        "https://www.primefitnessusa.com/pages/smart-strength-technology",
+        "https://www.primefitnessusa.com/"
+      ],
+      "checked": "2026-11-26"
+    }
+  }
+}
