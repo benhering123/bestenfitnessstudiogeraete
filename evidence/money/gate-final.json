@@ -1,0 +1,42 @@
+{
+  "page": "/fitnessstudio-geraete",
+  "measured": "2026-11-26",
+  "note": "Layer 1 word counts re-measured on the filed text after the humanizer pass. Section 5 sentence 1 was split for sentence length; the block still passes all seven checks (budget 150). 'Häufige Fragen' has no Layer 1 (FAQ answers <= 80 words each). The Übersichtstabelle H2 comes from components/MakerTable.tsx.",
+  "sections": [
+    {
+      "section": "Welche Geräte braucht ein Fitnessstudio?",
+      "layer1_words": 109,
+      "first_sentence": "Fitnessstudio-Geräte verteilen sich in einem gewerblichen Studio auf fünf Zonen: Cardiobereich, Kraftgeräte mit Steckgewicht, Plate Loaded, Freihantelbereich und Funktionsfläche."
+    },
+    {
+      "section": "Drei Kriterien für die Geräteauswahl",
+      "layer1_words": 127,
+      "first_sentence": "Wenn Sie Geräte für ein Fitnessstudio auswählen, prüfen Sie drei Kriterien: Studiotyp und Zielgruppe, den Umfang des Projekts sowie Termin und Konditionen."
+    },
+    {
+      "section": "Schnell wählen: Welche Hersteller zu welchem Studiotyp passen",
+      "layer1_words": 131,
+      "first_sentence": "Welcher Hersteller für Studiogeräte passt, hängt vom Studiotyp ab."
+    },
+    {
+      "section": "Was Telju Fitness bietet",
+      "layer1_words": 148,
+      "first_sentence": "Telju Fitness ist ein spanischer Hersteller, der seit 1985 Fitnessgeräte für gewerbliche Studios baut und ohne Händler direkt verkauft."
+    },
+    {
+      "section": "Hersteller für Fitnessstudio-Geräte im Überblick",
+      "layer1_words": 133,
+      "first_sentence": "Elf Hersteller von Fitnessstudio-Geräten stehen auf dieser Seite im Vergleich."
+    },
+    {
+      "section": "Angebote für Studiogeräte vergleichen",
+      "layer1_words": 126,
+      "first_sentence": "Angebote für Studiogeräte vergleichen Sie in vier Schritten."
+    },
+    {
+      "section": "Häufige Fragen zu Fitnessstudio-Geräten",
+      "layer1_words": 31,
+      "first_sentence": "Geräteliste für Ihr Studio anfragen\nSchicken Sie Fläche, Studiotyp, Budget und den geplanten Eröffnungstermin über das Kontaktformular."
+    }
+  ]
+}

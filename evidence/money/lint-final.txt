@@ -1,0 +1,38 @@
+
+  DE  |  article  |  2180 words, 170 sentences, 38 paragraphs
+  Wiener Sachtextformel: 8.7
+  sentences: mean 12.8, spread 4.7, longest 25
+
+  pass  reading level           Wiener Sachtextformel 8.7, cap 9, rewrite above 11
+  pass  sentence length         longest 25 words, cap 25, 0 over
+  pass  length variety          standard deviation 4.7, mean 12.8, longest 25
+  pass  no metronome            4 runs of three near-identical sentence lengths, budget 21
+  FAIL  banned fillers          1 hits
+  pass  banned words            0 hits
+  pass  banned phrases          0 hits
+  pass  banned structures       0 hits
+  pass  no em dash              0 em dashes, 0 en dashes
+  pass  no landing sentence     0 paragraphs end on 4 words or fewer
+  pass  fragment budget         3 fragments, budget 5
+  FAIL  no rule of three        32 three-item lists
+  pass  active voice            0 passive sentences, 0% of the text
+  pass  wh- openers             6 sentences open on a wh- word, 4%
+  note  nominalisation          2.1 per 100 words, cap 2.0
+  note  noun stacks             1 runs of 3+ stacked nouns
+  pass  formatting              0 curly quotes, 0 emoji or symbols
+  note  sentence case headings  4 of 22 headings use title case
+
+    line 1    filler: wirklich
+    rule of three: Fitnessstudio-Geräte verteilen sich in einem gewerblichen Studio auf fünf Zonen: Cardiober
+    rule of three: Im Cardiobereich stehen Laufbänder, Ergometer, Crosstrainer, Rudergeräte und Stepper.
+    rule of three: Zu den Geräten mit Steckgewicht gehören Brustpresse, Latzug, Beinpresse und Beinstrecker.
+    rule of three: Plate Loaded heißen Geräte, die mit Hantelscheiben beladen werden, etwa Hack Squat oder Hi
+    rule of three: Der Freihantelbereich braucht Power Racks, eine Multipresse, Bänke und Hanteln.
+    rule of three: Auf der Funktionsfläche stehen ein Rig, Wall Balls, Ringe und Seile.
+    rule of three: Beim Projektumfang entscheiden Sie, ob Sie nur Geräte kaufen oder Planung, Boden, Licht un
+    rule of three: Kaufen Sie nur Geräte, stimmen Sie Bodenleger, Elektriker und Monteure selbst aufeinander 
+    rule of three: Für einen Neubau mit Planung, Innenausbau und Montage aus einer Hand nennen Telju Fitness 
+    rule of three: Ein Kraftstudio mit schweren Beinpressen findet einen veröffentlichten Gewichtsblock über 
+
+  FAIL, 2 hard failures
+

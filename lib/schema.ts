@@ -107,3 +107,32 @@ export function breadcrumbSchema(items: { name: string; path: string }[]): Json 
 export function jsonLd(data: Json | Json[]): string {
   return JSON.stringify(data).replace(/</g, "\\u003c");
 }
+
+/** WebPage (money page) or Article JSON-LD for a content page; dates are ISO (YYYY-MM-DD). */
+export function contentPageSchema(page: {
+  type: "WebPage" | "Article";
+  path: string;
+  headline: string;
+  description: string;
+  published: string;
+  modified: string;
+  image?: string;
+}): Json {
+  const url = `${SITE_URL}${page.path}`;
+  return {
+    "@context": "https://schema.org",
+    "@type": page.type,
+    "@id": `${url}#page`,
+    url,
+    headline: page.headline,
+    name: page.headline,
+    description: page.description,
+    inLanguage: "de-DE",
+    datePublished: page.published,
+    dateModified: page.modified,
+    author: { "@type": "Person", "@id": DAMIAN_ID, name: "Damian Stal", url: `${SITE_URL}/autor/damian-stal` },
+    publisher: { "@type": "Organization", "@id": ORG_ID, name: "Telju Fitness BeNeLux B.V.", url: "https://www.telju.de" },
+    mainEntityOfPage: { "@type": "WebPage", "@id": url },
+    ...(page.image ? { image: `${SITE_URL}${page.image}` } : {}),
+  };
+}

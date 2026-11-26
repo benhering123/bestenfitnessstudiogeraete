@@ -1,0 +1,40 @@
+
+  DE  |  article  |  2324 words, 191 sentences, 46 paragraphs
+  Wiener Sachtextformel: 8.8
+  sentences: mean 12.2, spread 5.0, longest 26
+
+  pass  reading level           Wiener Sachtextformel 8.8, cap 9, rewrite above 11
+  FAIL  sentence length         longest 26 words, cap 25, 1 over
+  pass  length variety          standard deviation 5.0, mean 12.2, longest 26
+  pass  no metronome            7 runs of three near-identical sentence lengths, budget 23
+  FAIL  banned fillers          1 hits
+  pass  banned words            0 hits
+  pass  banned phrases          0 hits
+  pass  banned structures       0 hits
+  pass  no em dash              0 em dashes, 0 en dashes
+  FAIL  no landing sentence     1 paragraphs end on 4 words or fewer
+  FAIL  fragment budget         9 fragments, budget 5
+  FAIL  no rule of three        37 three-item lists
+  pass  active voice            0 passive sentences, 0% of the text
+  pass  wh- openers             9 sentences open on a wh- word, 5%
+  pass  nominalisation          2.0 per 100 words, cap 2.0
+  note  noun stacks             1 runs of 3+ stacked nouns
+  pass  formatting              0 curly quotes, 0 emoji or symbols
+  note  sentence case headings  4 of 22 headings use title case
+
+    line 1    filler: wirklich
+    landing sentence: Anfrage stellen
+    long sentence (26 words): Elf Hersteller von Fitnessstudio-Geräten stehen im Vergleich: Telju Fitness, Atlantis Stre
+    rule of three: Fitnessstudio-Geräte verteilen sich in einem gewerblichen Studio auf fünf Zonen: Cardiober
+    rule of three: Im Cardiobereich stehen Laufbänder, Ergometer, Crosstrainer, Rudergeräte und Stepper.
+    rule of three: Zu den Geräten mit Steckgewicht gehören Brustpresse, Latzug, Beinpresse und Beinstrecker.
+    rule of three: Plate Loaded heißen Geräte, die mit Hantelscheiben beladen werden, etwa Hack Squat oder Hi
+    rule of three: Der Freihantelbereich braucht Power Racks, eine Multipresse, Bänke und Hanteln.
+    rule of three: Auf der Funktionsfläche stehen ein Rig, Wall Balls, Ringe und Seile.
+    rule of three: Laufbänder, Ergometer, Crosstrainer, Rudergeräte, Stepper und Treppensteiger.
+    rule of three: Brustpresse, Ruderzug, Latzug, Beinpresse, Beinstrecker, Beinbeuger, Adduktor und Abduktor
+    rule of three: Power Racks, Multipresse (Smith Machine), Bänke, Kurz- und Langhanteln, Hantelscheiben.
+    rule of three: Beim Projektumfang entscheiden Sie, ob Sie nur Geräte kaufen oder Planung, Boden, Licht un
+
+  FAIL, 5 hard failures
+
