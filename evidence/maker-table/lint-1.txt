@@ -1,0 +1,30 @@
+
+  DE  |  landing  |  295 words, 25 sentences, 16 paragraphs
+  Wiener Sachtextformel: 8.2
+  sentences: mean 11.8, spread 4.3, longest 21
+
+  pass  reading level        Wiener Sachtextformel 8.2, cap 9, rewrite above 11
+  pass  sentence length      longest 21 words, cap 22, 0 over
+  pass  length variety       standard deviation 4.3, mean 11.8, longest 21
+  pass  no metronome         1 runs of three near-identical sentence lengths, budget 3
+  pass  banned fillers       0 hits
+  pass  banned words         0 hits
+  pass  banned phrases       0 hits
+  pass  banned structures    0 hits
+  pass  no em dash           0 em dashes, 0 en dashes
+  pass  no landing sentence  0 paragraphs end on 4 words or fewer
+  pass  fragment budget      0 fragments, budget 1
+  FAIL  no rule of three     4 three-item lists
+  pass  active voice         0 passive sentences, 0% of the text
+  pass  wh- openers          0 sentences open on a wh- word, 0%
+  note  nominalisation       2.7 per 100 words, cap 2.0
+  pass  noun stacks          0 runs of 3+ stacked nouns
+  pass  formatting           0 curly quotes, 0 emoji or symbols
+
+    rule of three: Die anderen zehn Hersteller folgen nach dem Alphabet, ohne Rangfolge und ohne Punkte.
+    rule of three: Ausbau und Montage: Ja, wenn der Hersteller Boden, Licht oder Innenausbau samt Montage nen
+    rule of three: Standort DACH: Der Hersteller hat eine eigene Firma oder einen Showroom in Deutschland, Ös
+    rule of three: Wir haben verglichen, welche Geräte und Leistungen 11 Hersteller für gewerbliche Studios i
+
+  FAIL, 1 hard failures
+

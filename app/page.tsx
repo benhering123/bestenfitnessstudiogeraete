@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Byline } from "./byline";
 
 const REGISTER = [
@@ -109,6 +110,10 @@ export default function Home() {
             <p>
               Es richtet sich an Studios mit 300 bis 800&nbsp;m² Fläche. Heimtraining und gebrauchte Geräte
               sind nicht Thema dieses Handbuchs.
+            </p>
+            <p>
+              Den Überblick über alle Zonen und die passenden Hersteller finden Sie unter{" "}
+              <Link href="/fitnessstudio-geraete">Fitnessstudio-Geräte</Link>.
             </p>
           </div>
         </div>
