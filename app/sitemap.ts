@@ -1,7 +1,9 @@
-// Every static app route plus every content/pages/*.mdx slug, with a lastModified date.
+// Every static app route, every content/pages/*.mdx slug and every published post, with a
+// lastModified date. Draft posts are never listed, also not with SHOW_DRAFTS=1.
 import fs from "node:fs";
 import path from "node:path";
 import type { MetadataRoute } from "next";
+import { postIndex } from "@/lib/posts";
 import { SITE_URL } from "@/lib/schema";
 
 const APP_DIR = path.join(process.cwd(), "app");
@@ -34,6 +36,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${SITE_URL}/${slug}`,
       lastModified: updated ? new Date(`${updated}T12:00:00Z`) : fileDate(path.join(PAGES_DIR, file)),
     });
+  }
+  for (const post of postIndex().filter((p) => !p.draft)) {
+    out.push({ url: `${SITE_URL}/${post.slug}`, lastModified: new Date(`${post.updated}T12:00:00Z`) });
   }
   return out;
 }

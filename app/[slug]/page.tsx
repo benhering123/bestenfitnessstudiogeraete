@@ -1,11 +1,14 @@
 /// <reference types="mdx" />
-// Flat routes (/<slug>) served from content/pages/*.mdx. Each MDX file exports
-// `meta` with its URL slug, title, description and update date.
+// Flat routes (/<slug>) served from content/pages/*.mdx and content/posts/*.mdx. Each MDX file
+// exports `meta` with its URL slug, title, description and update date. Draft posts get no route
+// unless SHOW_DRAFTS=1 (see lib/posts.ts), so a production build answers 404 for them.
 import fs from "node:fs";
 import path from "node:path";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import PostLayout from "@/components/PostLayout";
+import { findVisiblePost, visiblePosts, type PostMeta } from "@/lib/posts";
 import { breadcrumbSchema, contentPageSchema, faqPageSchema, jsonLd, type Faq } from "@/lib/schema";
 
 type PageMeta = {
@@ -19,6 +22,13 @@ type PageMeta = {
   image?: string; // root-relative path of the lead image
 };
 type PageModule = { default: React.ComponentType; meta: PageMeta; faqs?: Faq[] };
+type PostModule = {
+  default: React.ComponentType;
+  meta: PostMeta;
+  faqs?: Faq[];
+  related?: string[];
+  schema?: Record<string, unknown>[];
+};
 
 const PAGES_DIR = path.join(process.cwd(), "content", "pages");
 
@@ -46,14 +56,45 @@ async function pageFor(slug: string): Promise<PageModule | null> {
   return file ? loadPage(file) : null;
 }
 
+async function postFor(slug: string): Promise<PostModule | null> {
+  const entry = findVisiblePost(slug);
+  return entry ? ((await import(`@/content/posts/${entry.file}.mdx`)) as PostModule) : null;
+}
+
 export const dynamicParams = false;
 
 export async function generateStaticParams() {
-  return [...(await routes()).keys()].map((slug) => ({ slug }));
+  const slugs = [...(await routes()).keys()];
+  for (const post of visiblePosts()) {
+    if (slugs.includes(post.slug)) throw new Error(`slug "${post.slug}" is used by a page and a post`);
+    slugs.push(post.slug);
+  }
+  return slugs.map((slug) => ({ slug }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
-  const page = await pageFor((await params).slug);
+  const slug = (await params).slug;
+  const post = await postFor(slug);
+  if (post) {
+    const { meta } = post;
+    return {
+      title: meta.title,
+      description: meta.description,
+      alternates: { canonical: `/${meta.slug}` },
+      ...(meta.draft ? { robots: { index: false, follow: false } } : {}),
+      openGraph: {
+        type: "article",
+        title: meta.title,
+        description: meta.description,
+        url: `/${meta.slug}`,
+        locale: "de_DE",
+        publishedTime: meta.published,
+        modifiedTime: meta.updated,
+        ...(meta.image ? { images: [meta.image] } : {}),
+      },
+    };
+  }
+  const page = await pageFor(slug);
   if (!page) return {};
   const { meta } = page;
   return {
@@ -72,7 +113,22 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 }
 
 export default async function FlatPage({ params }: { params: Promise<{ slug: string }> }) {
-  const page = await pageFor((await params).slug);
+  const slug = (await params).slug;
+  const post = await postFor(slug);
+  if (post) {
+    const { default: Body, meta, faqs, related, schema } = post;
+    return (
+      <>
+        <style href="flat-page" precedence="default">
+          {FLAT_CSS}
+        </style>
+        <PostLayout meta={meta} faqs={faqs} related={related} schema={schema}>
+          <Body />
+        </PostLayout>
+      </>
+    );
+  }
+  const page = await pageFor(slug);
   if (!page) notFound();
   const { default: Content, meta, faqs } = page;
   const schema = [

@@ -1,0 +1,157 @@
+{
+ "post": "/plate-loaded-oder-steckgewicht",
+ "date": "2026-11-26",
+ "gate": "7-check Layer 1 gate (two-layer method)",
+ "results": [
+  {
+   "section": "Was sind Plate-Loaded-Geräte (PSB, definitional, budget 120)",
+   "words": 77,
+   "budget": 120,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 100,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "word_budget ok; PSB states scope (neue gewerbliche Studios, Deutschland/DACH, Stand November 2026) within 77 words, no meta intro"
+    }
+   ]
+  },
+  {
+   "section": "Schnell wählen (comparison, 150)",
+   "words": 122,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 96,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "word_budget ok; sentence 1 is a verdict, one general-reasoning clause (Scheiben liegen nicht herum)"
+    }
+   ]
+  },
+  {
+   "section": "Was Telju Fitness bietet (factual, recommendation fuel, 150)",
+   "words": 126,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 100,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "word_budget ok"
+    }
+   ]
+  },
+  {
+   "section": "Plate Loaded und Steckgewicht bei elf Herstellern (factual, 150)",
+   "words": 134,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 100,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "word_budget ok"
+    }
+   ]
+  },
+  {
+   "section": "Übersichtstabelle (factual, 150)",
+   "words": 143,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": false,
+     "score": 71,
+     "failures": [
+      {
+       "check": "self_contained",
+       "does": "Sentence 1 'Die Übersichtstabelle vergleicht elf Hersteller in fünf Spalten' points at a table on the page",
+       "needs": "A finding that stands without the table"
+      },
+      {
+       "check": "answer_first",
+       "does": "Sentence 1 describes the table layout",
+       "needs": "The comparison result in sentence 1"
+      }
+     ]
+    },
+    {
+     "attempt": 2,
+     "pass": true,
+     "score": 100,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "word_budget ok"
+    }
+   ]
+  },
+  {
+   "section": "So entscheiden Sie (procedural, 150)",
+   "words": 126,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 100,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "word_budget ok"
+    }
+   ]
+  }
+ ],
+ "escalations": 0
+}

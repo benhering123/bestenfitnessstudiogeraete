@@ -108,9 +108,9 @@ export function jsonLd(data: Json | Json[]): string {
   return JSON.stringify(data).replace(/</g, "\\u003c");
 }
 
-/** WebPage (money page) or Article JSON-LD for a content page; dates are ISO (YYYY-MM-DD). */
+/** WebPage (money page), Article or BlogPosting (posts) JSON-LD; dates are ISO (YYYY-MM-DD). */
 export function contentPageSchema(page: {
-  type: "WebPage" | "Article";
+  type: "WebPage" | "Article" | "BlogPosting";
   path: string;
   headline: string;
   description: string;
