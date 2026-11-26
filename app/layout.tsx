@@ -37,6 +37,7 @@ export const viewport: Viewport = {
 };
 
 const NAV = [
+  { href: "/fitnessstudio-geraete", label: "Fitnessstudio-Geräte" },
   { href: "/ueber-uns", label: "Über uns" },
   { href: "/kontakt", label: "Kontakt" },
   { href: "/impressum", label: "Impressum" },
