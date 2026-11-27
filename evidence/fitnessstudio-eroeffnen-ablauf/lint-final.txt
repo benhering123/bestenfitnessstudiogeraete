@@ -1,0 +1,38 @@
+
+  DE  |  blog  |  2187 words, 184 sentences, 53 paragraphs
+  Wiener Sachtextformel: 7.7
+  sentences: mean 11.9, spread 4.5, longest 25
+
+  pass  reading level           Wiener Sachtextformel 7.7, cap 9, rewrite above 11
+  pass  sentence length         longest 25 words, cap 25, 0 over
+  pass  length variety          standard deviation 4.5, mean 11.9, longest 25
+  pass  no metronome            16 runs of three near-identical sentence lengths, budget 23
+  pass  banned fillers          0 hits
+  pass  banned words            0 hits
+  pass  banned phrases          0 hits
+  pass  banned structures       0 hits
+  pass  no em dash              0 em dashes, 0 en dashes
+  FAIL  no landing sentence     1 paragraphs end on 4 words or fewer
+  pass  fragment budget         4 fragments, budget 5
+  FAIL  no rule of three        29 three-item lists
+  pass  active voice            2 passive sentences, 1% of the text
+  pass  wh- openers             10 sentences open on a wh- word, 5%
+  note  nominalisation          3.8 per 100 words, cap 2.0
+  note  noun stacks             1 runs of 3+ stacked nouns
+  pass  formatting              0 curly quotes, 0 emoji or symbols
+  pass  sentence case headings  0 of 15 headings use title case
+
+    landing sentence: Keine Rechtsberatung.
+    rule of three: Ein Fitnessstudio eröffnen Sie in acht Schritten: Konzept, Standort, Mietvertrag, Anmeldun
+    rule of three: Bestellen Sie die Geräte erst, wenn Fläche, Genehmigung und Geld feststehen.
+    rule of three: Bevor Sie einen Mietvertrag für ein Fitnessstudio unterschreiben, klären Sie vier Punkte: 
+    rule of three: Die Zielgruppe bestimmt den Studiotyp, etwa Kraftstudio, Studio für Einsteiger oder 24/7-S
+    rule of three: Mit diesen Angaben schreiben Sie einen Businessplan mit Kosten, Beiträgen und Mitgliederza
+    rule of three: Im Mietvertrag für ein Fitnessstudio achten Sie vor allem auf den Nutzungszweck, die Öffnu
+    rule of three: Klären Sie zudem, wer Umbauten an Boden, Lüftung und Sanitär bezahlt und was beim Auszug z
+    rule of three: Fragen Sie vor der Unterschrift, wer unter und über der Fläche wohnt oder arbeitet.
+    rule of three: Beim Ausbau legen Sie Boden, Lüftung und Duschen neu an.
+    rule of three: Bei der Nutzungsänderung prüft das Bauamt unter anderem Brandschutz, Stellplätze und Lärms
+
+  FAIL, 2 hard failures
+

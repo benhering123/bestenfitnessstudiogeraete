@@ -1,0 +1,19 @@
+verify, geraete-fuer-boutique-und-pt-studios, 2026-11-27
+
+H1 keyword-first: "Boutique-Fitnessstudio-Ausstattung: Geräte für Boutique- und PT-Studios"  PASS
+Title 55 chars, description 140 chars                                             PASS
+Internal links in body: 5 (/fitnessstudio-geraete, /plate-loaded-oder-steckgewicht,
+  /geraete-fuer-24-7-fitnessstudios, /geraeteausstattung-nach-studiogroesse,
+  /kraftgeraete-und-cardiogeraete-mix) + /kontakt CTA; related: 3               PASS
+Outbound authority: 2 (de.wikipedia Personal_Training, Fitnessstudio)             PASS
+Competitor source links: SourceLink, rel="nofollow noopener", target _blank       PASS
+Images: 7 figures, manifest alt, width/height, loading=lazy (about 1 per 280 prose words) PASS
+FAQ: 5 Q/A rendered, FAQPage JSON-LD present; ItemList 11; BlogPosting present; no HowTo PASS
+Word count: prose 1,960 (lint), rendered page 3,590 incl. cards and tables
+Draft: draft true, noindex with SHOW_DRAFTS=1; dates 2026-11-26
+Lint final: 0 hard failures except "no rule of three" (34 maker/equipment enumerations, kept)
+Gate: 6/6 Layer 1 blocks pass (98-129 words)
+Build: npm run build exit 0; SHOW_DRAFTS=1 npm run build exit 0
+New DACH rule: no Standort column/line; Panatta card switched from DACH-location line to weniger[2];
+  Precor card no longer cites DACH offices; Telju location stated positively (Lieferung und Montage
+  in DE/AT/CH, Showrooms Dordrecht und Veenendaal)

@@ -1,0 +1,15 @@
+verify, /fitnessstudio-eroeffnen-ablauf, 2026-11-27
+H1 keyword-first: PASS ("Fitnessstudio eröffnen: Ablauf vom Mietvertrag bis zur Eröffnung")
+title 43 chars, description 151 chars
+internal markdown links in body: 9 -> /fitnessstudio-geraete, /fitnessstudio-planung-und-layout, /fitnessstudio-einrichten-worauf-achten, /fitnessgeraete-leasing-worauf-achten, /fitnessstudio-ausstattung-kosten, /telju-komplettausstattung, /geraete-fuer-24-7-fitnessstudios, /telju-studios-beispiele, + CTA /kontakt
+link-map anchors verbatim: 4/4 (all rendered as links with SHOW_DRAFTS=1)
+outbound authoritative: 3 (de.wikipedia.org Gewerbeanmeldung, Nutzungsänderung, Berufsgenossenschaft; new tab, noopener)
+images: 6, all with width/height and loading=lazy, alt from manifest
+table: JSX (.zones), renders as <table>
+FAQ: 5 entries -> FAQPage; HowTo (8 steps) via schema export; BlogPosting + BreadcrumbList from PostLayout
+Pillars disclosure: 1x in article body
+legal: "keine Rechtsberatung" in Stand line, H2 3, H2 4, 2 FAQ answers
+DACH rule (2026-11-27): no Telju DACH-office statements; "Standort" only means the gym's own location
+word count: lint prose 2187; rendered article text ~2580 incl. FAQ, table and CTA
+draft: true; published/updated 2026-11-26
+npm run build: PASS; SHOW_DRAFTS=1 npm run build: PASS

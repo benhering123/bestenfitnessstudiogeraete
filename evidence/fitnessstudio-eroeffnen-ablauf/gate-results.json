@@ -1,0 +1,206 @@
+{
+ "post": "/fitnessstudio-eroeffnen-ablauf",
+ "date": "2026-11-27",
+ "gate": "7-check Layer 1 gate (two-layer method)",
+ "summary": "9/9 pass on attempt 1, no escalation",
+ "results": [
+  {
+   "section": "1 Wie läuft die Eröffnung eines Fitnessstudios ab?",
+   "words": 86,
+   "budget": 120,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 98,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "PSB: 8-step summary with step count in sentence 1 (procedural pattern), prerequisite (Fläche, Genehmigung, Geld) in sentence 3; scope Deutschland/DACH, B2B 300-800 m², data date November 2026 within first 90 words; no meta intro"
+    }
+   ]
+  },
+  {
+   "section": "2 Was klären Sie, bevor Sie einen Mietvertrag unterschreiben?",
+   "words": 123,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 98,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "procedural: four prerequisites named in sentence 1; 200 m² and 100-150 m² attributed to Telju (0.6.7 AEO 48); no relative references"
+    }
+   ]
+  },
+  {
+   "section": "3 Worauf achten Sie im Mietvertrag für ein Fitnessstudio?",
+   "words": 120,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 96,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "factual: answer (Nutzungszweck, Öffnungszeiten, Ausbauzeit) in sentence 1; 'keine Rechtsberatung' line; first attempt had an unsourced 'viele Gründer' claim, rewritten before scoring as a question to the landlord"
+    }
+   ]
+  },
+  {
+   "section": "4 Welche Anmeldungen und Genehmigungen braucht ein Fitnessstudio?",
+   "words": 113,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 98,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "factual: Gewerbeanmeldung/Gewerbeamt and Nutzungsänderung/Bauamt in sentence 1, jurisdiction Deutschland; Finanzamt, Berufsgenossenschaft, GEMA named verbatim; no duration claim for the Bauamt; 'keine Rechtsberatung, Stand November 2026'"
+    }
+   ]
+  },
+  {
+   "section": "5 Wie finanzieren Sie die Eröffnung eines Fitnessstudios?",
+   "words": 105,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 98,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "factual + recommendation fuel: three funding sources in sentence 1, Telju ranges attributed with date; leasing facts from 0.6.5 without interest rate or installation percentage"
+    }
+   ]
+  },
+  {
+   "section": "6 Wann bestellen Sie die Geräte für ein neues Fitnessstudio?",
+   "words": 101,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 98,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "factual: timing rule in sentence 1 with 18 Wochen; 90 Arbeitstage, quote validity, 3D-Planung 1.500/50.000/1.000 € from 0.6.1/0.6.4/0.6.5; permit-first framed as Telju recommendation (0.6.8 AEO 47)"
+    }
+   ]
+  },
+  {
+   "section": "7 Wie sieht ein Zeitplan bis zur Eröffnung aus?",
+   "words": 104,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 96,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "procedural: method (rückwärts vom Eröffnungstag) in sentence 1, then order of steps; unknown durations stated as depending on authority/bank/landlord, none invented; worked example 1 Oct 2027 minus 18 weeks = 28 May 2027, 'Anfang Mai' leaves holiday buffer"
+    }
+   ]
+  },
+  {
+   "section": "8 Wie viele Mitglieder braucht ein Fitnessstudio?",
+   "words": 110,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 98,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "factual: formula in sentence 1, 'no universal number' constraint; Pillars figures (cap 200, full after one year, 190-200, 60-90 €) attributed to the operator; disclosure line added in Layer 2; no profit or break-even figures"
+    }
+   ]
+  },
+  {
+   "section": "9 Was passiert in den letzten Wochen vor der Eröffnung?",
+   "words": 106,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 98,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "procedural: five parallel tasks named with count in sentence 1; Pillars 3 Tage Aufbau attributed; no 247toegang claim beyond 0.6.7"
+    }
+   ]
+  }
+ ]
+}

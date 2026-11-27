@@ -1,0 +1,41 @@
+
+  DE  |  blog  |  2082 words, 183 sentences, 60 paragraphs
+  Wiener Sachtextformel: 8.3
+  sentences: mean 11.4, spread 5.1, longest 24
+
+  pass  reading level           Wiener Sachtextformel 8.3, cap 9, rewrite above 11
+  pass  sentence length         longest 24 words, cap 25, 0 over
+  pass  length variety          standard deviation 5.1, mean 11.4, longest 24
+  pass  no metronome            21 runs of three near-identical sentence lengths, budget 22
+  pass  banned fillers          0 hits
+  pass  banned words            0 hits
+  pass  banned phrases          0 hits
+  pass  banned structures       0 hits
+  pass  no em dash              0 em dashes, 0 en dashes
+  FAIL  no landing sentence     4 paragraphs end on 4 words or fewer
+  FAIL  fragment budget         11 fragments, budget 5
+  FAIL  no rule of three        40 three-item lists
+  pass  active voice            0 passive sentences, 0% of the text
+  pass  wh- openers             5 sentences open on a wh- word, 3%
+  pass  nominalisation          1.6 per 100 words, cap 2.0
+  pass  noun stacks             0 runs of 3+ stacked nouns
+  pass  formatting              0 curly quotes, 0 emoji or symbols
+  note  sentence case headings  7 of 15 headings use title case
+
+    landing sentence: November 2026.
+    landing sentence: Kontrastnähte sind ebenfalls möglich.
+    landing sentence: November 2026.
+    landing sentence: November 2026.
+    rule of three: Mit Kabelzug, Rack, Bank und Kurzhanteln trainiert eine Person den ganzen Körper auf wenig
+    rule of three: Rahmenfarbe, Polster und Logo zeigen diese Marke an jedem Gerät, auch auf den Fotos, die I
+    rule of three: Budget, Planung und Termin hängen zusammen.
+    rule of three: Welche Ausstattung passt, hängt vom Studiotyp ab: PT-Studio, Kraft-Boutique, Studio mit ei
+    rule of three: Der Studiotyp trennt die Auswahl, weil alle elf verglichenen Hersteller Steckgewicht, Plat
+    rule of three: Die elf Hersteller sind Telju Fitness, Atlantis Strength, DHZ Fitness, gym80, Gymleco, Lif
+    rule of three: Rahmenfarbe und Logo nennen fünf von ihnen: Telju Fitness, Atlantis Strength, DHZ Fitness,
+    rule of three: Eigene Cardiogeräte bieten acht Hersteller, ohne Cardio sind Atlantis Strength, gym80 und 
+    rule of three: Die Tabelle ordnet jedem Studiotyp die Hersteller zu, deren Sortiment und Angaben dazu pas
+    rule of three: Gewichtspakete über 200 kg veröffentlichen gym80, Panatta, PRIME Fitness und Technogym.
+
+  FAIL, 3 hard failures
+

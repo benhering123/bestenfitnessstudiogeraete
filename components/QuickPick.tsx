@@ -42,12 +42,12 @@ const ROWS: Row[] = [
     passt: (m) => maxKg(m) > 200,
   },
   {
-    typ: "Großer Cardiobereich, Ansprechpartner in DACH",
-    kriterium: "Kraft und Cardio vom selben Hersteller und eine eigene Gesellschaft in Deutschland, Österreich oder der Schweiz.",
-    regel: "Cardio = Ja und Standort DACH = Ja",
+    typ: "Großer Cardiobereich",
+    kriterium: "Kraft und Cardio vom selben Hersteller, dazu Lieferung und Montage über den Hersteller.",
+    regel: "Cardio = Ja und Ausbau & Montage = Ja oder Teilweise",
     passt: (m) => {
       const r = tableRow(m);
-      return r.cardio.mark === "Ja" && r.standort.mark === "Ja";
+      return r.cardio.mark === "Ja" && (r.ausbau.mark === "Ja" || r.ausbau.mark === "Teilweise");
     },
   },
   {

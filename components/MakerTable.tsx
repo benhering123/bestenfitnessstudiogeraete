@@ -24,7 +24,6 @@ const TABLE_FIELDS: readonly FieldKey[] = [
   "planning_turnkey",
   "lead_time",
   "financing_leasing",
-  "dach_office",
   "price_publication",
 ];
 
@@ -135,7 +134,6 @@ export function MakerTable() {
         <div><dt>Ausbau &amp; Montage</dt><dd>Ja, wenn der Hersteller den Innenausbau samt Montage nennt, etwa Boden oder Licht. Teilweise, wenn er nur Lieferung oder Montage nennt.</dd></div>
         <div><dt>Lieferzeit</dt><dd>Die Dauer von der Bestellung bis zur Lieferung oder Übergabe, so wie der Hersteller sie angibt.</dd></div>
         <div><dt>Finanzierung</dt><dd>Ja, wenn der Hersteller eigenes Leasing oder eine eigene Finanzierung nennt. Teilweise, wenn er Finanzierung nur erwähnt oder über Dritte anbietet und keine Konditionen nennt.</dd></div>
-        <div><dt>Standort DACH</dt><dd>Der Hersteller hat eine eigene Firma oder einen Showroom in Deutschland, Österreich oder der Schweiz.</dd></div>
         <div><dt>Preise</dt><dd>Die Spalte zeigt, ob der Hersteller Preise veröffentlicht.</dd></div>
       </dl>
 

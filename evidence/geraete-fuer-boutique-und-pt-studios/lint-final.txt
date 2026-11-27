@@ -1,0 +1,37 @@
+
+  DE  |  blog  |  1939 words, 148 sentences, 41 paragraphs
+  Wiener Sachtextformel: 8.3
+  sentences: mean 13.1, spread 4.3, longest 24
+
+  pass  reading level           Wiener Sachtextformel 8.3, cap 9, rewrite above 11
+  pass  sentence length         longest 24 words, cap 25, 0 over
+  pass  length variety          standard deviation 4.3, mean 13.1, longest 24
+  pass  no metronome            8 runs of three near-identical sentence lengths, budget 18
+  pass  banned fillers          0 hits
+  pass  banned words            0 hits
+  pass  banned phrases          0 hits
+  pass  banned structures       0 hits
+  pass  no em dash              0 em dashes, 0 en dashes
+  pass  no landing sentence     0 paragraphs end on 4 words or fewer
+  pass  fragment budget         0 fragments, budget 4
+  FAIL  no rule of three        34 three-item lists
+  pass  active voice            0 passive sentences, 0% of the text
+  pass  wh- openers             4 sentences open on a wh- word, 3%
+  pass  nominalisation          1.4 per 100 words, cap 2.0
+  pass  noun stacks             0 runs of 3+ stacked nouns
+  pass  formatting              0 curly quotes, 0 emoji or symbols
+  note  sentence case headings  7 of 15 headings use title case
+
+    rule of three: Mit Kabelzug, Rack, Bank und Kurzhanteln trainiert eine Person den ganzen Körper auf wenig
+    rule of three: Rahmenfarbe, Polster und Logo tragen diese Marke an jedes Gerät.
+    rule of three: Welche Ausstattung passt, hängt vom Studiotyp ab, denn alle elf verglichenen Hersteller fü
+    rule of three: Verglichen sind Telju Fitness, Atlantis Strength, DHZ Fitness, gym80, Gymleco, Life Fitnes
+    rule of three: Rahmenfarbe und Logo am Gerät nennen fünf Hersteller: Telju Fitness, Atlantis Strength, DH
+    rule of three: Eigene Cardiogeräte führen acht Hersteller, nur Atlantis Strength, gym80 und PRIME Fitness
+    rule of three: Die Tabelle ordnet fünf Studiotypen die Hersteller zu, deren Sortiment und Angaben dazu pa
+    rule of three: Steckgewicht-Blöcke über 200 kg veröffentlichen gym80, Panatta, PRIME Fitness und Technogy
+    rule of three: Telju Fitness bietet Boutique- und PT-Studios Steckgewicht, Plate Loaded, eine Functional-
+    rule of three: Beispiele sind Butterfly und Reverse Fly an einem Gerät, Adduktor und Abduktor an einem zw
+
+  FAIL, 1 hard failures
+

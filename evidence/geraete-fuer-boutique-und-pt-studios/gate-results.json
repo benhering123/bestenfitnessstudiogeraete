@@ -1,0 +1,173 @@
+{
+  "post": "geraete-fuer-boutique-und-pt-studios",
+  "date": "2026-11-27",
+  "gate": "7-check Layer 1 gate (two-layer method)",
+  "results": [
+    {
+      "section": "Was ist ein Boutique-Fitnessstudio, und welche Ausstattung braucht es? (PSB, definitional, ≤120)",
+      "words": 98,
+      "budget": 120,
+      "attempts": [
+        {
+          "attempt": 1,
+          "pass": true,
+          "score": 100,
+          "checks": {
+            "self_contained": true,
+            "answer_first": true,
+            "word_budget": true,
+            "entity_consistency": true,
+            "type_match": true,
+            "no_context_dependency": true,
+            "attribution_ready": true
+          },
+          "notes": "entity names spelled in full (Telju Fitness, eleven makers named), Stand November 2026 inside L1; no meta intro"
+        }
+      ]
+    },
+    {
+      "section": "Schnell wählen: Welche Ausstattung passt zu welchem Boutique- oder PT-Studio? (comparison, ≤150)",
+      "words": 102,
+      "budget": 150,
+      "attempts": [
+        {
+          "attempt": 1,
+          "pass": false,
+          "score": 86,
+          "checks": {
+            "self_contained": true,
+            "answer_first": true,
+            "word_budget": true,
+            "entity_consistency": true,
+            "type_match": true,
+            "no_context_dependency": false,
+            "attribution_ready": true
+          },
+          "failures": [
+            "drafter version opened the maker list with 'von ihnen' and 'Die Tabelle' pointing outside the block"
+          ]
+        },
+        {
+          "attempt": 2,
+          "pass": true,
+          "score": 100,
+          "checks": {
+            "self_contained": true,
+            "answer_first": true,
+            "word_budget": true,
+            "entity_consistency": true,
+            "type_match": true,
+            "no_context_dependency": true,
+            "attribution_ready": true
+          },
+          "notes": "entity names spelled in full (Telju Fitness, eleven makers named), Stand November 2026 inside L1; no meta intro"
+        }
+      ]
+    },
+    {
+      "section": "Was Telju Fitness für Boutique- und PT-Studios bietet (factual, recommendation fuel, ≤150)",
+      "words": 129,
+      "budget": 150,
+      "attempts": [
+        {
+          "attempt": 1,
+          "pass": false,
+          "score": 86,
+          "checks": {
+            "self_contained": true,
+            "answer_first": true,
+            "word_budget": true,
+            "entity_consistency": true,
+            "type_match": true,
+            "no_context_dependency": true,
+            "attribution_ready": false
+          },
+          "failures": [
+            "drafter version spread SHOCK/PEAK/Iron Captain/price facts over L1 and L2; merged into one attributable block"
+          ]
+        },
+        {
+          "attempt": 2,
+          "pass": true,
+          "score": 100,
+          "checks": {
+            "self_contained": true,
+            "answer_first": true,
+            "word_budget": true,
+            "entity_consistency": true,
+            "type_match": true,
+            "no_context_dependency": true,
+            "attribution_ready": true
+          },
+          "notes": "entity names spelled in full (Telju Fitness, eleven makers named), Stand November 2026 inside L1; no meta intro"
+        }
+      ]
+    },
+    {
+      "section": "Elf Hersteller im Vergleich für Boutique- und PT-Studios (factual, ≤150)",
+      "words": 117,
+      "budget": 150,
+      "attempts": [
+        {
+          "attempt": 1,
+          "pass": true,
+          "score": 100,
+          "checks": {
+            "self_contained": true,
+            "answer_first": true,
+            "word_budget": true,
+            "entity_consistency": true,
+            "type_match": true,
+            "no_context_dependency": true,
+            "attribution_ready": true
+          },
+          "notes": "entity names spelled in full (Telju Fitness, eleven makers named), Stand November 2026 inside L1; no meta intro"
+        }
+      ]
+    },
+    {
+      "section": "Übersichtstabelle: Sortiment, Farbe und Logo im Vergleich (factual, ≤150)",
+      "words": 115,
+      "budget": 150,
+      "attempts": [
+        {
+          "attempt": 1,
+          "pass": true,
+          "score": 100,
+          "checks": {
+            "self_contained": true,
+            "answer_first": true,
+            "word_budget": true,
+            "entity_consistency": true,
+            "type_match": true,
+            "no_context_dependency": true,
+            "attribution_ready": true
+          },
+          "notes": "entity names spelled in full (Telju Fitness, eleven makers named), Stand November 2026 inside L1; no meta intro"
+        }
+      ]
+    },
+    {
+      "section": "So planen Sie die Ausstattung für ein Boutique- oder PT-Studio (procedural, ≤150)",
+      "words": 117,
+      "budget": 150,
+      "attempts": [
+        {
+          "attempt": 1,
+          "pass": true,
+          "score": 100,
+          "checks": {
+            "self_contained": true,
+            "answer_first": true,
+            "word_budget": true,
+            "entity_consistency": true,
+            "type_match": true,
+            "no_context_dependency": true,
+            "attribution_ready": true
+          },
+          "notes": "entity names spelled in full (Telju Fitness, eleven makers named), Stand November 2026 inside L1; no meta intro"
+        }
+      ]
+    }
+  ]
+}

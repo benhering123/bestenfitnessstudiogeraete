@@ -169,22 +169,21 @@ type Judged = "Ja" | "Teilweise" | "Nein" | "Nicht angegeben";
 //   planung      Ja = the maker plans the layout (2D/3D) itself; Teilweise = planning aids only.
 //   ausbau       Ja = floor, light or interior fit-out plus installation; Teilweise = installation or delivery only.
 //   finanzierung Ja = own financing/leasing offer described; Teilweise = mentioned or via third parties, no terms.
-//   standort     starts with "Ja", "Nein" or is "Nicht angegeben"; the rest is a short place name from dach_office.
 const READINGS: Record<
   string,
-  { planung: Judged; ausbau: Judged; finanzierung: Judged; standort: string; lieferzeit?: string }
+  { planung: Judged; ausbau: Judged; finanzierung: Judged; lieferzeit?: string }
 > = {
-  "telju-fitness": { planung: "Ja", ausbau: "Ja", finanzierung: "Ja", standort: "Nein, Sitz in den Niederlanden", lieferzeit: "Ø 90 Arbeitstage bis zur Übergabe" },
-  atlantis: { planung: "Nicht angegeben", ausbau: "Teilweise", finanzierung: "Nicht angegeben", standort: "Nicht angegeben" },
-  "dhz-fitness": { planung: "Ja", ausbau: "Teilweise", finanzierung: "Teilweise", standort: "Ja, Velten und Berlin" },
-  gym80: { planung: "Teilweise", ausbau: "Teilweise", finanzierung: "Teilweise", standort: "Ja, Gelsenkirchen" },
-  gymleco: { planung: "Ja", ausbau: "Teilweise", finanzierung: "Teilweise", standort: "Nein, Vertriebspartner in DE, AT, CH" },
-  "life-fitness": { planung: "Ja", ausbau: "Nicht angegeben", finanzierung: "Nicht angegeben", standort: "Ja, Unterschleißheim" },
-  "matrix-fitness": { planung: "Ja", ausbau: "Teilweise", finanzierung: "Teilweise", standort: "Ja, Frechen und Regensdorf" },
-  panatta: { planung: "Ja", ausbau: "Ja", finanzierung: "Nicht angegeben", standort: "Nein, Sitz in Italien" },
-  precor: { planung: "Teilweise", ausbau: "Nicht angegeben", finanzierung: "Teilweise", standort: "Ja, Frankfurt, Wien, Lausanne" },
-  "prime-fitness": { planung: "Nicht angegeben", ausbau: "Nicht angegeben", finanzierung: "Nicht angegeben", standort: "Nein, Händler in Großbritannien" },
-  technogym: { planung: "Ja", ausbau: "Teilweise", finanzierung: "Ja", standort: "Ja, Neu-Isenburg" },
+  "telju-fitness": { planung: "Ja", ausbau: "Ja", finanzierung: "Ja", lieferzeit: "Ø 90 Arbeitstage bis zur Übergabe" },
+  atlantis: { planung: "Nicht angegeben", ausbau: "Teilweise", finanzierung: "Nicht angegeben" },
+  "dhz-fitness": { planung: "Ja", ausbau: "Teilweise", finanzierung: "Teilweise" },
+  gym80: { planung: "Teilweise", ausbau: "Teilweise", finanzierung: "Teilweise" },
+  gymleco: { planung: "Ja", ausbau: "Teilweise", finanzierung: "Teilweise" },
+  "life-fitness": { planung: "Ja", ausbau: "Nicht angegeben", finanzierung: "Nicht angegeben" },
+  "matrix-fitness": { planung: "Ja", ausbau: "Teilweise", finanzierung: "Teilweise" },
+  panatta: { planung: "Ja", ausbau: "Ja", finanzierung: "Nicht angegeben" },
+  precor: { planung: "Teilweise", ausbau: "Nicht angegeben", finanzierung: "Teilweise" },
+  "prime-fitness": { planung: "Nicht angegeben", ausbau: "Nicht angegeben", finanzierung: "Nicht angegeben" },
+  technogym: { planung: "Ja", ausbau: "Teilweise", finanzierung: "Ja" },
 };
 
 // Short price lines where a figure or a list is published; every other maker must read "Keine Preise …".
@@ -221,7 +220,6 @@ export const TABLE_COLUMNS = [
   { id: "ausbau", label: "Ausbau & Montage", group: "Projekt" },
   { id: "lieferzeit", label: "Lieferzeit", group: "Projekt" },
   { id: "finanzierung", label: "Finanzierung", group: "Projekt" },
-  { id: "standort", label: "Standort DACH", group: "Projekt" },
   { id: "preise", label: "Preise", group: "Projekt" },
 ] as const;
 
@@ -242,7 +240,6 @@ export function tableRow(m: Maker): Record<ColumnId, Cell> {
       ? { ...judged(m, "lead_time", r.lieferzeit), mark: null }
       : judged(m, "lead_time", "Nicht angegeben"),
     finanzierung: judged(m, "financing_leasing", r.finanzierung),
-    standort: judged(m, "dach_office", r.standort),
     preise: priceCell(m),
   };
 }
