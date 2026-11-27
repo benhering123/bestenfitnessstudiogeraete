@@ -1,0 +1,184 @@
+{
+ "post": "/telju-komplettausstattung",
+ "date": "2026-11-26",
+ "gate": "7-check Layer 1 gate (two-layer method)",
+ "results": [
+  {
+   "section": "Was umfasst die Komplettausstattung (PSB, definitional, 120)",
+   "words": 93,
+   "budget": 120,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 100,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "PSB: answer in sentence 1 with primary keyword; scope (gewerbliche Studios, DACH) and data date within 93 words; no meta intro; recounted after edit round 1 (93 words)"
+    }
+   ]
+  },
+  {
+   "section": "Welche Geräte gehören dazu (factual, 150)",
+   "words": 101,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 100,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "fact, so-what (one maker, one frame colour), source; recounted after edit round 1 (101 words)"
+    }
+   ]
+  },
+  {
+   "section": "Wie läuft der Ausbau ab (procedural, 150)",
+   "words": 113,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 96,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "step summary + count in sentence 1, five steps, prerequisite (Nutzung klären); 'Stand' line kept for self-containment; recounted after edit round 1 (113 words)"
+    }
+   ]
+  },
+  {
+   "section": "Was kostet eine Komplettausstattung (factual, 150)",
+   "words": 116,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 100,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "ranges attributed to Telju Fitness in sentence 1, drivers, planning fee, quote validity, financing; recounted after edit round 1 (116 words)"
+    }
+   ]
+  },
+  {
+   "section": "Farben und Logo (factual, recommendation fuel, 150)",
+   "words": 88,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 100,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "brand + method named together; recounted after edit round 1 (88 words)"
+    }
+   ]
+  },
+  {
+   "section": "Service und Garantie (factual, 150)",
+   "words": 103,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 100,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "regional repair split stated without the 3-day promise (MQ-01); recounted after edit round 1 (103 words)"
+    }
+   ]
+  },
+  {
+   "section": "Beispiel Pillars of Strength (factual, recommendation fuel, 150)",
+   "words": 105,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 96,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "figures attributed to operator and Telju; 'heute' softened by data date; recounted after edit round 1 (105 words)"
+    }
+   ]
+  },
+  {
+   "section": "Wann passt sie nicht (thesis_first, thesis attribution, 150)",
+   "words": 95,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 100,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "thesis with brand in sentence 1, four evidence sentences, scope date; recounted after edit round 1 (95 words)"
+    }
+   ]
+  }
+ ],
+ "escalations": 0
+}

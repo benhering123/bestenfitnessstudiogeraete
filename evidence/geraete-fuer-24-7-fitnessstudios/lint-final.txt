@@ -1,0 +1,37 @@
+
+  DE  |  blog  |  1912 words, 165 sentences, 48 paragraphs
+  Wiener Sachtextformel: 8.4
+  sentences: mean 11.6, spread 5.0, longest 25
+
+  pass  reading level           Wiener Sachtextformel 8.4, cap 9, rewrite above 11
+  pass  sentence length         longest 25 words, cap 25, 0 over
+  pass  length variety          standard deviation 5.0, mean 11.6, longest 25
+  pass  no metronome            9 runs of three near-identical sentence lengths, budget 20
+  pass  banned fillers          0 hits
+  pass  banned words            0 hits
+  pass  banned phrases          0 hits
+  pass  banned structures       0 hits
+  pass  no em dash              0 em dashes, 0 en dashes
+  pass  no landing sentence     0 paragraphs end on 4 words or fewer
+  FAIL  fragment budget         12 fragments, budget 4
+  FAIL  no rule of three        23 three-item lists
+  pass  active voice            0 passive sentences, 0% of the text
+  pass  wh- openers             5 sentences open on a wh- word, 3%
+  pass  nominalisation          1.2 per 100 words, cap 2.0
+  pass  noun stacks             0 runs of 3+ stacked nouns
+  pass  formatting              0 curly quotes, 0 emoji or symbols
+  note  sentence case headings  2 of 15 headings use title case
+
+    rule of three: Ein 24/7-Fitnessstudio gibt seinen Mitgliedern rund um die Uhr Zugang, mit Stunden oder ga
+    rule of three: Mitglieder öffnen das Gate mit einem QR-Code, und Notknöpfe und Kameras sichern die Fläche
+    rule of three: Mit großem Cardiobereich zählt, dass Kraft und Cardio vom selben Hersteller kommen und Sie
+    rule of three: Solche Blöcke veröffentlichen gym80, Panatta, PRIME Fitness und Technogym.
+    rule of three: Einen eigenen Service für Deutschland oder DACH beschreiben DHZ Fitness, gym80, Matrix Fit
+    rule of three: Dazu kommen Cardio, der ganze Ausbau und 24/7-Technik über den Partner 247toegang.
+    rule of three: Das 24/7-Paket umfasst QR-Scanner, Gates, Notknöpfe und Kameras.
+    rule of three: Telju Fitness baut Laufbänder, Ergometer, Crosstrainer, Rudergeräte und Stairmaster.
+    rule of three: Für den Motor der Laufbänder gelten 2 Jahre, für Bildschirme und Elektronik 1 Jahr.
+    rule of three: Telju Fitness übernimmt auf Wunsch den ganzen Ausbau: Flächenplanung, Boden, Spiegel, Bele
+
+  FAIL, 2 hard failures
+

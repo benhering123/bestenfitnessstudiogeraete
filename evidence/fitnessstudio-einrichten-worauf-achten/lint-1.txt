@@ -1,0 +1,39 @@
+
+  DE  |  blog  |  2045 words, 156 sentences, 63 paragraphs
+  Wiener Sachtextformel: 7.9
+  sentences: mean 13.1, spread 5.1, longest 29
+
+  pass  reading level           Wiener Sachtextformel 7.9, cap 9, rewrite above 11
+  FAIL  sentence length         longest 29 words, cap 25, 1 over
+  pass  length variety          standard deviation 5.1, mean 13.1, longest 29
+  pass  no metronome            12 runs of three near-identical sentence lengths, budget 19
+  pass  banned fillers          0 hits
+  pass  banned words            0 hits
+  FAIL  banned phrases          1 hits
+  pass  banned structures       0 hits
+  pass  no em dash              0 em dashes, 0 en dashes
+  pass  no landing sentence     0 paragraphs end on 4 words or fewer
+  pass  fragment budget         2 fragments, budget 5
+  FAIL  no rule of three        33 three-item lists
+  pass  active voice            0 passive sentences, 0% of the text
+  pass  wh- openers             7 sentences open on a wh- word, 4%
+  note  nominalisation          2.2 per 100 words, cap 2.0
+  pass  noun stacks             0 runs of 3+ stacked nouns
+  pass  formatting              0 curly quotes, 0 emoji or symbols
+  note  sentence case headings  1 of 8 headings use title case
+
+    line 35   banned phrase: außerdem
+    long sentence (29 words): Telju Fitness liefert für alle fünf Zonen: Cardiogeräte, Steckgewicht mit SHOCK und Heavy 
+    rule of three: Ein Fitnessstudio einrichten heißt, die Räume für den Trainingsbetrieb auszubauen und die 
+    rule of three: Zum Ausbau gehören Boden, Licht, Lüftung, Spiegel und Umkleiden.
+    rule of three: Die Geräte verteilen sich auf fünf Zonen: Cardio, Steckgewicht, Plate Loaded, Freihantel u
+    rule of three: Worauf Sie achten müssen, hängt an Ihrer Zielgruppe, an Fläche und Genehmigung und an der 
+    rule of three: Boden, Leitungen, Duschen und Umkleiden bauen Sie einmal ein, und sie bleiben, solange Ihr
+    rule of three: Telju Fitness hat das ganze Studio eingerichtet, mit Geräten, Boden, Licht und dem Studio-
+    rule of three: Ein Fitnessstudio richten Sie in sechs Schritten ein: Konzept, Genehmigung, Grundriss, Aus
+    rule of three: Zuerst legen Sie Zielgruppe und Studiotyp fest, etwa Kraftstudio, Studio für Einsteiger od
+    rule of three: Im dritten Schritt teilt ein Grundriss die Fläche in Empfang, Umkleiden und Trainingszonen
+    rule of three: Danach folgt der Ausbau mit Boden, Licht, Lüftung und Sanitär.
+
+  FAIL, 3 hard failures
+

@@ -1,0 +1,37 @@
+
+  DE  |  blog  |  2103 words, 178 sentences, 68 paragraphs
+  Wiener Sachtextformel: 7.5
+  sentences: mean 11.8, spread 3.4, longest 22
+
+  pass  reading level           Wiener Sachtextformel 7.5, cap 9, rewrite above 11
+  pass  sentence length         longest 22 words, cap 25, 0 over
+  pass  length variety          standard deviation 3.4, mean 11.8, longest 22
+  pass  no metronome            22 runs of three near-identical sentence lengths, budget 22
+  pass  banned fillers          0 hits
+  pass  banned words            0 hits
+  pass  banned phrases          0 hits
+  pass  banned structures       0 hits
+  pass  no em dash              0 em dashes, 0 en dashes
+  pass  no landing sentence     0 paragraphs end on 4 words or fewer
+  pass  fragment budget         1 fragments, budget 5
+  FAIL  no rule of three        17 three-item lists
+  pass  active voice            0 passive sentences, 0% of the text
+  pass  wh- openers             5 sentences open on a wh- word, 3%
+  note  nominalisation          3.2 per 100 words, cap 2.0
+  pass  noun stacks             0 runs of 3+ stacked nouns
+  pass  formatting              0 curly quotes, 0 emoji or symbols
+  note  sentence case headings  3 of 20 headings use title case
+
+    rule of three: Die Wikipedia beschreibt beide Formen genauer, unter Finanzierungsleasing und unter Operat
+    rule of three: Prüfen Sie bei der Wartung, wer Techniker und Ersatzteile bezahlt.
+    rule of three: Es geht um Laufzeit, Anzahlung, Leasingrate, Restwert und Vertragsende, den Umfang, Wartun
+    rule of three: Die Kosten für Fitnessgeräte-Leasing hängen vom Auftragswert ab und von Anzahlung, Laufzei
+    rule of three: Vergleichen Sie Angebote deshalb über die Summe aus Anzahlung, allen Raten und Restwert.
+    rule of three: Matrix Fitness, DHZ Fitness und Precor erwähnen Finanzierung oder Leasing, nennen aber kei
+    rule of three: Atlantis Strength, Life Fitness, Panatta und PRIME Fitness machen auf ihren Websites keine
+    rule of three: Kommt das Leasing vom Hersteller selbst, verhandeln Sie Geräte und Raten mit einem Vertrag
+    rule of three: Fragen Sie im Angebot, welche Grundleasingzeit gilt und wer die Wartung trägt.
+    rule of three: In dieser Zeit laufen Produktion, Lieferung und Montage, und auf Wunsch baut Telju Fitness
+
+  FAIL, 1 hard failures
+

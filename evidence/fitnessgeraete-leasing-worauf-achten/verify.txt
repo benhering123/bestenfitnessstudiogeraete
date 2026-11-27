@@ -1,0 +1,12 @@
+verify /fitnessgeraete-leasing-worauf-achten (2026-11-26, rendered via SHOW_DRAFTS=1 next dev on :3647)
+H1 keyword-first:   PASS  "Fitnessgeräte-Leasing: Worauf Sie beim Vertrag achten sollten" (one H1)
+Title / meta:       PASS  48 chars / 149 chars
+Internal links:     PASS  3 link-map anchors in body (1 renders as text until /fitnessstudio-ausstattung-kosten is published) + /kontakt CTA + hub breadcrumb; related = link map
+Outbound:           PASS  2 Wikipedia (new tab); 7 maker source links nofollow noopener; telju.de followed
+Images:             PASS  6 Telju photos, width/height set, loading=lazy, manifest alt text
+FAQ / schema:       PASS  5 FAQ, JSON-LD BlogPosting + BreadcrumbList + FAQPage
+Word count:         2,103 prose words (lint), ~3,080 rendered incl. tables and sources
+Lint:               write-right DE/blog: 1 hard failure left (rule of three, factual enumerations), reading level 7.5
+Gate:               9/9 Layer 1 blocks pass on attempt 1
+AEO:                67/100
+Build:              npm run build PASS; SHOW_DRAFTS=1 npm run build PASS (route /fitnessgeraete-leasing-worauf-achten generated)

@@ -1,0 +1,37 @@
+
+  DE  |  blog  |  2041 words, 161 sentences, 41 paragraphs
+  Wiener Sachtextformel: 7.9
+  sentences: mean 12.7, spread 4.9, longest 24
+
+  pass  reading level           Wiener Sachtextformel 7.9, cap 9, rewrite above 11
+  pass  sentence length         longest 24 words, cap 25, 0 over
+  pass  length variety          standard deviation 4.9, mean 12.7, longest 24
+  pass  no metronome            14 runs of three near-identical sentence lengths, budget 20
+  pass  banned fillers          0 hits
+  pass  banned words            0 hits
+  pass  banned phrases          0 hits
+  pass  banned structures       0 hits
+  pass  no em dash              0 em dashes, 0 en dashes
+  pass  no landing sentence     0 paragraphs end on 4 words or fewer
+  pass  fragment budget         2 fragments, budget 5
+  FAIL  no rule of three        20 three-item lists
+  pass  active voice            0 passive sentences, 0% of the text
+  pass  wh- openers             7 sentences open on a wh- word, 4%
+  note  nominalisation          2.3 per 100 words, cap 2.0
+  pass  noun stacks             0 runs of 3+ stacked nouns
+  pass  formatting              0 curly quotes, 0 emoji or symbols
+  note  sentence case headings  1 of 15 headings use title case
+
+    rule of three: Zur Komplettausstattung gehören die Flächenplanung, Kraft- und Cardiogeräte, Freihanteln, 
+    rule of three: Das Angebot richtet sich an gewerbliche Studios, auch in Deutschland, Österreich und der S
+    rule of three: Das kann das erste eigene Studio sein, ein zweiter Standort, ein Umbau oder ein Studio für
+    rule of three: Wer Geräte und Ausbau getrennt einkauft, stimmt Bodenleger, Elektriker und Gerätelieferant
+    rule of three: Die Komplettausstattung von Telju Fitness deckt alle Gerätebereiche eines Studios ab: Kraf
+    rule of three: Im Cardiobereich führt Telju Fitness unter anderem Laufbänder, Ergometer, Crosstrainer, Ru
+    rule of three: Dazu kommen Trainingsbänke, Power Racks, Kurz- und Langhanteln und Hantelscheiben.
+    rule of three: Für ein Studio mit Zugang rund um die Uhr kommt die Hardware über den Partner 247toegang: 
+    rule of three: Die 90 Arbeitstage umfassen Produktion, Lieferung und Montage.
+    rule of three: Fragen Sie das Angebot an, wenn Fläche und Eröffnungstermin feststehen, denn es gilt einen
+
+  FAIL, 1 hard failures
+

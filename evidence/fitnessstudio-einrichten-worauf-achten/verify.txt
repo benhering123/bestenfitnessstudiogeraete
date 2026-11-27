@@ -1,0 +1,11 @@
+verify, /fitnessstudio-einrichten-worauf-achten, 2026-11-26
+H1 keyword-first: PASS ("Fitnessstudio einrichten: Worauf Sie bei Geräten und Ausbau achten")
+internal markdown links in body: 8 -> /fitnessstudio-planung-und-layout, /geraete-fuer-24-7-fitnessstudios, /fitnessstudio-geraete, /plate-loaded-oder-steckgewicht, /telju-komplettausstattung, /fitnessstudio-ausstattung-kosten, /fitnessstudio-eroeffnen-ablauf, /fitnessgeraete-leasing-worauf-achten
+link-map anchors verbatim: 4/4
+outbound authoritative: 3 (de.wikipedia.org, new tab, noopener)
+images: 6, all with width/height and loading=lazy
+FAQ: 5 entries in `faqs` export -> FAQPage JSON-LD rendered (with BlogPosting, BreadcrumbList)
+word count: body prose final.md 2059 (lint); rendered article text about 2.5k including FAQ and CTA
+draft: true; published/updated 2026-11-26
+npm run build: PASS (12 pages, draft hidden)
+SHOW_DRAFTS=1 npm run build: PASS (17 pages, post routed)

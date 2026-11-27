@@ -1,0 +1,12 @@
+verify /geraete-fuer-24-7-fitnessstudios, 2026-11-26
+
+H1: "24/7-Fitnessstudio: Welche Geräte den Betrieb ohne Personal tragen" (keyword first). PASS
+Title 56 chars, meta description 145 chars. PASS
+Internal in-body links: 4 markdown links (hub, plate-loaded, mix, Studiogröße; exact link-map anchors) + /kontakt x2.
+  Mix and Studiogröße render as text until published (SmartLink). Related = link-map related (3). PASS
+Outbound: 2 Wikipedia (new tab, noopener); maker sources nofollow noopener via SourceLink. PASS
+Images: 5 (one per ~400 words), manifest alt text, width/height, lazy. PASS
+FAQ: 5 Q/A, FAQPage JSON-LD rendered; ItemList (11), BlogPosting, BreadcrumbList rendered. PASS
+Word count: 1912 prose words (final.md); ~2040 rendered body words excl. cards and table.
+Build checks in MDX: warranty numbers, service readings, cardio and service rows checked against data files.
+npm run build: exit 0 (post excluded as draft). SHOW_DRAFTS=1 npm run build: exit 0 (post routed). PASS

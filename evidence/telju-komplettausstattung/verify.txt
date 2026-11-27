@@ -1,0 +1,10 @@
+verify /telju-komplettausstattung, 2026-11-26 (SHOW_DRAFTS=1 dev render, port 3967)
+H1 keyword-first: yes ("Telju Fitness Komplettausstattung: ...")
+Title 54 chars, description 151 chars
+Words: 2041 prose (lint count incl. FAQ), 161 sentences
+Images: 5, all lazy with width/height and manifest alt text
+Internal links in body: 5 (link map 3/3 exact anchors) + CTA /kontakt; related = 2 link-map paths
+Outbound: 1 Wikipedia, 1 partner (247toegang), 4 telju.de sources
+FAQ: 5 Q/A, FAQPage JSON-LD present; BlogPosting + BreadcrumbList present
+Tables: JSX (warranty table), no GFM pipes in render
+Builds: npm run build PASS; SHOW_DRAFTS=1 npm run build PASS (15 pages)

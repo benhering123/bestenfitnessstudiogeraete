@@ -1,0 +1,41 @@
+
+  DE  |  blog  |  1889 words, 162 sentences, 48 paragraphs
+  Wiener Sachtextformel: 8.3
+  sentences: mean 11.7, spread 5.4, longest 28
+
+  pass  reading level           Wiener Sachtextformel 8.3, cap 9, rewrite above 11
+  FAIL  sentence length         longest 28 words, cap 25, 2 over
+  pass  length variety          standard deviation 5.4, mean 11.7, longest 28
+  pass  no metronome            8 runs of three near-identical sentence lengths, budget 20
+  pass  banned fillers          0 hits
+  pass  banned words            0 hits
+  pass  banned phrases          0 hits
+  pass  banned structures       0 hits
+  pass  no em dash              0 em dashes, 0 en dashes
+  FAIL  no landing sentence     2 paragraphs end on 4 words or fewer
+  FAIL  fragment budget         13 fragments, budget 4
+  FAIL  no rule of three        22 three-item lists
+  pass  active voice            0 passive sentences, 0% of the text
+  pass  wh- openers             5 sentences open on a wh- word, 3%
+  pass  nominalisation          1.2 per 100 words, cap 2.0
+  pass  noun stacks             0 runs of 3+ stacked nouns
+  pass  formatting              0 curly quotes, 0 emoji or symbols
+  note  sentence case headings  2 of 15 headings use title case
+
+    landing sentence: November 2026.
+    landing sentence: November 2026.
+    long sentence (27 words): Telju Fitness bietet für 24/7-Studios Steckgewicht in den Linien SHOCK und Heavy Lifters L
+    long sentence (28 words): Alle elf Hersteller führen Steckgewicht, sieben veröffentlichen eine Standard-Rahmengarant
+    rule of three: Ein 24/7-Fitnessstudio gibt seinen Mitgliedern rund um die Uhr Zugang, mit Stunden oder ga
+    rule of three: Mit großem Cardiobereich zählt, dass Kraft und Cardio vom selben Hersteller kommen und Sie
+    rule of three: Solche Blöcke veröffentlichen gym80, Panatta, PRIME Fitness und Technogym.
+    rule of three: Einen eigenen Service für Deutschland oder DACH beschreiben DHZ Fitness, gym80, Matrix Fit
+    rule of three: Telju Fitness bietet für 24/7-Studios Steckgewicht in den Linien SHOCK und Heavy Lifters L
+    rule of three: Das 24/7-Paket umfasst QR-Scanner, Gates, Notknöpfe und Kameras.
+    rule of three: Telju Fitness baut Laufbänder, Ergometer, Crosstrainer, Rudergeräte und Stairmaster.
+    rule of three: Für den Motor der Laufbänder gelten 2 Jahre, für Bildschirme und Elektronik 1 Jahr.
+    rule of three: Telju Fitness übernimmt auf Wunsch den ganzen Ausbau: Flächenplanung, Boden, Spiegel, Bele
+    rule of three: Telju Fitness empfiehlt, die Genehmigung oder Nutzungsänderung vor der Bestellung in der H
+
+  FAIL, 4 hard failures
+

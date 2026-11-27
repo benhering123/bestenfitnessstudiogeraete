@@ -1,0 +1,479 @@
+import { SourceLink } from "@/components/MakerCard";
+import { describe, isNotStated, isTelju, list, loadMakers, priceLine, shortUrl, sourcesOf, tableRow, text } from "@/lib/makers";
+import { SITE_URL } from "@/lib/schema";
+
+export const meta = {
+  slug: "geraete-fuer-24-7-fitnessstudios",
+  title: "24/7-Fitnessstudio: Geräte für den Betrieb ohne Personal",
+  h1: "24/7-Fitnessstudio: Welche Geräte den Betrieb ohne Personal tragen",
+  description:
+    "Welche Geräte ein 24/7-Fitnessstudio ohne Personal braucht: drei Kriterien, fünf Studiotypen und 11 Hersteller im Vergleich. Stand November 2026.",
+  published: "2026-11-26",
+  updated: "2026-11-26",
+  draft: true,
+  image: "/img/fitnessstudio-shock-kabelzugturm-schwarz.webp",
+};
+
+export const related = [
+  "/plate-loaded-oder-steckgewicht",
+  "/kraftgeraete-und-cardiogeraete-mix",
+  "/geraeteausstattung-nach-studiogroesse",
+];
+
+export const makers = loadMakers();
+
+export const POST = "24/7 post";
+
+export const WARRANTY = {
+  // Short readings of frame_warranty for strength machines. Every number in `short` must appear in
+  // the data text, so a changed data file fails the build instead of leaving a stale value.
+  "telju-fitness": "6 Jahre",
+  atlantis: "10 Jahre",
+  "dhz-fitness": "5 Jahre",
+  gym80: "25 Jahre",
+  gymleco: "Lebenslang",
+  "life-fitness": "10 Jahre",
+  "matrix-fitness": "Nicht angegeben",
+  panatta: "Teilweise: bis 5 Jahre per Servicevertrag",
+  precor: "10 Jahre",
+  "prime-fitness": "Nicht angegeben",
+  technogym: "Nicht angegeben",
+};
+
+export const SERVICE = {
+  // Readings of dach_service. Ja = the maker describes its own service team or office for Germany or
+  // DACH; Teilweise = service described, but via partners or without a statement for DACH;
+  // Nicht angegeben = no service statement found.
+  "telju-fitness": "Teilweise",
+  atlantis: "Teilweise",
+  "dhz-fitness": "Ja",
+  gym80: "Ja",
+  gymleco: "Teilweise",
+  "life-fitness": "Teilweise",
+  "matrix-fitness": "Ja",
+  panatta: "Teilweise",
+  precor: "Ja",
+  "prime-fitness": "Nicht angegeben",
+  technogym: "Ja",
+};
+
+export const QUICK = {
+  // Names in the "Schnell wählen" rows; the build fails if the data no longer supports a row.
+  cardio: ["telju-fitness", "dhz-fitness", "gymleco", "life-fitness", "matrix-fitness", "panatta", "precor", "technogym"],
+  service: ["dhz-fitness", "gym80", "matrix-fitness", "precor", "technogym"],
+};
+
+export const READ = {
+  // Card readings for the 24/7 case. `stark` is written from the data fields named in CARD_KEYS;
+  // `weniger` is an index into the maker's weniger_geeignet_wenn list or a post-specific line.
+  "telju-fitness": {
+    stark: "Steckgewicht mit 1:1-Kraftübertragung (SHOCK, Heavy Lifters Line), Cardio im eigenen Sortiment und 24/7-Technik über den Partner 247toegang im selben Auftrag.",
+    weniger: "Sie einen Techniker von Telju selbst außerhalb der Benelux-Länder und der an die Niederlande grenzenden deutschen Regionen erwarten: Dort repariert ein Servicepartner pro Region.",
+  },
+  atlantis: { stark: "10 Jahre Garantie auf Rahmen, Schweißnähte und die Gewichtsscheiben des Stapels.", weniger: 2 },
+  "dhz-fitness": { stark: "Eigenes Serviceteam, Ersatzteile im deutschen Zentrallager und Cardio der eigenen Linie USAEON.", weniger: 1 },
+  gym80: { stark: "25 Jahre Garantie auf Rahmen-Stabilität und Schweißnaht, Service-Hotline und Rückmeldung eines Technikers werktags innerhalb von 24 Stunden.", weniger: 0 },
+  gymleco: { stark: "PowerBand statt Stahlseil in der 300-Serie, das sich laut Gymleco nicht nachstellen muss, und lebenslange Garantie auf Stahlrahmen.", weniger: 3 },
+  "life-fitness": { stark: "10 Jahre Rahmengarantie auf alle Kraftgeräte, Kraft und Cardio unter einem Dach, Reparaturen durch werkseitig zertifizierte Techniker.", weniger: 1 },
+  "matrix-fitness": { stark: "Service-Reaktionszeitfenster von 48 Stunden mit Ferndiagnose und Asset Management für vernetzte Cardio-Konsolen.", weniger: 2 },
+  panatta: { stark: "Installation, Einweisung des Personals und Wartungsverträge bis zum Full Service mit Komplettgarantie für 5 Jahre.", weniger: 0 },
+  precor: { stark: "Eigener Kundendienst in Deutschland, Serviceverträge nach der Garantie und 10 Jahre Rahmengarantie auf Kraftgeräte.", weniger: 2 },
+  "prime-fitness": { stark: "Steckgewicht bis 229 kg an der Evolution Leg Press und einstellbare Widerstandskurve (SmartStrength).", weniger: 0 },
+  technogym: { stark: "Technischer Support rund um die Uhr per E-Mail, Telefon und online, mit über 1.500 zertifizierten Servicetechnikern vor Ort.", weniger: 2 },
+};
+
+export function warrantyFor(m) {
+  const w = WARRANTY[m.slug];
+  if (!w) throw new Error(`${POST}: no warranty reading for ${m.slug}`);
+  const f = m.fields.frame_warranty;
+  if (isNotStated(f) !== (w === "Nicht angegeben")) throw new Error(`${POST}: ${m.slug} warranty reading "${w}" does not match the data`);
+  const data = text(f);
+  for (const n of w.match(/\d+/g) ?? []) {
+    if (!data.includes(n)) throw new Error(`${POST}: ${m.slug} warranty "${w}" not in data "${data}"`);
+  }
+  if (w === "Lebenslang" && !/lebenslang/i.test(data)) throw new Error(`${POST}: ${m.slug} warranty is not lebenslang in data`);
+  return w;
+}
+
+export function serviceFor(m) {
+  const s = SERVICE[m.slug];
+  if (!s) throw new Error(`${POST}: no service reading for ${m.slug}`);
+  if (isNotStated(m.fields.dach_service) && s !== "Nicht angegeben") {
+    throw new Error(`${POST}: ${m.slug} service reading "${s}" but the data says nicht angegeben`);
+  }
+  return s;
+}
+
+export function weniger(m) {
+  const r = READ[m.slug];
+  if (!r) throw new Error(`${POST}: no card reading for ${m.slug}`);
+  if (typeof r.weniger === "string") return r.weniger;
+  const line = list(m.fields.weniger_geeignet_wenn)[r.weniger];
+  if (!line) throw new Error(`${POST}: ${m.slug} has no weniger_geeignet_wenn[${r.weniger}]`);
+  return line;
+}
+
+export const checked = (() => {
+  const cardio = makers.filter((m) => tableRow(m).cardio.mark === "Ja").map((m) => m.slug).sort();
+  if (cardio.join() !== [...QUICK.cardio].sort().join()) throw new Error(`${POST}: cardio row lists ${QUICK.cardio} but data says ${cardio}`);
+  const service = makers.filter((m) => serviceFor(m) === "Ja").map((m) => m.slug).sort();
+  if (service.join() !== [...QUICK.service].sort().join()) throw new Error(`${POST}: service row lists ${QUICK.service} but readings say ${service}`);
+  for (const m of makers) {
+    warrantyFor(m);
+    weniger(m);
+    if (tableRow(m).steck.mark !== "Ja") throw new Error(`${POST}: ${m.slug} has no selectorised line`);
+  }
+  return true;
+})();
+
+export const CARD_KEYS = ["product_lines_selectorised", "product_lines_cardio", "frame_warranty", "dach_service", "planning_turnkey", "weniger_geeignet_wenn", "price_publication"];
+
+export function Cards() {
+  return (
+    <div className="cards">
+      {makers.map((m) => (
+        <article key={m.slug} className={isTelju(m) ? "card card--lead" : "card"} id={`hersteller-${m.slug}`}>
+          <h3>{text(m.fields.name)}</h3>
+          <p>{describe(m)}</p>
+          <dl>
+            <dt>Stark bei</dt>
+            <dd>{READ[m.slug].stark}</dd>
+            <dt>Weniger geeignet, wenn</dt>
+            <dd>{weniger(m)}</dd>
+            <dt>Preis</dt>
+            <dd>{priceLine(m)}</dd>
+          </dl>
+          <details>
+            <summary>Quellen</summary>
+            <ul>
+              {sourcesOf(m, CARD_KEYS).map((u) => (
+                <li key={u}>
+                  <SourceLink href={u}>{shortUrl(u)}</SourceLink>
+                </li>
+              ))}
+            </ul>
+          </details>
+        </article>
+      ))}
+    </div>
+  );
+}
+
+export function Overview() {
+  const sources = makers.flatMap((m) =>
+    sourcesOf(m, ["product_lines_cardio", "frame_warranty", "dach_service", "planning_turnkey", "price_publication"]).map((u) => [m, u]),
+  );
+  return (
+    <>
+      <div className="overview">
+        <table>
+          <caption>Garantie, Service und Sortiment von elf Herstellern, Stand November 2026</caption>
+          <thead>
+            <tr>
+              <th scope="col">Hersteller</th>
+              <th scope="col">Steckgewicht</th>
+              <th scope="col">Cardio</th>
+              <th scope="col">Rahmengarantie Kraftgeräte</th>
+              <th scope="col">Service in DACH</th>
+              <th scope="col">Ausbau und Montage</th>
+              <th scope="col">Preise</th>
+            </tr>
+          </thead>
+          <tbody>
+            {makers.map((m) => {
+              const row = tableRow(m);
+              return (
+                <tr key={m.slug}>
+                  <th scope="row">{text(m.fields.name)}</th>
+                  <td>{row.steck.text}</td>
+                  <td>{row.cardio.text}</td>
+                  <td>{warrantyFor(m)}</td>
+                  <td>{serviceFor(m)}</td>
+                  <td>{row.ausbau.text}</td>
+                  <td>{row.preise.text}</td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+      <div className="overview__note">
+        <p>
+          „Nicht angegeben“ heißt: Auf den geprüften Seiten des Herstellers fand sich dazu keine Angabe. Service in DACH: „Ja“ heißt,
+          der Hersteller beschreibt einen eigenen Service für Deutschland oder DACH; „Teilweise“ heißt, der Service läuft über
+          Partner oder Händler, oder eine Aussage für DACH fehlt. Ausbau und Montage: „Ja“ heißt Boden, Licht oder Innenausbau plus
+          Montage; „Teilweise“ heißt nur Montage oder Lieferung.
+        </p>
+        <details>
+          <summary>Quellen der Tabelle</summary>
+          <ul>
+            {sources.map(([m, u]) => (
+              <li key={`${m.slug}-${u}`}>
+                {text(m.fields.name)}: <SourceLink href={u}>{shortUrl(u)}</SourceLink>
+              </li>
+            ))}
+          </ul>
+        </details>
+      </div>
+    </>
+  );
+}
+
+export const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: "Hersteller von Fitnessgeräten für 24/7-Studios",
+    itemListOrder: "https://schema.org/ItemListUnordered",
+    numberOfItems: makers.length,
+    itemListElement: makers.map((m, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: text(m.fields.name),
+      url: `${SITE_URL}/geraete-fuer-24-7-fitnessstudios#hersteller-${m.slug}`,
+    })),
+  },
+];
+
+export const faqs = [
+  {
+    "q": "Welche Geräte eignen sich für ein Fitnessstudio ohne Personal?",
+    "a": "Für ein Fitnessstudio ohne Personal eignen sich Geräte mit Steckgewicht und Kabelzüge mit geführter Bewegung. Mitglieder wählen das Gewicht dort mit dem Stecker und brauchen keine Einweisung. Plate Loaded und freie Gewichte planen Sie nur in dem Umfang, den Mitglieder selbst wegräumen."
+  },
+  {
+    "q": "Brauchen 24/7-Studios andere Geräte als Studios mit Personal?",
+    "a": "Ein 24/7-Studio nutzt dieselben gewerblichen Geräte wie ein Studio mit Personal. Die Mischung unterscheidet sich: mehr Steckgewicht und weniger lose Scheiben, weil in manchen Stunden niemand aufräumt."
+  },
+  {
+    "q": "Welche Technik braucht ein 24/7-Fitnessstudio für den Zugang?",
+    "a": "Ein 24/7-Fitnessstudio arbeitet mit QR-Scanner und Gates am Eingang, dazu mit Notknöpfen und Kameras. Sie steuern die Technik über eine App, die eine eigene Monatsgebühr kostet. Ob Sie eine Leitstelle brauchen, hängt vom Aufbau Ihrer Anlage ab."
+  },
+  {
+    "q": "Gilt die Garantie auch bei 24/7-Betrieb?",
+    "a": "Bei Telju Fitness gilt die Garantie bei 24/7-Betrieb unverändert, außer bei Schäden durch Dritte. Bei anderen Herstellern prüfen Sie die Garantiebedingungen und fragen nach, ob sie für Betrieb rund um die Uhr gelten. Lassen Sie sich die Antwort schriftlich geben."
+  },
+  {
+    "q": "Kann ein 24/7-Studio zwischen Betrieb mit und ohne Personal wechseln?",
+    "a": "Ob und wie ein 24/7-Studio zwischen Stunden mit und ohne Personal wechselt, hängt von der gewählten App und Software ab. Fragen Sie den Anbieter der App, bevor Sie die Zugangstechnik bestellen. Die Geräte bleiben in beiden Betriebsformen dieselben."
+  }
+];
+
+<p className="stand">Daten der Hersteller von deren Websites, Stand November 2026.</p>
+
+## Welche Geräte braucht ein 24/7-Fitnessstudio?
+
+Ein 24/7-Fitnessstudio gibt seinen Mitgliedern rund um die Uhr Zugang, mit Stunden oder ganzen Tagen ohne Personal. Für 24/7-Fitnessstudio-Geräte zählen deshalb drei Kriterien:
+
+1. Mitglieder bedienen die Geräte ohne Einweisung: Steckgewicht, geführte Bewegung, kein loses Gewicht.
+2. Haltbarkeit und Service: Garantie, Verschleißteile wie Seile und Polster, und wer wie schnell repariert.
+3. Zugangs- und Sicherheitstechnik: QR-Scanner, Gates, Notknöpfe, Kameras und eine App.
+
+Die Angaben gelten für neue gewerbliche Studios in Deutschland/DACH. Die Daten der Hersteller haben den Stand November 2026 und stammen von deren Websites.
+
+In einem <a href="https://de.wikipedia.org/wiki/Fitnessstudio" target="_blank" rel="noopener">Fitnessstudio</a> ohne Personal steht in manchen Stunden niemand auf der Fläche, der ein Gerät erklärt. Ihre Mitglieder müssen jedes Gerät deshalb aus seiner eigenen Anleitung verstehen. Am Gerät mit Steckgewicht wählen sie das Gewicht mit dem Stecker, und die geführte Bewegung gibt die Bahn vor.
+
+Lose Hantelscheiben und Kurzhanteln bleiben liegen, wenn nach dem Training niemand aufräumt. Fällt nachts ein Gerät aus, bleibt es außer Betrieb, bis ein Techniker kommt. Fragen Sie beim zweiten Kriterium also, wer in Ihrer Region repariert und wie lange die Garantie Seile und Polster deckt.
+
+Die <a href="https://de.wikipedia.org/wiki/Zutrittskontrolle" target="_blank" rel="noopener">Zutrittskontrolle</a> übernimmt in diesen Stunden die Arbeit am Empfang. Mitglieder öffnen das Gate mit einem QR-Code, und Notknöpfe und Kameras sichern die Fläche. Einen Überblick über alle Zonen gibt die Seite darüber, [welche Geräte ein Fitnessstudio braucht](/fitnessstudio-geraete).
+
+<figure className="shot">
+  <img src="/img/fitnessstudio-shock-kabelzugturm-schwarz.webp" alt="Schwarzer Telju-SHOCK-Kabelzugturm in einem Fitnessstudio mit gelber Deckenbeleuchtung" width="1000" height="666" loading="lazy" decoding="async" />
+  <figcaption>Kabelzugturm mit Steckgewicht: Das Gewicht bleibt im Block.</figcaption>
+</figure>
+
+## Schnell wählen: Welche Geräte und Hersteller passen zu welchem 24/7-Studio?
+
+Für den Betrieb ohne Personal überwiegt Steckgewicht, weil das Gewicht im Block bleibt und keine Scheiben herumliegen. Steckgewicht-Linien führen alle elf verglichenen Hersteller, also trennt der Studiotyp die Wahl. Ein kleines 24/7-Studio bis 300 m² plant Steckgewicht und Kabelzüge und richtet die Zugangstechnik von Anfang an ein. Mit großem Cardiobereich zählt, dass Kraft und Cardio vom selben Hersteller kommen und Sie einen Ansprechpartner für Reparaturen haben. Kraftstudios, deren Mitglieder auch nachts schwer trainieren, brauchen Steckgewicht-Blöcke über 200 kg. Solche Blöcke veröffentlichen gym80, Panatta, PRIME Fitness und Technogym. Einen eigenen Service für Deutschland oder DACH beschreiben DHZ Fitness, gym80, Matrix Fitness, Precor und Technogym. Die Zuordnung gilt für neue gewerbliche Studios in Deutschland/DACH. Grundlage sind Daten vom 25. und 26. November 2026 von den Websites der Hersteller.
+
+<div className="zones">
+  <table>
+    <caption>Schnell wählen: Geräte und Hersteller nach 24/7-Studiotyp</caption>
+    <thead>
+      <tr>
+        <th scope="col">Studiotyp</th>
+        <th scope="col">Worauf es ankommt</th>
+        <th scope="col">Passende Hersteller</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Kleines 24/7-Studio bis 300 m², meist ohne Personal</th>
+        <td>Steckgewicht und Kabelzüge, wenige Plate-Loaded-Geräte, Zugangstechnik von Anfang an</td>
+        <td>Steckgewicht-Linien aller elf Hersteller; bei Telju Fitness SHOCK, 24/7-Technik über den Partner 247toegang</td>
+      </tr>
+      <tr>
+        <th scope="row">24/7-Studio mit großem Cardiobereich</th>
+        <td>Kraft und Cardio vom selben Hersteller, ein Ansprechpartner für Reparaturen</td>
+        <td>Cardio im eigenen Sortiment: Telju Fitness, DHZ Fitness, Gymleco, Life Fitness, Matrix Fitness, Panatta, Precor, Technogym</td>
+      </tr>
+      <tr>
+        <th scope="row">Kraftstudio mit schweren Lasten, auch nachts</th>
+        <td>Steckgewicht-Blöcke über 200 kg statt loser Scheiben</td>
+        <td>gym80, Panatta, PRIME Fitness, Technogym (Block über 200 kg veröffentlicht)</td>
+      </tr>
+      <tr>
+        <th scope="row">Betreiber, die den Service in Deutschland vorab klären wollen</th>
+        <td>Eigener Service für Deutschland oder DACH beschrieben</td>
+        <td>DHZ Fitness, gym80, Matrix Fitness, Precor, Technogym</td>
+      </tr>
+      <tr>
+        <th scope="row">Neubau mit 300 bis 800 m² aus einer Hand</th>
+        <td>Planung, Boden, Licht, Montage und 24/7-Technik in einem Auftrag</td>
+        <td>Ausbau mit Boden und Licht beschreiben Telju Fitness und Panatta; 24/7-Technik über einen Partner nennt Telju Fitness</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+In der Zeile für schwere Lasten fehlt Telju Fitness. Die Heavy Lifters Line geht bis 160 kg, und nur die horizontale Beinpresse gibt es optional mit 200 kg.
+
+Auch in der Zeile zum Service steht Telju Fitness nicht. Eigene Techniker von Telju Fitness arbeiten im Benelux und in den deutschen Regionen an der Grenze zu den Niederlanden. In allen anderen Regionen repariert ein Servicepartner je Region.
+
+Wie Sie beide Gerätetypen in einem Studio mischen, zeigt der Vergleich [Plate-Loaded-Geräte oder Steckgewicht](/plate-loaded-oder-steckgewicht).
+
+<figure className="shot shot--narrow">
+  <img src="/img/telju-shock-beinstrecker.webp" alt="Telju-SHOCK-Beinstrecker mit Steckgewicht" width="700" height="467" loading="lazy" decoding="async" />
+  <figcaption>Beinstrecker mit Steckgewicht: Mitglieder stellen das Gewicht mit dem Stecker ein.</figcaption>
+</figure>
+
+## Was Telju Fitness für 24/7-Studios bietet
+
+Telju Fitness bietet für 24/7-Studios Steckgewicht in den Linien SHOCK und Heavy Lifters Line mit 1:1-Kraftübertragung. Dazu kommen Cardio, der ganze Ausbau und 24/7-Technik über den Partner 247toegang. Telju Fitness ist ein spanischer Hersteller und baut seit 1985 Fitnessgeräte, in Fabriken in Alcabón und Torrijos. Telju Fitness verkauft direkt über Telju Fitness BeNeLux B.V. in Moerdijk (Niederlande). An beiden Steckgewicht-Linien bleibt das Gewicht im Block, und das passt zu Stunden ohne Personal. Auf Rahmen und Metallstruktur der Kraftgeräte gibt Telju Fitness 6 Jahre Garantie. Die Garantie gilt bei Betrieb rund um die Uhr unverändert, außer bei Schäden durch Dritte. Von der Auftragsbestätigung bis zur Übergabe vergehen im Schnitt 90 Arbeitstage. Alle Angaben zu Telju Fitness haben den Stand November 2026 und stammen vom Hersteller selbst.
+
+### Steckgewicht für Stunden ohne Personal
+
+SHOCK ist die Steckgewicht-Linie von Telju Fitness und überträgt die Kraft 1:1. Mitglieder ziehen am Griff also genau das Gewicht, das sie gesteckt haben.
+
+Jedes SHOCK-Gerät gibt es auch in der Heavy Lifters Line, als schwerere Version mit Steckgewicht bis 160 kg. 200 kg gibt es optional nur an der horizontalen Beinpresse.
+
+An beiden Linien bleibt das Gewicht im Block, und Mitglieder ändern es mit dem Stecker. Nach dem Satz liegt am Gerät nichts herum, das jemand wegräumen muss.
+
+### 24/7-Technik über 247toegang
+
+Das 24/7-Paket umfasst QR-Scanner, Gates, Notknöpfe und Kameras. Die Hardware liefert und montiert 247toegang, ein fester Partner von Telju Fitness, zusammen mit dem Ausbau.
+
+Sie steuern die Technik über eine App, und jede App kostet je nach Anbieter eine eigene Monatsgebühr. Die meisten Apps nehmen auch Zahlungen für Tagespässe an. Telju Fitness empfiehlt die App Openpoort, die Funktionen für Betreiber und für den täglichen Betrieb hat.
+
+Ob Sie eine Leitstelle brauchen, hängt vom Aufbau Ihrer Anlage ab. Leasen können Sie die Technik, aber nicht über Telju. In vielen Fällen arbeitet sie mit einem vorhandenen Drehkreuz zusammen.
+
+Den Wechsel zwischen Stunden mit und ohne Personal regelt die gewählte App und Software. Klären Sie diesen Punkt mit dem Anbieter der App.
+
+### Garantie bei 24/7-Betrieb
+
+Jedes Gerät von Telju Fitness hat ohne Aufpreis ein Standard-Garantiepaket:
+
+- Rahmen und Metallstruktur: 6 Jahre
+- Gewichtsblöcke und Rollen: 2 Jahre
+- bewegliche Teile und Griffe: 1 Jahr
+- Polster und Seile: 6 Monate
+- Struktur der Cardiogeräte: unbegrenzt
+
+Die Garantie deckt Teile, die Anfahrt des Technikers und die Arbeitszeit. Sie gilt bei 24/7-Betrieb unverändert, außer bei Schäden durch Dritte, und beginnt mit der Übergabe.
+
+### Service und Wartung
+
+Im Benelux und in den deutschen Regionen an der Grenze zu den Niederlanden repariert Telju Fitness selbst, innerhalb von 3 Arbeitstagen. In den übrigen Regionen arbeitet Telju Fitness mit einem Servicepartner je Region.
+
+Eine feste Lieferzeit für Ersatzteile sagt Telju Fitness nicht zu. Die Teile kommen direkt vom Hersteller.
+
+Im Wartungspaket prüft ein Techniker einmal im Jahr alle Geräte, und der Preis richtet sich nach der Größe des Studios. Ein deutschsprachiges Team erreichen Sie telefonisch täglich außer sonntags von 8:00 bis 19:00 Uhr.
+
+### Cardio aus derselben Hand
+
+Telju Fitness baut Laufbänder, Ergometer, Crosstrainer, Rudergeräte und Stairmaster. Damit kommen Kraft und Cardio vom selben Hersteller, und Sie haben für Reparaturen einen Ansprechpartner.
+
+Auf die Struktur der Cardiogeräte gibt Telju Fitness eine unbegrenzte Garantie. Für den Motor der Laufbänder gelten 2 Jahre, für Bildschirme und Elektronik 1 Jahr.
+
+<figure className="shot shot--narrow">
+  <img src="/img/telju-rudergeraet-luftwiderstand.webp" alt="Telju-Rudergerät mit Luftwiderstand" width="700" height="467" loading="lazy" decoding="async" />
+  <figcaption>Rudergerät mit Luftwiderstand aus dem Cardio-Sortiment von Telju Fitness.</figcaption>
+</figure>
+
+### Ausbau und 90 Arbeitstage
+
+Telju Fitness übernimmt auf Wunsch den ganzen Ausbau: Flächenplanung, Boden, Spiegel, Beleuchtung, Lieferung, Montage und 24/7-Technik. Der Gym-Konfigurator ist kostenlos. Die 3D-Planung kostet 1.500 €, und bei Bestellungen über 50.000 € rechnet Telju Fitness den vollen Betrag an, sonst 1.000 €.
+
+Von der Auftragsbestätigung bis zur Übergabe vergehen im Schnitt 90 Arbeitstage, mit Individualisierung. Eigene Farbe und Logo verlängern diese Zeit nicht. In diesen Tagen baut Telju Fitness den Innenraum aus und montiert die Geräte, sobald sie ankommen.
+
+Für eine Eröffnung in wenigen Wochen passt Telju Fitness deshalb nicht. Telju Fitness empfiehlt, die Genehmigung oder Nutzungsänderung vor der Bestellung in der Hand zu haben.
+
+### Beispiel: HolyFit in Arnhem
+
+HolyFit in Arnhem ist ein kleines 24/7-Studio und hat 2024 eröffnet. Das Studio ist ein Neubau im ersten Stock einer umgebauten Kirche, und Telju Fitness hat es ganz eingerichtet:
+
+- 8 Stationen mit Steckgewicht: 2 Ruderzüge, 2 Latzüge, 2 Kabelzüge als Crossover und 2 einzelne Kabelzüge
+- Beinstrecker und Beinbeuger als Kombination
+- horizontale Beinpresse mit 200 kg
+- Kurzhantelablage, 3 verstellbare Bänke, Squat Rack sowie Dip- und Klimmzugstation
+- Boden und Licht, dazu das Logo
+
+HolyFit setzt damit vor allem auf Steckgewicht. Das passt zu den Stunden, in denen niemand vom Personal im Studio ist.
+
+<figure className="shot">
+  <img src="/img/fitnessstudio-kirche-kabelzugstationen-buntglasfenster.webp" alt="Fitnessstudio in einer umgebauten Kirche mit Telju-Kabelzugstationen vor einem Buntglasfenster" width="1000" height="667" loading="lazy" decoding="async" />
+  <figcaption>Kabelzugstationen in einer umgebauten Kirche.</figcaption>
+</figure>
+
+## Elf Hersteller im Vergleich für 24/7-Studios
+
+Alle elf verglichenen Hersteller führen Steckgewicht-Linien: Telju Fitness, Atlantis Strength, DHZ Fitness, gym80, Gymleco, Life Fitness, Matrix Fitness, Panatta, Precor, PRIME Fitness und Technogym. Acht haben eigene Cardiogeräte, Atlantis Strength, gym80 und PRIME Fitness führen keine. Eine Standard-Rahmengarantie für Kraftgeräte veröffentlichen sieben Hersteller, von 5 Jahren bis lebenslang. Panatta verlängert die Garantie über einen Servicevertrag auf bis zu 5 Jahre, und Matrix Fitness, PRIME Fitness und Technogym veröffentlichen keine. Einen Einstiegspreis in Euro nennt nur Telju Fitness: Einzelgeräte ab 1.800 €. PRIME Fitness veröffentlicht Preise in US-Dollar, alle anderen nennen Preise auf Anfrage. Telju Fitness steht zuerst, weil Telju Fitness BeNeLux B.V. diese Website betreibt. Die Daten stammen vom 25. und 26. November 2026 von den Websites der Hersteller. Die übrigen zehn folgen alphabetisch, und die Reihenfolge ist keine Rangliste.
+
+<Cards />
+
+Die Felder "Stark bei", "Weniger geeignet, wenn" und "Preis" beziehen sich auf den Betrieb ohne Personal. Jede Karte nennt ihre Quellen, damit Sie jede Angabe auf der Website des Herstellers nachprüfen können.
+
+## Übersichtstabelle: Garantie, Service und Sortiment
+
+Alle elf Hersteller führen Steckgewicht, und sieben veröffentlichen eine Standard-Rahmengarantie. Einen eigenen Service für Deutschland oder DACH beschreiben fünf: DHZ Fitness, gym80, Matrix Fitness, Precor und Technogym. Die Tabelle zeigt je Hersteller Steckgewicht, Cardio, Rahmengarantie Kraftgeräte, Service in DACH, Ausbau und Montage sowie Preise. "Teilweise" in der Spalte zum Service heißt: Der Hersteller beschreibt einen Service, aber über Partner oder ohne Aussage für DACH. "Nicht angegeben" heißt: Auf den geprüften Seiten fand sich dazu keine Angabe. Telju Fitness steht dort auf "Teilweise", weil eigene Techniker nur im Benelux und in den deutschen Grenzregionen zu den Niederlanden arbeiten. Die Daten stammen vom 25. und 26. November 2026 von den Websites der Hersteller. Telju Fitness steht zuerst, die übrigen Hersteller folgen alphabetisch.
+
+<Overview />
+
+## So planen Sie die Geräte für ein 24/7-Studio
+
+Sie planen die Geräte für ein 24/7-Studio in fünf Schritten:
+
+1. Legen Sie fest, welche Stunden mit und welche ohne Personal laufen.
+2. Decken Sie jede Muskelgruppe mit Steckgewicht und Kabelstationen ab.
+3. Begrenzen Sie Plate Loaded und freie Gewichte auf das, was Mitglieder selbst wegräumen, und planen Sie Racks und Ablagen ein.
+4. Klären Sie Service, Garantie bei Betrieb rund um die Uhr und Ersatzteile schriftlich.
+5. Zeichnen Sie Zugangstechnik und Kameras zusammen mit den Geräten in den Grundriss.
+
+Vorher brauchen Sie den Grundriss mit der Fläche in m², eine Schätzung, wie viele Mitglieder in der Spitzenzeit gleichzeitig trainieren, und den Eröffnungstermin. Mit diesen Angaben vergleichen Sie die Angebote verschiedener Hersteller auf derselben Grundlage. Die Schritte gelten für neue gewerbliche Studios in Deutschland/DACH.
+
+Rechnen Sie mit der Zahl der Mitglieder, die in Ihrer Spitzenzeit gleichzeitig trainieren. In den Stunden ohne Personal braucht jedes dieser Mitglieder ein Gerät, das es ohne Hilfe bedient. Daraus ergibt sich, wie viele Stationen mit Steckgewicht und Kabelzug Ihre Fläche tragen muss.
+
+Der Eröffnungstermin grenzt die Hersteller ein. Bei Telju Fitness planen Sie im Schnitt 90 Arbeitstage von der Auftragsbestätigung bis zur Übergabe ein.
+
+Wie viel Fläche der Cardiobereich bekommt, klärt der Beitrag zum [Verhältnis von Kraft- zu Cardiogeräten](/kraftgeraete-und-cardiogeraete-mix). Wie viele Stationen auf Ihre Fläche passen, zeigt die Seite zur [Geräteanzahl nach Studiogröße](/geraeteausstattung-nach-studiogroesse).
+
+<figure className="shot">
+  <img src="/img/fitnessstudio-kirche-racks-buntglas-dunkel.webp" alt="Kraftbereich mit Racks und Kabelzügen in einer umgebauten Kirche, im Hintergrund ein Buntglasfenster" width="1000" height="666" loading="lazy" decoding="async" />
+  <figcaption>Racks und Ablagen gehören in den Grundriss, damit Mitglieder selbst aufräumen können.</figcaption>
+</figure>
+
+### Fragen für jedes Angebotsgespräch
+
+1. Gilt die Garantie unverändert bei Betrieb rund um die Uhr?
+2. Wer repariert in Ihrer Region, und wie schnell?
+3. Welche Verschleißteile, etwa Seile und Polster, deckt die Garantie, und wie lange?
+4. Ist die Zugangstechnik im Angebot, und wer liefert und wartet sie?
+5. Welchen Liefertermin bestätigt der Hersteller schriftlich?
+
+## Häufige Fragen zu Geräten für 24/7-Studios
+
+<div className="faq">
+  {faqs.map((f) => (
+    <section key={f.q}>
+      <h3>{f.q}</h3>
+      <p>{f.a}</p>
+    </section>
+  ))}
+</div>
+
+<aside className="cta" aria-labelledby="cta-titel">
+  <p className="cta__title" id="cta-titel">Geräte für Ihr 24/7-Studio anfragen</p>
+  <p>Schicken Sie Fläche, Studiotyp, die Stunden ohne Personal und Ihren Eröffnungstermin über das <a href="/kontakt">Kontaktformular</a>. Telju Fitness antwortet innerhalb von 24 Stunden mit einem Angebot, das einen Monat gilt.</p>
+  <p><a className="cta__button" href="/kontakt">Anfrage stellen</a></p>
+</aside>
+
+<p className="tm">Markennamen gehören ihren Inhabern, und die Nennung dient dem Vergleich. Alle Fotos zeigen Geräte von Telju Fitness.</p>

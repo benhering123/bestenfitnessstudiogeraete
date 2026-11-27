@@ -1,0 +1,91 @@
+{
+  "$comment": "Publish queue for this site. startDate null means not scheduled. An entry is due on its date, or on startDate + offsetDays when date is null. status: queued | published | failed. Ask before changing the order.",
+  "site": "https://xn--bestenfitnessstudiogerte-ccc.de",
+  "startDate": null,
+  "entries": [
+    {
+      "slug": "plate-loaded-oder-steckgewicht",
+      "week": 1,
+      "offsetDays": 1,
+      "date": null,
+      "status": "queued"
+    },
+    {
+      "slug": "fitnessgeraete-leasing-worauf-achten",
+      "week": 1,
+      "offsetDays": 4,
+      "date": null,
+      "status": "queued"
+    },
+    {
+      "slug": "fitnessstudio-einrichten-worauf-achten",
+      "week": 2,
+      "offsetDays": 9,
+      "date": null,
+      "status": "queued"
+    },
+    {
+      "slug": "geraete-fuer-24-7-fitnessstudios",
+      "week": 3,
+      "offsetDays": 14,
+      "date": null,
+      "status": "queued"
+    },
+    {
+      "slug": "telju-komplettausstattung",
+      "week": 3,
+      "offsetDays": 17,
+      "date": null,
+      "status": "queued"
+    },
+    {
+      "slug": "kraftgeraete-und-cardiogeraete-mix",
+      "week": 4,
+      "offsetDays": 22,
+      "date": null,
+      "status": "queued"
+    },
+    {
+      "slug": "fitnessstudio-ausstattung-kosten",
+      "week": 4,
+      "offsetDays": 25,
+      "date": null,
+      "status": "queued"
+    },
+    {
+      "slug": "geraeteausstattung-nach-studiogroesse",
+      "week": 5,
+      "offsetDays": 30,
+      "date": null,
+      "status": "queued"
+    },
+    {
+      "slug": "fitnessstudio-planung-und-layout",
+      "week": 6,
+      "offsetDays": 35,
+      "date": null,
+      "status": "queued"
+    },
+    {
+      "slug": "fitnessstudio-eroeffnen-ablauf",
+      "week": 6,
+      "offsetDays": 38,
+      "date": null,
+      "status": "queued"
+    },
+    {
+      "slug": "geraete-fuer-boutique-und-pt-studios",
+      "week": 7,
+      "offsetDays": 43,
+      "date": null,
+      "status": "queued"
+    },
+    {
+      "slug": "telju-studios-beispiele",
+      "week": 7,
+      "offsetDays": 46,
+      "date": null,
+      "status": "queued"
+    }
+  ]
+}

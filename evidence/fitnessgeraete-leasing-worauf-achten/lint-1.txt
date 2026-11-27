@@ -1,0 +1,41 @@
+
+  DE  |  blog  |  2093 words, 181 sentences, 68 paragraphs
+  Wiener Sachtextformel: 7.5
+  sentences: mean 11.6, spread 4.0, longest 27
+
+  pass  reading level           Wiener Sachtextformel 7.5, cap 9, rewrite above 11
+  FAIL  sentence length         longest 27 words, cap 25, 1 over
+  pass  length variety          standard deviation 4.0, mean 11.6, longest 27
+  note  no metronome            23 runs of three near-identical sentence lengths, budget 22
+  pass  banned fillers          0 hits
+  pass  banned words            0 hits
+  pass  banned phrases          0 hits
+  pass  banned structures       0 hits
+  pass  no em dash              0 em dashes, 0 en dashes
+  FAIL  no landing sentence     3 paragraphs end on 4 words or fewer
+  FAIL  fragment budget         7 fragments, budget 5
+  FAIL  no rule of three        19 three-item lists
+  pass  active voice            0 passive sentences, 0% of the text
+  pass  wh- openers             5 sentences open on a wh- word, 3%
+  note  nominalisation          3.2 per 100 words, cap 2.0
+  pass  noun stacks             0 runs of 3+ stacked nouns
+  pass  formatting              0 curly quotes, 0 emoji or symbols
+  note  sentence case headings  3 of 20 headings use title case
+
+    landing sentence: Keine Steuer- oder Rechtsberatung.
+    landing sentence: November 2026.
+    landing sentence: November 2026.
+    long sentence (27 words): Für Fitnessgeräte setzt das Bundesfinanzministerium in seinen AfA-Tabellen eine Nutzungsda
+    rule of three: Die Wikipedia beschreibt beide Formen genauer, unter Finanzierungsleasing und unter Operat
+    rule of three: Prüfen Sie bei der Wartung, wer Techniker und Ersatzteile bezahlt.
+    rule of three: Es geht um Laufzeit, Anzahlung, Leasingrate, Restwert und Vertragsende, den Umfang, Wartun
+    rule of three: Boden, Lieferung und Montage sind nicht in jedem Angebot enthalten.
+    rule of three: Die Kosten für Fitnessgeräte-Leasing hängen vom Auftragswert ab und von Anzahlung, Laufzei
+    rule of three: Vergleichen Sie Angebote deshalb über die Summe aus Anzahlung, allen Raten und Restwert.
+    rule of three: Die Gesamtkosten der Ausstattung umfassen auch Umbau, Boden und Montage.
+    rule of three: Matrix Fitness, DHZ Fitness und Precor erwähnen Finanzierung oder Leasing, nennen aber kei
+    rule of three: Atlantis Strength, Life Fitness, Panatta und PRIME Fitness machen auf ihren Websites keine
+    rule of three: Kommt das Leasing vom Hersteller selbst, verhandeln Sie Geräte und Raten mit einem Vertrag
+
+  FAIL, 4 hard failures
+

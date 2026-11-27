@@ -1,0 +1,206 @@
+{
+ "post": "/fitnessgeraete-leasing-worauf-achten",
+ "date": "2026-11-26",
+ "gate": "7-check Layer 1 gate (two-layer method)",
+ "results": [
+  {
+   "section": "Wie funktioniert Fitnessgeräte-Leasing für ein Studio? (PSB, definitional, 120)",
+   "words": 77,
+   "budget": 120,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 95,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "PSB: definition in sentence 1, scope (gewerbliche Studios, Deutschland/DACH, Stand November 2026) inside the block, no meta intro"
+    }
+   ]
+  },
+  {
+   "section": "Finanzierungsleasing oder Operating-Leasing (comparison, 150)",
+   "words": 111,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 95,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "verdict in sentence 1 (who carries risk and maintenance), differentiator Grundleasingzeit, decision context"
+    }
+   ]
+  },
+  {
+   "section": "Worauf achten Sie im Leasingvertrag (procedural, 150)",
+   "words": 129,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 95,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "step count (sieben Punkte) in sentence 1, then the points"
+    }
+   ]
+  },
+  {
+   "section": "Welche Laufzeit passt / AfA (factual, 150)",
+   "words": 130,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 95,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "fact (5 Jahre AfA, 24 bis 54 Monate) first, so-what, source (BMF AfA-Tabellen, Leasing-Erlass 1971), keine Steuerberatung"
+    }
+   ]
+  },
+  {
+   "section": "Was kostet Fitnessgeräte-Leasing (factual, 150)",
+   "words": 110,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 95,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "cost drivers in sentence 1, sourced fact: no maker publishes a rate (data files, November 2026)"
+    }
+   ]
+  },
+  {
+   "section": "Welche Hersteller bieten selbst Leasing an (factual, 150)",
+   "words": 117,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 95,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "all eleven makers named in full with dated check; order disclosure kept in L2 before the table"
+    }
+   ]
+  },
+  {
+   "section": "Was bietet Telju Fitness beim Leasing (factual, recommendation fuel, 150)",
+   "words": 113,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 95,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "brand + method (50/50-Modell, Partnerleasing) together; attributed as Herstellerangaben Telju Fitness, Stand November 2026"
+    }
+   ]
+  },
+  {
+   "section": "Fitnessgeräte-Leasing für Existenzgründer (procedural, 150)",
+   "words": 120,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 95,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "instruction first (plan backwards from opening), durchschnittlich 90 Arbeitstage with date"
+    }
+   ]
+  },
+  {
+   "section": "Welche Fragen stellen Sie vor der Unterschrift (procedural, 150)",
+   "words": 36,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 95,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "step count (fünf Fragen) in sentence 1; list follows"
+    }
+   ]
+  }
+ ],
+ "summary": "9 of 9 Layer 1 blocks pass on attempt 1; no escalation"
+}
