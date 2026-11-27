@@ -1,0 +1,38 @@
+
+  DE  |  blog  |  1935 words, 157 sentences, 42 paragraphs
+  Wiener Sachtextformel: 8.0
+  sentences: mean 12.3, spread 4.8, longest 22
+
+  pass  reading level           Wiener Sachtextformel 8.0, cap 9, rewrite above 11
+  pass  sentence length         longest 22 words, cap 25, 0 over
+  pass  length variety          standard deviation 4.8, mean 12.3, longest 22
+  pass  no metronome            12 runs of three near-identical sentence lengths, budget 19
+  pass  banned fillers          0 hits
+  pass  banned words            0 hits
+  pass  banned phrases          0 hits
+  pass  banned structures       0 hits
+  pass  no em dash              0 em dashes, 0 en dashes
+  FAIL  no landing sentence     1 paragraphs end on 4 words or fewer
+  pass  fragment budget         3 fragments, budget 4
+  FAIL  no rule of three        25 three-item lists
+  pass  active voice            0 passive sentences, 0% of the text
+  pass  wh- openers             1 sentences open on a wh- word, 1%
+  pass  nominalisation          1.2 per 100 words, cap 2.0
+  pass  noun stacks             0 runs of 3+ stacked nouns
+  pass  formatting              0 curly quotes, 0 emoji or symbols
+  note  sentence case headings  1 of 13 headings use title case
+
+    landing sentence: Anfrage stellen
+    rule of three: Diese Seite richtet sich an Betreiber gewerblicher Studios in Deutschland, Österreich und 
+    rule of three: Die Geräte haben ohne Aufpreis eigene Farben: dunkelgraue Rahmen, braunes Leder und weiße 
+    rule of three: Neben der Trainingsfläche hat Telju Fitness einen Posing-Raum, Umkleiden für Damen und Her
+    rule of three: Zum Freihantelbereich gehören eine Kurzhantelablage, 3 verstellbare Bänke, ein Squat Rack 
+    rule of three: Telju Fitness hat auch den Boden, die Beleuchtung und das Logo des Studios umgesetzt.
+    rule of three: Neben Pillars of Strength und HolyFit nennt Telju Fitness 14 weitere Studios und Projekte 
+    rule of three: In Spanien nennt Telju Fitness Urban Power in Jaén, D3Funcional in Torrijos und das Gimnas
+    rule of three: Ohne Ort genannt sind Nico de Jager Fitness, Dopey Cash, Stone Company, ZQ Fitness und Pri
+    rule of three: Eröffnungsjahr, Fläche und Kosten dieser Studios veröffentlicht Telju Fitness nicht.
+    rule of three: Nach eigenen Angaben hat Telju Fitness in diese Länder geliefert: Deutschland, Österreich,
+
+  FAIL, 2 hard failures
+

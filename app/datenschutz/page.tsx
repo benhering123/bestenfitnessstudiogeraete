@@ -104,7 +104,7 @@ const STAGES: Stage[] = [
         </p>
         <p>
           Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, weil Sie vor einem möglichen Vertrag bei uns anfragen.{" "}
-          <span className="route__pending">[Grundlage der Übermittlung in die USA wird ergänzt]</span>
+          Die Übermittlung in die USA stützt Formspree nach eigener Angabe auf die EU-Standardvertragsklauseln (Art. 46 Abs. 2 lit. c DSGVO).
         </p>
       </>
     ),

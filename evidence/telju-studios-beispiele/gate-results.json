@@ -1,0 +1,162 @@
+{
+ "post": "/telju-studios-beispiele",
+ "date": "2026-11-27",
+ "gate": "7-check Layer 1 gate (two-layer method)",
+ "results": [
+  {
+   "section": "Welche Studios hat Telju Fitness eingerichtet? (PSB, factual, 120)",
+   "words": 99,
+   "budget": 120,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 100,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "PSB: answer sentence 1 with primary keyword entity; scope DACH B2B and data date inside 99 words; no meta intro"
+    }
+   ]
+  },
+  {
+   "section": "Pillars of Strength in Dordrecht (factual, 150)",
+   "words": 128,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 100,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "fact, so-what (cap and fill rate), source; disclosure sentence included; opening date marked as not published"
+    }
+   ]
+  },
+  {
+   "section": "HolyFit in Arnhem (factual, 150)",
+   "words": 95,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 100,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "fact with location, opening 2024, delivery scope; unknowns stated; source"
+    }
+   ]
+  },
+  {
+   "section": "Weitere Studios als Referenz (factual, 150)",
+   "words": 114,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 100,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "14 named entries counted; places only where the master file gives them; unknowns stated"
+    }
+   ]
+  },
+  {
+   "section": "Kosten eingerichteter Studios (factual, 150)",
+   "words": 120,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 100,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "range first, five anchors with scope (Geräte / netto / Ausbau); anonymity stated"
+    }
+   ]
+  },
+  {
+   "section": "Lieferumfang (definitional, 150)",
+   "words": 92,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 100,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "definition sentence 1, scope (lines, build), constraint (90 Arbeitstage)"
+    }
+   ]
+  },
+  {
+   "section": "Besichtigen (procedural, 150)",
+   "words": 90,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 95,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "steps summary and count in sentence 1, then places and prerequisite (appointment); -5: showroom-visit wording tightened in assembly (appointment rule stated for Veenendaal only, as sourced)"
+    }
+   ]
+  }
+ ],
+ "summary": "7/7 Layer 1 blocks pass on attempt 1; no recompose, no escalation"
+}
