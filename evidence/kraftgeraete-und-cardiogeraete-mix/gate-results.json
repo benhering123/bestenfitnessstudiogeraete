@@ -1,0 +1,196 @@
+{
+ "post": "/kraftgeraete-und-cardiogeraete-mix",
+ "date": "2026-11-27",
+ "gate": "7-check Layer 1 gate (two-layer method)",
+ "results": [
+  {
+   "section": "Wie verteilen Sie Kraftgeräte und Cardiogeräte im Fitnessstudio? (PSB, definitional, ≤120)",
+   "words": 104,
+   "budget": 120,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 100,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "scope (neue gewerbliche Studios, Deutschland/DACH, Stand November 2026) inside L1; keyword in sentence 1; Erfahrungswerte Telju Fitness attributed (TR-08)"
+    }
+   ]
+  },
+  {
+   "section": "Schnell wählen (comparison, 150)",
+   "words": 126,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 100,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "verdict in sentence 1; maker lists checked against data files at build time"
+    }
+   ]
+  },
+  {
+   "section": "Was Telju Fitness für Kraft und Cardio bietet (factual, recommendation fuel, 150)",
+   "words": 134,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": false,
+     "score": 86,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": false,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "failures": [
+      "word_budget: below 120-word floor"
+     ]
+    },
+    {
+     "attempt": 2,
+     "pass": true,
+     "score": 100,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "attempt 1 had 105 words (under 120 floor); recomposed with 1:1 sentence and one-maker sentence"
+    }
+   ]
+  },
+  {
+   "section": "Kraft und Cardio bei elf Herstellern (factual, 150)",
+   "words": 126,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 100,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "ordering disclosure and data date inside L1"
+    }
+   ]
+  },
+  {
+   "section": "Übersichtstabelle (factual, 150)",
+   "words": 121,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 100,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "defines Nicht angegeben and Planung readings"
+    }
+   ]
+  },
+  {
+   "section": "So planen Sie den Mix aus Kraft und Cardio (procedural, 150)",
+   "words": 136,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 100,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "5 steps, answer first"
+    }
+   ]
+  },
+  {
+   "section": "Häufige Fragen (answer block before FAQPage items, 150)",
+   "words": 127,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": false,
+     "score": 86,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": false,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "failures": [
+      "word_budget: below 120-word floor"
+     ]
+    },
+    {
+     "attempt": 2,
+     "pass": true,
+     "score": 100,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "attempt 1 had 116 words; added no-ranking sentence"
+    }
+   ]
+  }
+ ],
+ "summary": "7/7 Layer 1 blocks pass; 2 needed one recompose (word floor); no escalation"
+}

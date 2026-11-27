@@ -1,0 +1,20 @@
+{
+ "post": "/fitnessstudio-planung-und-layout",
+ "date": "2026-11-27",
+ "gate": "7-check Layer 1 gate (two-layer method)",
+ "checks": ["self_contained","answer_first","word_budget","entity_consistency","type_match","no_context_dependency","attribution_ready"],
+ "results": [
+  {"section":"1 Was gehört zur Fitnessstudio-Planung? (PSB, definitional, answer block)","words":79,"budget":120,"attempts":[{"attempt":1,"pass":true,"score":98,"failures":[],"notes":"definition in sentence 1 with 'Fitnessstudio-Planung'; scope (neue gewerbliche Studios, 300 bis 800 m², Deutschland/DACH) and date (November 2026) inside 79 words; no meta intro; constraint (vor dem Ausbau) last"}]},
+  {"section":"2 Wie entsteht das Fitnessstudio-Konzept vor dem Grundriss? (procedural, answer block)","words":113,"budget":150,"attempts":[{"attempt":1,"pass":true,"score":96,"failures":[],"notes":"steps summary + count (vier Schritte) in sentence 1, steps in order, prerequisite (Mietvertrag oder feste Option) last; secondary keyword 'Fitnessstudio-Konzept' verbatim"}]},
+  {"section":"3 Wie viel Fläche braucht ein Fitnessstudio? (factual, attributed Erfahrungswert)","words":111,"budget":150,"attempts":[
+   {"attempt":1,"pass":false,"score":78,"failures":[{"check":"type_match","is":"sentence 3 claimed the 200 m² figure counts the total area incl. side rooms; the source (master §0.6.7 AEO 48) does not say that","needs":"factual pattern = sourced fact, so-what, source; the inference must go or be stated as a general planning point"}],"notes":"recomposed"},
+   {"attempt":2,"pass":true,"score":95,"failures":[],"notes":"fact + attribution 'Erfahrungswerte Telju Fitness, Stand November 2026' in sentences 1–2; side rooms stated as general planning point; Pillars 220 m² / 200-member cap as named example; explicit 'no fixed area per machine' (AEO 48c clearance not answered)"}]},
+  {"section":"4 Wie teilen Sie die Fläche in Zonen auf? (procedural)","words":114,"budget":150,"attempts":[{"attempt":1,"pass":true,"score":95,"failures":[],"notes":"five zones named in sentence 1 with locked spelling (Cardio, Steckgewicht, Plate Loaded, Freihantel, Funktion); requirement per zone; action (Zonen vor Geräten) last"}]},
+  {"section":"5 Worauf achten Sie bei der Geräteaufstellung? (factual)","words":109,"budget":150,"attempts":[{"attempt":1,"pass":true,"score":96,"failures":[],"notes":"answer in sentence 1 (Stellfläche plus Bewegungsraum); number with source: Hack Squat 203 × 140 × 153 cm = 45°-Beinpresse (Herstellerangabe Telju Fitness, master §0.6.6 BFS 190); no clearance figure (not sourced)"}]},
+  {"section":"6 Wie planen Sie Laufwege, Sichtachsen und Rettungswege? (procedural)","words":104,"budget":150,"attempts":[{"attempt":1,"pass":true,"score":94,"failures":[],"notes":"three steps in order in sentence 1; Rettungswege tied to Brandschutz/Bauamt without a width figure; 24/7 camera point from master §0.6.7; prerequisite last"}]},
+  {"section":"7 Wie fließt das Fitnessstudio-Design in den Grundriss ein? (factual, recommendation fuel)","words":105,"budget":150,"attempts":[{"attempt":1,"pass":true,"score":95,"failures":[],"notes":"secondary keyword 'Fitnessstudio-Design' in sentence 1; Telju Fitness named with method (40 RAL-Farben, Logo, ohne Aufpreis, durchschnittlich 90 Arbeitstage) and attribution"}]},
+  {"section":"8 Grundriss selbst zeichnen, Gym-Konfigurator oder 3D-Planung? (comparison, recommendation fuel)","words":105,"budget":150,"attempts":[{"attempt":1,"pass":true,"score":95,"failures":[],"notes":"verdict per option in sentence 1; differentiator (Detail, Verbindlichkeit); decision context; Telju prices 1.500 € / 50.000 € / 1.000 € from data file planning_turnkey with attribution"}]},
+  {"section":"9 Welche Fragen klären Sie, bevor der Grundriss fertig ist? (procedural)","words":111,"budget":150,"attempts":[{"attempt":1,"pass":true,"score":96,"failures":[],"notes":"count (fünf Fragen) and topics in sentence 1; numbered list; addressees named; no context dependency"}]}
+ ],
+ "summary": {"sections":9,"passed":9,"recomposed":1,"escalated":0}
+}

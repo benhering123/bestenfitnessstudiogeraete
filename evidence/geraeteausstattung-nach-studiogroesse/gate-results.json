@@ -1,0 +1,140 @@
+{
+ "post": "/geraeteausstattung-nach-studiogroesse",
+ "date": "2026-11-26",
+ "gate": "7-check Layer 1 gate (two-layer method)",
+ "results": [
+  {
+   "section": "Wie viele Geräte braucht ein Fitnessstudio? (PSB, definitional, ≤120)",
+   "words": 86,
+   "budget": 120,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 100,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "answer (three criteria + no sourced count per m²) in block; scope neue gewerbliche Studios, Deutschland/DACH, Stand November 2026 inside L1; no meta intro"
+    }
+   ]
+  },
+  {
+   "section": "Schnell wählen (comparison, 150)",
+   "words": 116,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 100,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "verdict in sentence 1; maker groups checked against tableRow() at build time (QUICK.allZones/planung/ausbau)"
+    }
+   ]
+  },
+  {
+   "section": "Was Telju Fitness für die Planung nach Studiogröße bietet (factual, recommendation fuel, 150)",
+   "words": 129,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 100,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "drafter version 139 words incl. a duplicate 1.000 € sentence; the duplicate moved to the H3 (Layer 2); all figures from §0.6"
+    }
+   ]
+  },
+  {
+   "section": "Elf Hersteller im Vergleich (comparison, 150)",
+   "words": 116,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 100,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "no ranking; Telju-first reason stated; data date absolute"
+    }
+   ]
+  },
+  {
+   "section": "Übersichtstabelle (comparison, 150)",
+   "words": 120,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 100,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "legend values defined inside the block"
+    }
+   ]
+  },
+  {
+   "section": "So berechnen Sie die Geräteanzahl (procedural, 150)",
+   "words": 138,
+   "budget": 150,
+   "attempts": [
+    {
+     "attempt": 1,
+     "pass": true,
+     "score": 100,
+     "checks": {
+      "self_contained": true,
+      "answer_first": true,
+      "word_budget": true,
+      "entity_consistency": true,
+      "type_match": true,
+      "no_context_dependency": true,
+      "attribution_ready": true
+     },
+     "notes": "steps summary + count (sechs) + prerequisites; no invented ratios"
+    }
+   ]
+  }
+ ],
+ "summary": "6 of 6 Layer 1 blocks pass on attempt 1; no escalation"
+}

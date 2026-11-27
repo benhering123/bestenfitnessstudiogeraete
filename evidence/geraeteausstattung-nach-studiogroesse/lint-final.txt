@@ -1,0 +1,37 @@
+
+  DE  |  blog  |  1936 words, 164 sentences, 47 paragraphs
+  Wiener Sachtextformel: 7.3
+  sentences: mean 11.8, spread 5.2, longest 25
+
+  pass  reading level           Wiener Sachtextformel 7.3, cap 9, rewrite above 11
+  pass  sentence length         longest 25 words, cap 25, 0 over
+  pass  length variety          standard deviation 5.2, mean 11.8, longest 25
+  pass  no metronome            16 runs of three near-identical sentence lengths, budget 20
+  pass  banned fillers          0 hits
+  pass  banned words            0 hits
+  pass  banned phrases          0 hits
+  pass  banned structures       0 hits
+  pass  no em dash              0 em dashes, 0 en dashes
+  pass  no landing sentence     0 paragraphs end on 4 words or fewer
+  FAIL  fragment budget         8 fragments, budget 4
+  FAIL  no rule of three        27 three-item lists
+  pass  active voice            0 passive sentences, 0% of the text
+  pass  wh- openers             5 sentences open on a wh- word, 3%
+  pass  nominalisation          1.5 per 100 words, cap 2.0
+  pass  noun stacks             0 runs of 3+ stacked nouns
+  pass  formatting              0 curly quotes, 0 emoji or symbols
+  note  sentence case headings  4 of 21 headings use title case
+
+    rule of three: Sie rechnen mit der Trainingsfläche netto, also ohne Empfang, Umkleiden, Duschen und Lager
+    rule of three: Steckgewicht, Plate Loaded und Freigewichte führen alle elf verglichenen Hersteller.
+    rule of three: Alle vier Produktgruppen mit Cardio haben acht Hersteller, denn Atlantis Strength, gym80 u
+    rule of three: Den Grundriss in 2D oder 3D planen sieben Hersteller selbst: Telju Fitness, DHZ Fitness, G
+    rule of three: Auf Wunsch übernimmt Telju Fitness den Komplettausbau mit Flächenplanung, Boden, Spiegeln,
+    rule of three: Wie viele Geräte darauf passen, folgt aus der Spitzenzeit, den Zonen und dem Grundriss.
+    rule of three: Die Spannen von Telju Fitness gelten für den Komplettausbau, also für Geräte und Innenausb
+    rule of three: Wo Ihr Studio in der Spanne landet, hängt von Material und Konzept ab.
+    rule of three: Mit der 3D-Planung prüfen Sie vor der Bestellung, ob Geräte, Bewegungsraum und Laufwege au
+    rule of three: Eigene Farben in Dunkelgrau, braunem Leder und weißer Naht kosteten keinen Aufpreis.
+
+  FAIL, 2 hard failures
+

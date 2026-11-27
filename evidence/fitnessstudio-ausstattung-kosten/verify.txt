@@ -1,0 +1,19 @@
+verify /fitnessstudio-ausstattung-kosten (2026-11-26, rendered via SHOW_DRAFTS=1 next dev on :3771)
+H1 keyword-first:   PASS  "Fitnessstudio-Ausstattung: Kosten und worauf Sie beim Budget achten" (one H1)
+Title / meta:       PASS  52 chars / 147 chars
+Internal links:     PASS  4 link-map anchors in body (Geräteauswahl für Fitnessstudios, Flächenplanung, Preisunterschiede bei
+                          Plate-Loaded und Steckgewicht render as links; "Zeitplan bis zur Eröffnung" renders as text until
+                          /fitnessstudio-eroeffnen-ablauf is published) + /kontakt CTA + breadcrumb; related = link map
+Outbound:           PASS  2 Wikipedia (new tab); 18 nofollow noopener maker source links; telju.de followed
+Images:             PASS  6 Telju photos (studio site), width/height set, loading=lazy, manifest alt text
+FAQ / schema:       PASS  5 FAQ, JSON-LD BlogPosting + BreadcrumbList + FAQPage
+Disclosure:         PASS  Pillars "Offenlegung" line exactly once in body; ownership line from template byline/footer
+Cost figures:       Telju §0.6.5 Erfahrungswerte labelled as Telju's own (not market averages); installation only as euro
+                    amounts; Pillars 115.000 € + 35.000 € with disclosure; no profit figures; no planning-average claim
+Word count:         1,859 prose words (lint), more rendered incl. tables and sources
+Lint:               write-right DE/blog: 2 hard failures left (rule of three on factual enumerations/locked L1; CTA button
+                    label as landing sentence), reading level 7.4, 0 passive, longest sentence 25
+Gate:               7/7 Layer 1 blocks pass on attempt 1
+AEO:                66/100
+Build:              npm run build PASS; SHOW_DRAFTS=1 npm run build PASS (route /fitnessstudio-ausstattung-kosten generated)
+orchestrator 2026-11-27: removed 9.6 % rate and 50/50 rate table (data-file rule: rate not on telju.de).

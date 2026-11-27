@@ -1,0 +1,12 @@
+verify, /fitnessstudio-planung-und-layout, 2026-11-27
+H1 keyword-first: PASS ("Fitnessstudio-Planung: Layout und Geräteaufstellung richtig planen")
+internal markdown links in body: 8 -> /fitnessstudio-einrichten-worauf-achten, /geraeteausstattung-nach-studiogroesse, /fitnessstudio-geraete, /plate-loaded-oder-steckgewicht, /geraete-fuer-24-7-fitnessstudios, /telju-komplettausstattung, /fitnessgeraete-leasing-worauf-achten, /fitnessstudio-eroeffnen-ablauf (text until published)
+link-map anchors verbatim: 4/4
+outbound authoritative: 3 (de.wikipedia.org, new tab, noopener)
+images: 6, all with width/height and loading=lazy
+FAQ: 5 entries in `faqs` export -> FAQPage JSON-LD rendered (with BlogPosting, BreadcrumbList)
+Pillars of Strength disclosure: once (section 3); no profit figures
+word count: body prose final.md ~1930 (lint); rendered article text ~2.4k incl. FAQ and CTA
+draft: true; published/updated 2026-11-26
+npm run build: PASS (draft hidden)
+SHOW_DRAFTS=1 npm run build: PASS (post routed, .next/server/app/fitnessstudio-planung-und-layout.html)

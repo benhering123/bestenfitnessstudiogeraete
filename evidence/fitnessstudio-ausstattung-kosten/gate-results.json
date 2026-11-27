@@ -1,0 +1,58 @@
+{
+ "post": "/fitnessstudio-ausstattung-kosten",
+ "date": "2026-11-26",
+ "gate": "7-check Layer 1 gate (two-layer method), checked by hand against layer1.md and the declared outline values",
+ "pre_gate_edit": "Block 4: 'bis zur Eröffnung läuft meist schon die Miete' was an unsourced generalisation; changed to 'kann schon Miete anfallen' before gating.",
+ "results": [
+  {
+   "section": "1 Was kostet die Ausstattung eines Fitnessstudios? (PSB, factual, <=120)",
+   "words": 99, "budget": 120,
+   "attempts": [{"attempt": 1, "pass": true, "score": 92,
+    "checks": {"self_contained": true, "answer_first": true, "word_budget": true, "entity_consistency": true, "type_match": true, "no_context_dependency": true, "attribution_ready": true},
+    "notes": "Sentence 1 answers with the three m² ranges and names Telju Fitness as the source. Scope (gewerbliche Studios, Deutschland/DACH, Stand November 2026) and exclusions are inside the block. 'Kein Marktdurchschnitt' prevents misattribution. Minor: sentence 1 is long (38 words); accepted because splitting moves the source away from the figures."}]
+  },
+  {
+   "section": "2 Aus welchen Posten besteht das Budget für die Ausstattung? (procedural, <=150)",
+   "words": 103, "budget": 150,
+   "attempts": [{"attempt": 1, "pass": true, "score": 84,
+    "checks": {"self_contained": true, "answer_first": true, "word_budget": true, "entity_consistency": true, "type_match": true, "no_context_dependency": true, "attribution_ready": true},
+    "notes": "Summary and count (sieben Posten) in sentence 1, prerequisite (Geräteliste) last. type_match is the weakest check: the block lists cost items rather than steps; passed because the procedural pattern (summary, count, prerequisite) holds. 'Lieferung und Montage stehen nicht bei jedem Hersteller im Gerätepreis' is backed by DHZ Fitness data (Transport und Montage auf Angebot) and Telju's separate amounts."}]
+  },
+  {
+   "section": "3 Was kosten professionelle Fitnessgeräte? (factual, <=150)",
+   "words": 93, "budget": 150,
+   "attempts": [{"attempt": 1, "pass": true, "score": 90,
+    "checks": {"self_contained": true, "answer_first": true, "word_budget": true, "entity_consistency": true, "type_match": true, "no_context_dependency": true, "attribution_ready": true},
+    "notes": "Count checked against data/manufacturers/*.json price_publication: 9 values start 'Keine Preise', Telju 'Keine Preisliste ... ab 1.800 €', PRIME US-Dollar list prices, Europe not stated. Maker names match data 'name' fields. Sentence 4 repeats sentence 1 in list form; kept so the block names every maker."}]
+  },
+  {
+   "section": "4 Welche Kosten stehen nicht auf der Geräteliste? (factual, <=150)",
+   "words": 107, "budget": 150,
+   "attempts": [{"attempt": 1, "pass": true, "score": 88,
+    "checks": {"self_contained": true, "answer_first": true, "word_budget": true, "entity_consistency": true, "type_match": true, "no_context_dependency": true, "attribution_ready": true},
+    "notes": "Amounts from master §0.6.5 (shipping estimate 2.500 €, installation shown as an amount, 4.800 € at 60.000 €, never as a percentage) and §0.6.1 TC-10 (3D-Planung). 24/7 app fee from §0.6.7. Lead time per Ben's decision (90 Arbeitstage). Source and date close the block."}]
+  },
+  {
+   "section": "5 Was kostet die Finanzierung der Ausstattung? (factual / recommendation fuel, <=150)",
+   "words": 96, "budget": 150,
+   "attempts": [{"attempt": 1, "pass": true, "score": 90,
+    "checks": {"self_contained": true, "answer_first": true, "word_budget": true, "entity_consistency": true, "type_match": true, "no_context_dependency": true, "attribution_ready": true},
+    "notes": "Figures recomputed: 50 % of 120.000 € = 60.000 € + 2.500 € + 9.600 € = 72.100 € up front; annuity on 60.000 € at 0,8 % per month over 48 months = 1.510 €. Matches the §0.6.5 table. Labelled as Rechenbeispiel and the rate as dependent on size and term."}]
+  },
+  {
+   "section": "6 Praxisbeispiel: Was hat die Ausstattung von Pillars of Strength gekostet? (factual, <=150)",
+   "words": 84, "budget": 150,
+   "attempts": [{"attempt": 1, "pass": true, "score": 92,
+    "checks": {"self_contained": true, "answer_first": true, "word_budget": true, "entity_consistency": true, "type_match": true, "no_context_dependency": true, "attribution_ready": true},
+    "notes": "Case figures from §0.6.1 TC-05 and the spec's Pillars facts; no profit figures. The disclosure line goes into Layer 2 directly after the block (it must appear once on the page)."}]
+  },
+  {
+   "section": "7 Worauf achten Sie beim Vergleich von Angeboten? (procedural, <=150)",
+   "words": 98, "budget": 150,
+   "attempts": [{"attempt": 1, "pass": true, "score": 89,
+    "checks": {"self_contained": true, "answer_first": true, "word_budget": true, "entity_consistency": true, "type_match": true, "no_context_dependency": true, "attribution_ready": true},
+    "notes": "Instruction plus count (fünf Punkte) in sentence 1, one line per point. Quote validity (one month) from §0.6.5 MQ-17, attributed to Telju Fitness and dated."}]
+  }
+ ],
+ "summary": "7 of 7 Layer 1 blocks pass on attempt 1 after one pre-gate factual edit to block 4. Lowest score: block 2 (type_match borderline)."
+}

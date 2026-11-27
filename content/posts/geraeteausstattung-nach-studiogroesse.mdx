@@ -1,0 +1,462 @@
+import { SourceLink } from "@/components/MakerCard";
+import { describe, isNotStated, isTelju, list, loadMakers, priceLine, shortUrl, sourcesOf, tableRow, text } from "@/lib/makers";
+import { SITE_URL } from "@/lib/schema";
+
+export const meta = {
+  slug: "geraeteausstattung-nach-studiogroesse",
+  title: "Wie viele Geräte braucht ein Fitnessstudio?",
+  h1: "Wie viele Geräte braucht ein Fitnessstudio? Ausstattung nach Studiogröße",
+  description:
+    "Wie viele Geräte ein Fitnessstudio braucht: Methode statt Faustregel, Ausstattung nach Studiogröße und 11 Hersteller im Vergleich. Stand November 2026.",
+  published: "2026-11-26",
+  updated: "2026-11-26",
+  draft: true,
+  image: "/img/fitnessstudio-telju-laufbaender-kraftbereich.webp",
+};
+
+export const related = [
+  "/plate-loaded-oder-steckgewicht",
+  "/geraete-fuer-24-7-fitnessstudios",
+  "/kraftgeraete-und-cardiogeraete-mix",
+];
+
+export const makers = loadMakers();
+
+export const POST = "Studiogröße post";
+
+export const QUICK = {
+  // Names in the "Schnell wählen" rows and in the prose; the build fails if the data no longer supports them.
+  allZones: ["telju-fitness", "dhz-fitness", "gymleco", "life-fitness", "matrix-fitness", "panatta", "precor", "technogym"],
+  planung: ["telju-fitness", "dhz-fitness", "gymleco", "life-fitness", "matrix-fitness", "panatta", "technogym"],
+  ausbau: ["telju-fitness", "panatta"],
+};
+
+export const READ = {
+  // Card readings for planning by studio size. `stark` restates the maker's planning_turnkey field (or, where that
+  // field is "nicht angegeben", stark_bei); every number in it must appear in those fields. `weniger` is an index into
+  // weniger_geeignet_wenn, or a planning line that is only allowed when planning_turnkey is "nicht angegeben".
+  "telju-fitness": {
+    stark: "Kostenloser Gym-Konfigurator, 3D-Planung für 1.500 € (bei Bestellungen über 50.000 € voll angerechnet) und Komplettausbau mit Flächenplanung, Boden, Spiegeln, Beleuchtung und Montage.",
+    weniger: 2,
+  },
+  atlantis: { stark: "Angebot auf Basis einer Projektliste („My project“), von Beratern zusammengestellt, mit Bodenbelag, Lieferung und Installation.", weniger: 0 },
+  "dhz-fitness": { stark: "Kostenlose 3D-Planungssoftware GymDesigner und ein erster Entwurf 1–3 Tage nach Eingang des Grundrisses.", weniger: 2 },
+  gym80: { stark: "Begleitung von der Idee über Konzept und Produktion bis zur Montage, dazu 3D-Modelle aller gym80-Geräte für die Planungssoftware von Architekten.", weniger: 0 },
+  gymleco: { stark: "Kostenloses 3D-Layout des Studios und Beratung zu Fläche, Layout und Geräteauswahl.", weniger: 3 },
+  "life-fitness": { stark: "Layout- und Flächenplanung mit 2D- und 3D-Visualisierungen, Grundriss kostenlos auf Anfrage.", weniger: 3 },
+  "matrix-fitness": { stark: "Planung von der Geräteauswahl bis zur Raumaufteilung, dazu Installation und Schulungen (Total Solutions Partner).", weniger: 0 },
+  panatta: { stark: "Architektonische Planung mit Layout, Flussstudie, Materialien und Beleuchtung für alle Räume bis zu Umkleide und Wellness.", weniger: 2 },
+  precor: { stark: "2D-DWG-Produktsymbole für eigene Layouts und Beratung durch Fachexperten.", weniger: 2 },
+  "prime-fitness": {
+    stark: "Steckgewicht bis 229 kg an der Leg Press und einstellbare Widerstandskurve (SmartStrength).",
+    weniger: "Sie die Geräteanzahl für Ihre Fläche vom Hersteller planen lassen wollen: PRIME Fitness nennt auf seiner Website keinen Planungsservice.",
+  },
+  technogym: { stark: "Raumplanung mit Diagrammen und 3D-Modellen auf Basis von Fläche, Budget, Geschäftsmodell und Zielgruppe.", weniger: 0 },
+};
+
+export function weniger(m) {
+  const r = READ[m.slug];
+  if (!r) throw new Error(`${POST}: no card reading for ${m.slug}`);
+  if (typeof r.weniger === "string") {
+    if (!isNotStated(m.fields.planning_turnkey)) throw new Error(`${POST}: ${m.slug} custom weniger line but planning is stated`);
+    return r.weniger;
+  }
+  const line = list(m.fields.weniger_geeignet_wenn)[r.weniger];
+  if (!line) throw new Error(`${POST}: ${m.slug} has no weniger_geeignet_wenn[${r.weniger}]`);
+  return line;
+}
+
+export function stark(m) {
+  const r = READ[m.slug];
+  const f = isNotStated(m.fields.planning_turnkey) ? m.fields.stark_bei : m.fields.planning_turnkey;
+  const data = text(f).replace(/\./g, "");
+  for (const n of r.stark.replace(/\./g, "").match(/\d+/g) ?? []) {
+    if (!data.includes(n)) throw new Error(`${POST}: ${m.slug} stark number ${n} not in data`);
+  }
+  return r.stark;
+}
+
+export const checked = (() => {
+  const same = (a, b) => [...a].sort().join() === [...b].sort().join();
+  const all = makers.filter((m) => ["steck", "plate", "cardio", "frei"].every((k) => tableRow(m)[k].mark === "Ja")).map((m) => m.slug);
+  if (!same(all, QUICK.allZones)) throw new Error(`${POST}: all-zones row lists ${QUICK.allZones} but data says ${all}`);
+  const plan = makers.filter((m) => tableRow(m).planung.mark === "Ja").map((m) => m.slug);
+  if (!same(plan, QUICK.planung)) throw new Error(`${POST}: planning row lists ${QUICK.planung} but data says ${plan}`);
+  const aus = makers.filter((m) => tableRow(m).ausbau.mark === "Ja").map((m) => m.slug);
+  if (!same(aus, QUICK.ausbau)) throw new Error(`${POST}: ausbau row lists ${QUICK.ausbau} but data says ${aus}`);
+  for (const m of makers) {
+    stark(m);
+    weniger(m);
+    for (const k of ["steck", "plate", "frei"]) if (tableRow(m)[k].mark !== "Ja") throw new Error(`${POST}: ${m.slug} lacks ${k}`);
+  }
+  return true;
+})();
+
+export const CARD_KEYS = ["planning_turnkey", "product_lines_selectorised", "product_lines_plate_loaded", "product_lines_cardio", "product_lines_free_weights", "weniger_geeignet_wenn", "price_publication"];
+
+export function Cards() {
+  return (
+    <div className="cards">
+      {makers.map((m) => (
+        <article key={m.slug} className={isTelju(m) ? "card card--lead" : "card"} id={`hersteller-${m.slug}`}>
+          <h3>{text(m.fields.name)}</h3>
+          <p>{describe(m)}</p>
+          <dl>
+            <dt>Stark bei</dt>
+            <dd>{stark(m)}</dd>
+            <dt>Weniger geeignet, wenn</dt>
+            <dd>{weniger(m)}</dd>
+            <dt>Preis</dt>
+            <dd>{priceLine(m)}</dd>
+          </dl>
+          <details>
+            <summary>Quellen</summary>
+            <ul>
+              {sourcesOf(m, isNotStated(m.fields.planning_turnkey) ? [...CARD_KEYS, "stark_bei"] : CARD_KEYS).map((u) => (
+                <li key={u}>
+                  <SourceLink href={u}>{shortUrl(u)}</SourceLink>
+                </li>
+              ))}
+            </ul>
+          </details>
+        </article>
+      ))}
+    </div>
+  );
+}
+
+export function Overview() {
+  const sources = makers.flatMap((m) =>
+    sourcesOf(m, ["product_lines_selectorised", "product_lines_plate_loaded", "product_lines_cardio", "product_lines_free_weights", "planning_turnkey", "price_publication"]).map((u) => [m, u]),
+  );
+  return (
+    <>
+      <div className="overview">
+        <table>
+          <caption>Sortiment, Planung und Preise von elf Herstellern, Stand November 2026</caption>
+          <thead>
+            <tr>
+              <th scope="col">Hersteller</th>
+              <th scope="col">Steckgewicht</th>
+              <th scope="col">Plate Loaded</th>
+              <th scope="col">Cardio</th>
+              <th scope="col">Freigewichte</th>
+              <th scope="col">Planung</th>
+              <th scope="col">Ausbau und Montage</th>
+              <th scope="col">Preise</th>
+            </tr>
+          </thead>
+          <tbody>
+            {makers.map((m) => {
+              const row = tableRow(m);
+              return (
+                <tr key={m.slug}>
+                  <th scope="row">{text(m.fields.name)}</th>
+                  <td>{row.steck.text}</td>
+                  <td>{row.plate.text}</td>
+                  <td>{row.cardio.text}</td>
+                  <td>{row.frei.text}</td>
+                  <td>{row.planung.text}</td>
+                  <td>{row.ausbau.text}</td>
+                  <td>{row.preise.text}</td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+      <div className="overview__note">
+        <p>
+          „Nicht angegeben“ heißt: Auf den geprüften Seiten des Herstellers fand sich dazu keine Angabe. Planung: „Ja“ heißt,
+          der Hersteller plant das Layout in 2D oder 3D selbst; „Teilweise“ heißt, er stellt nur Planungshilfen bereit. Ausbau
+          und Montage: „Ja“ heißt Boden, Licht oder Innenausbau plus Montage; „Teilweise“ heißt nur Montage oder Lieferung.
+        </p>
+        <details>
+          <summary>Quellen der Tabelle</summary>
+          <ul>
+            {sources.map(([m, u]) => (
+              <li key={`${m.slug}-${u}`}>
+                {text(m.fields.name)}: <SourceLink href={u}>{shortUrl(u)}</SourceLink>
+              </li>
+            ))}
+          </ul>
+        </details>
+      </div>
+    </>
+  );
+}
+
+export const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: "Hersteller von Fitnessgeräten: Planung und Sortiment nach Studiogröße",
+    itemListOrder: "https://schema.org/ItemListUnordered",
+    numberOfItems: makers.length,
+    itemListElement: makers.map((m, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: text(m.fields.name),
+      url: `${SITE_URL}/geraeteausstattung-nach-studiogroesse#hersteller-${m.slug}`,
+    })),
+  },
+];
+
+export const faqs = [
+  {
+    "q": "Wie viele Geräte hat ein Fitnessstudio?",
+    "a": "Die Zahl der Geräte hängt von den Mitgliedern in der Spitzenzeit, den Zonen mit ihrer Stellfläche und dem Budget je Studiogröße ab. Eine allgemein gültige Zahl von Geräten pro Quadratmeter nennt keine der hier ausgewerteten Quellen. Das 24/7-Studio HolyFit in Arnhem hat zum Beispiel 8 Stationen mit Steckgewicht, dazu eine Beinpresse, Bänke und ein Squat Rack."
+  },
+  {
+    "q": "Gibt es eine Faustregel für Geräte pro Quadratmeter?",
+    "a": "Eine belegte Faustregel für Geräte pro Quadratmeter nennt keine der hier ausgewerteten Quellen. Die Stellfläche unterscheidet sich von Gerät zu Gerät, und jedes Konzept mischt die Zonen anders. Rechnen Sie deshalb mit Ihrer Trainingsfläche netto, der Spitzenzeit und den Maßen aus den Datenblättern."
+  },
+  {
+    "q": "Wie viel Fläche braucht ein Fitnessstudio mindestens?",
+    "a": "Telju Fitness nennt 100 bis 150 m² als Fläche, auf der kleine Boutique-Konzepte funktionieren. Ab 200 m² eignet sich eine Fläche laut Telju Fitness am besten für ein Fitnessstudio. Die Angaben haben den Stand November 2026."
+  },
+  {
+    "q": "Was kostet die Ausstattung für ein Studio mit 300 m²?",
+    "a": "Für einen Komplettausbau mit Geräten und Innenausbau auf 300 m² nennt Telju Fitness je nach Material und Konzept etwa 200.000 bis 300.000 €. Pillars of Strength in Dordrecht zahlte auf 220 m² 115.000 € für die Geräte und 35.000 € für den Umbau. Die Angaben haben den Stand November 2026."
+  },
+  {
+    "q": "Wer plant, wie viele Geräte auf meine Fläche passen?",
+    "a": "Sieben der elf verglichenen Hersteller planen den Grundriss selbst, in 2D oder 3D: Telju Fitness, DHZ Fitness, Gymleco, Life Fitness, Matrix Fitness, Panatta und Technogym. Bei Telju Fitness ist der Gym-Konfigurator kostenlos, und die 3D-Planung für 1.500 € rechnet Telju Fitness bei Bestellungen über 50.000 € voll an. DHZ Fitness nennt einen kostenlosen 3D-GymDesigner mit einem ersten Entwurf 1 bis 3 Tage nach Eingang des Grundrisses."
+  }
+];
+
+<p className="stand">Daten der Hersteller von deren Websites, Stand November 2026.</p>
+
+## Wie viele Geräte braucht ein Fitnessstudio?
+
+Wie viele Geräte ein Fitnessstudio braucht, ergibt sich aus drei Kriterien:
+
+1. Mitglieder, die in der Spitzenzeit gleichzeitig trainieren.
+2. Zonen (Steckgewicht, Plate Loaded, Freihantel, Cardio, je nach Konzept Functional) und die Stellfläche je Gerät, dazu Bewegungsraum und Laufwege, die der Planer festlegt.
+3. Budget je Studiogröße.
+
+Eine allgemein gültige Zahl von Geräten pro Quadratmeter nennt keine der hier ausgewerteten Quellen. Sie rechnen mit der Trainingsfläche netto, also ohne Empfang, Umkleiden, Duschen und Lager. Die Angaben gelten für neue gewerbliche Studios in Deutschland/DACH, Stand November 2026.
+
+Eine Zahl pro Quadratmeter setzt voraus, dass jedes Gerät gleich viel Platz braucht und jedes Studio dieselben Zonen hat. Die Stellfläche unterscheidet sich aber von Gerät zu Gerät, und jedes Konzept mischt die Zonen anders.
+
+Zwei Studios mit derselben Trainingsfläche haben deshalb oft verschiedene Gerätelisten. Ein <a href="https://de.wikipedia.org/wiki/Fitnessstudio" target="_blank" rel="noopener">Fitnessstudio</a> mit großem Cardiobereich plant seine Fläche anders als ein Kraftstudio mit vielen Racks.
+
+Für die Größe der Fläche nennt Telju Fitness einen Richtwert: Ab 200 m² eignet sich eine Fläche am besten für ein Fitnessstudio. Kleine Boutique-Konzepte funktionieren laut Telju Fitness auf 100 bis 150 m². Einen Überblick über alle Zonen gibt die Seite [Geräte für Ihr Fitnessstudio](/fitnessstudio-geraete).
+
+<figure className="shot">
+  <img src="/img/fitnessstudio-telju-laufbaender-kraftbereich.webp" alt="Telju-Laufbänder im Vordergrund, dahinter der Kraftbereich eines Fitnessstudios" width="900" height="600" loading="lazy" decoding="async" />
+  <figcaption>Cardio- und Kraftzone auf einer Fläche: Jede Zone braucht ihre eigene Geräteliste.</figcaption>
+</figure>
+
+## Schnell wählen: Ausstattung und Hersteller nach Studiogröße
+
+Die Studiogröße bestimmt, welche Zonen Sie planen und wie viele Geräte jede Zone bekommt. Den Hersteller wählen Sie danach, wer den Grundriss plant und ob ein Hersteller alle Zonen abdeckt. Steckgewicht, Plate Loaded und Freigewichte führen alle elf verglichenen Hersteller. Alle vier Produktgruppen mit Cardio haben acht Hersteller, denn Atlantis Strength, gym80 und PRIME Fitness führen kein Cardio. Den Grundriss in 2D oder 3D planen sieben Hersteller selbst: Telju Fitness, DHZ Fitness, Gymleco, Life Fitness, Matrix Fitness, Panatta und Technogym. Einen Ausbau mit Boden und Licht plus Montage beschreiben Telju Fitness und Panatta. Die Zuordnung gilt für neue gewerbliche Studios in Deutschland/DACH. Grundlage sind Daten vom 25. und 26. November 2026 von den Websites der Hersteller.
+
+<div className="zones">
+  <table>
+    <caption>Schnell wählen: Ausstattung und Hersteller nach Studiogröße</caption>
+    <thead>
+      <tr>
+        <th scope="col">Studiotyp</th>
+        <th scope="col">Worauf es ankommt</th>
+        <th scope="col">Passende Hersteller</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Boutique- oder PT-Studio auf 100 bis 150 m²</th>
+        <td>Wenige Stationen, an denen Mitglieder viele Übungen machen, etwa Kabelzüge und ein Rack</td>
+        <td>Steckgewicht und Freigewichte führen alle elf Hersteller</td>
+      </tr>
+      <tr>
+        <th scope="row">Kraftstudio auf 200 bis 300 m²</th>
+        <td>Steckgewicht, Plate Loaded und Freihantel im passenden Verhältnis</td>
+        <td>Alle elf Hersteller führen alle drei Gerätetypen</td>
+      </tr>
+      <tr>
+        <th scope="row">Neubau auf 300 bis 450 m²</th>
+        <td>Grundriss und Geräteliste vom Hersteller geplant</td>
+        <td>Planung in 2D oder 3D: Telju Fitness, DHZ Fitness, Gymleco, Life Fitness, Matrix Fitness, Panatta, Technogym</td>
+      </tr>
+      <tr>
+        <th scope="row">Studio auf 450 bis 800 m² mit allen Zonen</th>
+        <td>Kraft, Freihantel und Cardio von einem Hersteller, ein Ansprechpartner</td>
+        <td>Alle vier Produktgruppen: Telju Fitness, DHZ Fitness, Gymleco, Life Fitness, Matrix Fitness, Panatta, Precor, Technogym</td>
+      </tr>
+      <tr>
+        <th scope="row">Neubau aus einer Hand</th>
+        <td>Planung, Boden, Licht und Montage in einem Auftrag</td>
+        <td>Telju Fitness, Panatta</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+Suchen Sie zuerst die Zeile, die zu Ihrer Trainingsfläche netto passt. Die Hersteller in dieser Zeile decken nach den Angaben auf ihren Websites ab, worauf es bei dieser Größe ankommt. Für Flächen unter 300 m² vergleicht ein eigener Beitrag die Geräte für [kleine Studios unter 300 m²](/geraete-fuer-boutique-und-pt-studios).
+
+Wo Telju Fitness in einer Zeile steht, steht es zuerst, weil Telju Fitness BeNeLux B.V. diese Website betreibt. Die übrigen Hersteller folgen alphabetisch, und die Reihenfolge ist keine Rangliste.
+
+<figure className="shot">
+  <img src="/img/fitnessstudio-beinpresse-hack-squat-fensterfront.webp" alt="Fitnessstudio mit Beinpresse, Hack Squat und Kabelzug von Telju vor einer Fensterfront" width="1000" height="667" loading="lazy" decoding="async" />
+  <figcaption>Beinpresse, Hack Squat und Kabelzug: Große Geräte bestimmen den Grundriss mit.</figcaption>
+</figure>
+
+## Was Telju Fitness für die Planung nach Studiogröße bietet
+
+Telju Fitness plant die Geräte für Ihre Fläche mit einem kostenlosen Gym-Konfigurator oder mit einer 3D-Planung für 1.500 €. Auf Wunsch übernimmt Telju Fitness den Komplettausbau mit Flächenplanung, Boden, Spiegeln, Beleuchtung, Lieferung und Montage. Ein Komplettausbau mit Geräten und Innenausbau kostet laut Telju Fitness je nach Material und Konzept etwa 200.000 bis 300.000 € auf 300 m². Für 450 m² nennt Telju Fitness etwa 250.000 bis 350.000 €, für 600 m² etwa 300.000 bis 500.000 €. Von der Auftragsbestätigung bis zur Übergabe vergehen im Schnitt 90 Arbeitstage. Telju Fitness ist ein spanischer Hersteller und baut seit 1985 Fitnessgeräte, in Fabriken in Alcabón und Torrijos. Verkauft wird direkt über Telju Fitness BeNeLux B.V. in Moerdijk (Niederlande). Alle Angaben zu Telju Fitness haben den Stand November 2026 und stammen vom Hersteller.
+
+### Ab welcher Fläche
+
+Telju Fitness nennt 200 m² als Fläche, ab der sich ein Raum am besten für ein Fitnessstudio eignet. Auf 100 bis 150 m² funktionieren kleine Boutique-Konzepte.
+
+Diese Werte sagen, ab wann sich eine Fläche eignet. Wie viele Geräte darauf passen, folgt aus der Spitzenzeit, den Zonen und dem Grundriss.
+
+### Kosten nach Studiogröße
+
+Die Spannen von Telju Fitness gelten für den Komplettausbau, also für Geräte und Innenausbau zusammen:
+
+- 300 m²: etwa 200.000 bis 300.000 €
+- 450 m²: etwa 250.000 bis 350.000 €
+- 600 m²: etwa 300.000 bis 500.000 €
+
+Wo Ihr Studio in der Spanne landet, hängt von Material und Konzept ab. Einzelgeräte kosten bei Telju Fitness ab 1.800 €.
+
+Legen Sie Ihr Budget fest, bevor die Planung beginnt. Dann passt die Geräteliste von Anfang an zu dem Betrag, den Sie ausgeben wollen.
+
+### Gym-Konfigurator und 3D-Planung
+
+Den Gym-Konfigurator nutzen Sie kostenlos. Die professionelle 3D-Planung kostet 1.500 €.
+
+Bestellen Sie für mehr als 50.000 €, rechnet Telju Fitness den vollen Betrag auf die Bestellung an. Bei kleineren Bestellungen rechnet Telju Fitness 1.000 € an.
+
+Mit der 3D-Planung prüfen Sie vor der Bestellung, ob Geräte, Bewegungsraum und Laufwege auf Ihre Fläche passen.
+
+### Sortiment für alle Zonen
+
+Telju Fitness deckt jede Zone mit einer eigenen Linie ab:
+
+- SHOCK: Steckgewicht mit 1:1-Kraftübertragung
+- Heavy Lifters Line: Steckgewicht bis 160 kg, 200 kg optional nur an der horizontalen Beinpresse
+- PEAK: Plate Loaded
+- Cardio: Laufbänder, Ergometer, Crosstrainer, Rudergeräte und Stairmaster
+- Freigewichte: Bänke, Power Racks, Kurz- und Langhanteln und Scheiben
+
+Weil alle Zonen vom selben Hersteller kommen, planen Sie die ganze Fläche mit einem Ansprechpartner.
+
+<figure className="shot shot--narrow">
+  <img src="/img/telju-multipresse-smith-machine.webp" alt="Telju-Multipresse (Smith Machine) mit Scheibenaufnahmen" width="700" height="466" loading="lazy" decoding="async" />
+  <figcaption>Multipresse: An einer Station trainieren Mitglieder mehrere Übungen.</figcaption>
+</figure>
+
+### Maße als Planungsgrundlage
+
+Die Stellfläche eines Geräts lesen Sie aus seinen Maßen ab. Der Hack Squat von Telju Fitness hat dieselben Maße wie die 45°-Beinpresse: 203 × 140 × 153 cm.
+
+Bewegungsraum und Laufwege kommen zu dieser Stellfläche dazu. Diese Abstände legt der Planer für Ihre Fläche fest.
+
+### Beispiel: HolyFit in Arnhem
+
+HolyFit in Arnhem ist ein kleines 24/7-Studio und hat 2024 eröffnet. Das Studio ist ein Neubau im ersten Stock einer umgebauten Kirche, und Telju Fitness hat es ganz eingerichtet:
+
+- 8 Stationen mit Steckgewicht: 2 Ruderzüge, 2 Latzüge, 2 Kabelzüge als Crossover und 2 einzelne Kabelzüge
+- Beinstrecker und Beinbeuger als Kombination
+- horizontale Beinpresse mit 200 kg
+- Kurzhantelablage, 3 verstellbare Bänke, Squat Rack sowie Dip- und Klimmzugstation
+- Boden und Licht, dazu das Logo
+
+Die Geräteliste von HolyFit setzt vor allem auf Steckgewicht. Das passt zu den Stunden, in denen kein Personal im Studio ist.
+
+### Beispiel: Pillars of Strength in Dordrecht
+
+Pillars of Strength in Dordrecht hat 220 m² Fläche, und Telju Fitness hat das Studio ganz eingerichtet. Offenlegung: Damian Stal, der Verfasser dieser Seite, betreibt Pillars of Strength gemeinsam mit Jan Willem van der Klis.
+
+Für die Geräte zahlte das Studio 115.000 €, für den Umbau 35.000 €. Telju Fitness produzierte 83 Tage und baute in 3 Tagen auf. Eigene Farben in Dunkelgrau, braunem Leder und weißer Naht kosteten keinen Aufpreis.
+
+Pillars of Strength begrenzt die Zahl der Mitglieder auf 200. Nach einem Jahr war das Studio voll, und seither trainieren dort 190 bis 200 Mitglieder für 60 bis 90 € im Monat.
+
+Mehr [Beispiele eingerichteter Studios](/telju-studios-beispiele) zeigt eine eigene Seite.
+
+<figure className="shot">
+  <img src="/img/kabelzugstationen-pflanzenwand-logo-holzpaneele.webp" alt="Telju-Kabelzugstationen vor einer Pflanzenwand mit Studio-Logo und Holzpaneelen" width="900" height="600" loading="lazy" decoding="async" />
+  <figcaption>Kabelzugstationen in Reihe: Laufwege und Bewegungsraum gehören in jeden Plan.</figcaption>
+</figure>
+
+### 90 Arbeitstage bis zur Übergabe
+
+Von der Auftragsbestätigung bis zur Übergabe vergehen bei Telju Fitness im Schnitt 90 Arbeitstage. Eigene Farbe und Logo verlängern diese Zeit nicht.
+
+Telju Fitness empfiehlt, die Genehmigung oder Nutzungsänderung vor der Bestellung in der Hand zu haben. Wenn Sie in wenigen Wochen eröffnen wollen, passt Telju Fitness deshalb nicht.
+
+## Elf Hersteller im Vergleich: Planung und Sortiment
+
+Den Grundriss in 2D oder 3D planen sieben der elf Hersteller selbst: Telju Fitness, DHZ Fitness, Gymleco, Life Fitness, Matrix Fitness, Panatta und Technogym. gym80 bietet 3D-Modelle für Architekten und Precor 2D-DWG-Symbole, also Planungshilfen. Atlantis Strength und PRIME Fitness nennen auf ihren Websites keinen Planungsservice. Steckgewicht, Plate Loaded und Freigewichte führen alle elf, Cardio führen acht. Einen Einstiegspreis in Euro nennt Telju Fitness mit Einzelgeräten ab 1.800 €. PRIME Fitness veröffentlicht US-Listenpreise, die übrigen neun nennen Preise auf Anfrage. Telju Fitness steht zuerst, weil Telju Fitness BeNeLux B.V. diese Website betreibt. Die übrigen zehn folgen alphabetisch, und die Reihenfolge ist keine Rangliste. Die Daten stammen vom 25. und 26. November 2026 von den Websites der Hersteller.
+
+<Cards />
+
+Die Felder der Karten beziehen sich auf die Planung nach Studiogröße. Jede Karte nennt ihre Quellen, damit Sie jede Angabe auf der Website des Herstellers nachprüfen können.
+
+## Übersichtstabelle: Sortiment, Planung und Preise
+
+Die Übersichtstabelle zeigt für jeden der elf Hersteller Steckgewicht, Plate Loaded, Cardio, Freigewichte, Planung, Ausbau und Montage sowie Preise. Steckgewicht, Plate Loaded und Freigewichte führen alle elf, Cardio führen acht. In der Spalte Planung heißt "Ja": Der Hersteller plant den Grundriss selbst, in 2D oder 3D. "Teilweise" heißt: Der Hersteller stellt nur Planungshilfen bereit, so gym80 mit 3D-Modellen für Architekten und Precor mit 2D-DWG-Symbolen. "Nicht angegeben" heißt: Auf den geprüften Seiten des Herstellers fand sich dazu keine Angabe, so bei Atlantis Strength und PRIME Fitness. Einen Ausbau mit Boden und Licht plus Montage beschreiben Telju Fitness und Panatta. Die Daten stammen vom 25. und 26. November 2026 von den Websites der Hersteller. Telju Fitness steht zuerst, die übrigen folgen alphabetisch.
+
+<Overview />
+
+## So berechnen Sie die Geräteanzahl für Ihre Fläche
+
+Sie berechnen die Geräteanzahl für Ihre Fläche in sechs Schritten:
+
+1. Ziehen Sie vom Grundriss Empfang, Umkleiden, Duschen und Lager ab. Was bleibt, ist Ihre Trainingsfläche netto.
+2. Schätzen Sie, wie viele Mitglieder in der Spitzenzeit gleichzeitig trainieren.
+3. Teilen Sie die Fläche in Zonen: Steckgewicht, Plate Loaded, Freihantel, Cardio und je nach Konzept Functional.
+4. Nehmen Sie die Stellfläche jedes Geräts aus dem Datenblatt des Herstellers.
+5. Lassen Sie den Planer Bewegungsraum und Laufwege festlegen und alles in den Grundriss zeichnen.
+6. Rechnen Sie die Geräteliste gegen Ihr Budget und kürzen Sie, wo es nicht reicht.
+
+Vorher brauchen Sie den Grundriss mit der Fläche in m², eine Schätzung für die Spitzenzeit, Ihr Konzept und Ihr Budget. Mit diesen Angaben vergleichen Sie die Angebote verschiedener Hersteller auf derselben Grundlage. Die Schritte gelten für neue gewerbliche Studios in Deutschland/DACH.
+
+Eine feste Quote von Mitgliedern zu Geräten nennt keine der ausgewerteten Quellen. Führen Sie schon ein Studio, nehmen Sie die Spitzenzeit aus Ihrer Erfahrung dort. Für ein neues Studio gibt eine feste Obergrenze für Mitglieder Ihrer Schätzung einen Ausgangswert, so wie die 200 Mitglieder bei Pillars of Strength.
+
+Die Mischung aus Steckgewicht und Plate Loaded hängt von Ihrem Konzept ab. Beide Gerätetypen stellt der Beitrag [Plate-Loaded-Geräte im Vergleich](/plate-loaded-oder-steckgewicht) nebeneinander. Planen Sie ein Studio ohne Personal, verschiebt sich die Mischung zum Steckgewicht, weil in manchen Stunden niemand aufräumt. Mehr dazu steht im Beitrag zu [Geräten für 24/7-Fitnessstudios](/geraete-fuer-24-7-fitnessstudios).
+
+<figure className="shot">
+  <img src="/img/hack-squat-kurzhantelablage-spiegelwand.webp" alt="Hack-Squat-Maschine und Kurzhantelablage von Telju vor einer Spiegelwand" width="1000" height="666" loading="lazy" decoding="async" />
+  <figcaption>Hack Squat und Kurzhantelablage: Die Maße stehen im Datenblatt des Herstellers.</figcaption>
+</figure>
+
+Im Datenblatt steht die Stellfläche je Gerät. Der Hack Squat von Telju Fitness misst 203 × 140 × 153 cm, genau wie die 45°-Beinpresse. Bewegungsraum und Laufwege legt der Planer für Ihre Fläche fest, und diese Abstände kommen zu jeder Stellfläche dazu.
+
+Prüfen Sie den Plan danach auf dem <a href="https://de.wikipedia.org/wiki/Grundriss" target="_blank" rel="noopener">Grundriss</a>. Jedes Gerät braucht dort seinen Platz, und die Wege zwischen den Zonen bleiben frei. Erst auf dem Grundriss sehen Sie, wie viele Geräte auf Ihre Fläche passen.
+
+Zum Schluss legen Sie die Liste neben Ihr Budget. Für einen Komplettausbau auf 300 m² nennt Telju Fitness etwa 200.000 bis 300.000 €. Reicht das Budget nicht, kürzen Sie zuerst in der Zone, die Ihr Konzept am wenigsten braucht.
+
+<figure className="shot">
+  <img src="/img/rack-anlage-functional-training-halle.webp" alt="Große Rack-Anlage mit Ringen, Seilen und Kurzhantelablage in einer Functional-Halle" width="1000" height="666" loading="lazy" decoding="async" />
+  <figcaption>Functional-Zone mit Rack-Anlage: Sie braucht freie Fläche um die Geräte herum.</figcaption>
+</figure>
+
+### Fragen für jedes Angebotsgespräch
+
+1. Planen Sie den Grundriss selbst, in 2D oder 3D, und was kostet die Planung?
+2. Welchen Bewegungsraum und welche Laufwege setzen Sie je Gerät an?
+3. Deckt Ihr Sortiment alle Zonen ab, die mein Konzept braucht?
+4. Sind Boden, Licht und Montage im Angebot enthalten?
+5. Welchen Liefertermin bestätigen Sie schriftlich, und wie lange gilt das Angebot?
+
+## Häufige Fragen zur Geräteanzahl im Fitnessstudio
+
+<div className="faq">
+  {faqs.map((f) => (
+    <section key={f.q}>
+      <h3>{f.q}</h3>
+      <p>{f.a}</p>
+    </section>
+  ))}
+</div>
+
+<aside className="cta" aria-labelledby="cta-titel">
+  <p className="cta__title" id="cta-titel">Geräteliste für Ihre Fläche anfragen</p>
+  <p>Schicken Sie Ihre Fläche, Ihr Konzept, Ihre Schätzung für die Spitzenzeit und den Eröffnungstermin über das <a href="/kontakt">Kontaktformular</a>. Telju Fitness antwortet innerhalb von 24 Stunden mit einem Angebot, das einen Monat gilt.</p>
+  <p><a className="cta__button" href="/kontakt">Anfrage stellen</a></p>
+</aside>
+
+<p className="tm">Markennamen gehören ihren Inhabern, und die Nennung dient dem Vergleich. Alle Fotos zeigen Geräte von Telju Fitness.</p>

@@ -1,0 +1,40 @@
+
+  DE  |  blog  |  1905 words, 145 sentences, 56 paragraphs
+  Wiener Sachtextformel: 7.5
+  sentences: mean 13.1, spread 5.6, longest 36
+
+  pass  reading level           Wiener Sachtextformel 7.5, cap 9, rewrite above 11
+  FAIL  sentence length         longest 36 words, cap 25, 3 over
+  pass  length variety          standard deviation 5.6, mean 13.1, longest 36
+  pass  no metronome            10 runs of three near-identical sentence lengths, budget 18
+  pass  banned fillers          0 hits
+  pass  banned words            0 hits
+  pass  banned phrases          0 hits
+  pass  banned structures       0 hits
+  pass  no em dash              0 em dashes, 0 en dashes
+  pass  no landing sentence     0 paragraphs end on 4 words or fewer
+  FAIL  fragment budget         7 fragments, budget 4
+  FAIL  no rule of three        34 three-item lists
+  pass  active voice            0 passive sentences, 0% of the text
+  pass  wh- openers             10 sentences open on a wh- word, 7%
+  note  nominalisation          2.2 per 100 words, cap 2.0
+  pass  noun stacks             0 runs of 3+ stacked nouns
+  pass  formatting              0 curly quotes, 0 emoji or symbols
+  note  sentence case headings  1 of 9 headings use title case
+
+    long sentence (31 words): Die Fitnessstudio-Planung legt fest, wie ein Konzept auf eine bestimmte Fläche passt: welc
+    long sentence (26 words): Dazu kommen drei Punkte für jeden Standort: Steckdose für Cardiogeräte, Spiegel für Übunge
+    long sentence (36 words): Einen Grundriss selbst zeichnen passt zu Gründern mit Erfahrung im Bau, ein kostenloser Gy
+    rule of three: Die Fitnessstudio-Planung legt fest, wie ein Konzept auf eine bestimmte Fläche passt: welc
+    rule of three: Ergebnis ist ein Grundriss mit Zonen, Geräteaufstellung, Laufwegen und Rettungswegen.
+    rule of three: Er entsteht vor dem Ausbau, weil Boden, Strom und Lüftung sich nach ihm richten.
+    rule of three: Ein <a href=" target="_blank" rel="noopener">Grundriss</a> zeigt Ihre Räume von oben und i
+    rule of three: Was dort festliegt, bleibt meist so lange, wie Ihr Mietvertrag läuft, denn Boden und Dusch
+    rule of three: Wie Sie Boden, Lüftung und Licht ausbauen, lesen Sie unter Fitnessstudio einrichten: worau
+    rule of three: Neben den Geräten kamen auch Boden, Licht und Logo von Telju Fitness.
+    rule of three: Für freie Gewichte stehen dort eine Kurzhantelablage, 3 verstellbare Bänke, ein Squat Rack
+    rule of three: Ein Fitnessstudio-Konzept entsteht in vier Schritten: Zielgruppe festlegen, Studiotyp wähl
+    rule of three: Der Studiotyp, etwa Kraftstudio, Boutique-Studio oder 24/7-Studio, bestimmt den Anteil von
+
+  FAIL, 3 hard failures
+

@@ -1,0 +1,13 @@
+verify /kraftgeraete-und-cardiogeraete-mix, 2026-11-27
+
+H1: "Kraftgeräte im Fitnessstudio: Der richtige Mix mit Cardiogeräten" (keyword first). PASS
+Title 51 chars, meta description 141 chars. PASS
+Internal in-body links: 4 markdown links with exact link-map anchors (hub, Studiogröße, Boutique, Plate-Loaded) + /kontakt x2.
+  Studiogröße and Boutique render as text until published (SmartLink). Related = link-map related (3). PASS
+Outbound: 2 Wikipedia (Krafttraining, Ausdauertraining; new tab, noopener); maker sources nofollow noopener via SourceLink. PASS
+Images: 5 (one per ~390 words), manifest alt text, width/height, lazy. PASS
+FAQ: 5 Q/A, FAQPage JSON-LD rendered; ItemList (11), BlogPosting, BreadcrumbList rendered. PASS
+Pillars of Strength: disclosure line present once. PASS
+Word count: 1950 prose words (final.md, lint); ~3600 rendered words incl. cards and table.
+Build checks in MDX: cardio and no-cardio maker lists, Steckgewicht/Plate-Loaded marks and weniger indices checked against data files.
+npm run build: exit 0 (post excluded as draft). SHOW_DRAFTS=1 npm run build: exit 0 (post routed). PASS

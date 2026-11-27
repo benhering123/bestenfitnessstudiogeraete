@@ -1,0 +1,16 @@
+verify /geraeteausstattung-nach-studiogroesse, 2026-11-26
+
+H1: "Wie viele Geräte braucht ein Fitnessstudio? Ausstattung nach Studiogröße" (keyword first). PASS
+Title 43 chars, meta description 151 chars. PASS
+Internal in-body links: 6 markdown links (hub, Boutique/PT, Plate-Loaded, Studio-Beispiele, 24/7; exact link-map anchors
+  for the four links_out) + /kontakt x2. Boutique/PT and Studio-Beispiele render as text until published (SmartLink).
+  Related = link-map related (3). PASS
+Outbound: 2 Wikipedia (Fitnessstudio, Grundriss; new tab, noopener); maker sources nofollow noopener via SourceLink. PASS
+Images: 6 (one per ~330 words), manifest alt text, width/height, lazy. PASS
+FAQ: 5 Q/A, FAQPage JSON-LD rendered; ItemList (11), BlogPosting, BreadcrumbList rendered. PASS
+Pillars of Strength: disclosure line once in the MDX source. PASS
+Counts per m²: none stated (no citable source); method given instead. PASS
+Word count: 1936 prose words (lint, final.md).
+Build checks in MDX: Schnell-wählen maker groups (all zones, planning, Ausbau) and every number in the card "Stark bei"
+  lines checked against the data files at build time.
+npm run build: exit 0 (post excluded as draft). SHOW_DRAFTS=1 npm run build: exit 0 (post routed). PASS

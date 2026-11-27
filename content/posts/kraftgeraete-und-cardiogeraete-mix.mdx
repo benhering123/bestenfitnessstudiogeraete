@@ -1,0 +1,480 @@
+import { SourceLink } from "@/components/MakerCard";
+import { describe, isTelju, list, loadMakers, priceLine, shortUrl, sourcesOf, tableRow, text } from "@/lib/makers";
+import { SITE_URL } from "@/lib/schema";
+
+export const meta = {
+  slug: "kraftgeraete-und-cardiogeraete-mix",
+  title: "Kraftgeräte im Fitnessstudio: Mix mit Cardiogeräten",
+  h1: "Kraftgeräte im Fitnessstudio: Der richtige Mix mit Cardiogeräten",
+  description:
+    "Kraftgeräte im Fitnessstudio mit Cardiogeräten mischen: Flächenanteile, fünf Studiotypen und 11 Hersteller im Vergleich. Stand November 2026.",
+  published: "2026-11-26",
+  updated: "2026-11-26",
+  draft: true,
+  image: "/img/fitnessstudio-telju-laufbaender-kraftbereich.webp",
+};
+
+export const related = [
+  "/plate-loaded-oder-steckgewicht",
+  "/geraete-fuer-24-7-fitnessstudios",
+  "/geraeteausstattung-nach-studiogroesse",
+];
+
+export const makers = loadMakers();
+
+export const POST = "kraft-cardio post";
+
+export const QUICK = {
+  // Names in the "Schnell wählen" rows and in the copy; the build fails if the data no longer supports them.
+  cardio: ["telju-fitness", "dhz-fitness", "gymleco", "life-fitness", "matrix-fitness", "panatta", "precor", "technogym"],
+  noCardio: ["atlantis", "gym80", "prime-fitness"],
+};
+
+export const READ = {
+  // Card readings for the strength/cardio mix. `stark` is written from the data fields named in CARD_KEYS;
+  // `weniger` is an index into the maker's weniger_geeignet_wenn list.
+  "telju-fitness": {
+    stark: "Kraft in drei Linien (SHOCK, Heavy Lifters Line, PEAK) und Cardio mit Laufbändern, Ergometern, Crosstrainern, Rudergeräten und Stairmastern, in 40 RAL-Rahmenfarben ohne Aufpreis.",
+    weniger: 2,
+  },
+  atlantis: { stark: "Breites Kraftsortiment mit 41 Steckgewichts- und 31 Plate-Loaded-Geräten, Steckgewicht bis 186 kg.", weniger: 0 },
+  "dhz-fitness": { stark: "Eigene Cardio-Linie USAEON und die Partnermarke Intenza neben Kraft, Plate Loaded und Freihantel, dazu ein Showroom mit über 700 m².", weniger: 0 },
+  gym80: { stark: "Großes Kraftsortiment aus Gelsenkirchen: 90 Weight-Stack- und 66 Plate-Loaded-Produkte, dazu Functional und Zubehör.", weniger: 0 },
+  gymleco: { stark: "Komplettes Sortiment aus einer Hand: Kraftgeräte, Cardio wie der Alpha Runner, Racks, Freigewichte, Bodenbeläge und Spinde.", weniger: 0 },
+  "life-fitness": { stark: "Kraft unter zwei Marken (Life Fitness, Hammer Strength) und Cardio von Laufbändern über Arc Trainer bis zu Rudergeräten.", weniger: 0 },
+  "matrix-fitness": { stark: "Drei Cardio-Serien mit vernetzten Konsolen (Engage 360, Community 360, Asset Management) und vier Steckgewicht-Serien.", weniger: 0 },
+  panatta: { stark: "Über 300 Kraftmaschinen und eigene Cardio-Linien wie Rossopuro und Fenix, nach Panatta-Angaben in Italien entworfen und hergestellt.", weniger: 0 },
+  precor: { stark: "Breites Cardio-Angebot von Laufbändern über AMT und StairClimber bis zu Peloton- und Stages-Bikes, dazu Kraftlinien.", weniger: 2 },
+  "prime-fitness": { stark: "Einstellbare Widerstandskurve (SmartStrength) und Steckgewicht bis 229 kg an der Leg Press.", weniger: 1 },
+  technogym: { stark: "Kraft mit Steckgewicht (Selection, Artis), Plate Loaded und freien Gewichten (Pure Strength) sowie Cardio (Artis, Excite+, Skill).", weniger: 0 },
+};
+
+export function weniger(m) {
+  const r = READ[m.slug];
+  if (!r) throw new Error(`${POST}: no card reading for ${m.slug}`);
+  const line = list(m.fields.weniger_geeignet_wenn)[r.weniger];
+  if (!line) throw new Error(`${POST}: ${m.slug} has no weniger_geeignet_wenn[${r.weniger}]`);
+  return line;
+}
+
+export const checked = (() => {
+  const cardio = makers.filter((m) => tableRow(m).cardio.mark === "Ja").map((m) => m.slug).sort();
+  if (cardio.join() !== [...QUICK.cardio].sort().join()) throw new Error(`${POST}: cardio list ${QUICK.cardio} but data says ${cardio}`);
+  const none = makers.filter((m) => tableRow(m).cardio.mark === "Nein").map((m) => m.slug).sort();
+  if (none.join() !== [...QUICK.noCardio].sort().join()) throw new Error(`${POST}: no-cardio list ${QUICK.noCardio} but data says ${none}`);
+  for (const m of makers) {
+    weniger(m);
+    const row = tableRow(m);
+    if (row.steck.mark !== "Ja" || row.plate.mark !== "Ja") throw new Error(`${POST}: ${m.slug} lacks a selectorised or plate-loaded line`);
+  }
+  return true;
+})();
+
+export const CARD_KEYS = [
+  "product_lines_selectorised",
+  "product_lines_plate_loaded",
+  "product_lines_cardio",
+  "product_lines_free_weights",
+  "stark_bei",
+  "customisation",
+  "weniger_geeignet_wenn",
+  "price_publication",
+];
+
+export function Cards() {
+  return (
+    <div className="cards">
+      {makers.map((m) => (
+        <article key={m.slug} className={isTelju(m) ? "card card--lead" : "card"} id={`hersteller-${m.slug}`}>
+          <h3>{text(m.fields.name)}</h3>
+          <p>{describe(m)}</p>
+          <dl>
+            <dt>Stark bei</dt>
+            <dd>{READ[m.slug].stark}</dd>
+            <dt>Weniger geeignet, wenn</dt>
+            <dd>{weniger(m)}</dd>
+            <dt>Preis</dt>
+            <dd>{priceLine(m)}</dd>
+          </dl>
+          <details>
+            <summary>Quellen</summary>
+            <ul>
+              {sourcesOf(m, CARD_KEYS).map((u) => (
+                <li key={u}>
+                  <SourceLink href={u}>{shortUrl(u)}</SourceLink>
+                </li>
+              ))}
+            </ul>
+          </details>
+        </article>
+      ))}
+    </div>
+  );
+}
+
+export const TABLE_KEYS = [
+  "product_lines_selectorised",
+  "product_lines_plate_loaded",
+  "product_lines_cardio",
+  "product_lines_free_weights",
+  "planning_turnkey",
+  "price_publication",
+];
+
+export function Overview() {
+  const sources = makers.flatMap((m) => sourcesOf(m, TABLE_KEYS).map((u) => [m, u]));
+  return (
+    <>
+      <div className="overview">
+        <table>
+          <caption>Sortiment und Planung von elf Herstellern, Stand November 2026</caption>
+          <thead>
+            <tr>
+              <th scope="col">Hersteller</th>
+              <th scope="col">Steckgewicht</th>
+              <th scope="col">Plate Loaded</th>
+              <th scope="col">Cardio</th>
+              <th scope="col">Freigewichte</th>
+              <th scope="col">Planung</th>
+              <th scope="col">Preise</th>
+            </tr>
+          </thead>
+          <tbody>
+            {makers.map((m) => {
+              const row = tableRow(m);
+              return (
+                <tr key={m.slug}>
+                  <th scope="row">{text(m.fields.name)}</th>
+                  <td>{row.steck.text}</td>
+                  <td>{row.plate.text}</td>
+                  <td>{row.cardio.text}</td>
+                  <td>{row.frei.text}</td>
+                  <td>{row.planung.text}</td>
+                  <td>{row.preise.text}</td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+      <div className="overview__note">
+        <p>
+          „Nicht angegeben“ heißt: Auf den geprüften Seiten des Herstellers fand sich dazu keine Angabe. Planung: „Ja“ heißt, der
+          Hersteller plant das Layout selbst in 2D oder 3D; „Teilweise“ heißt, er stellt nur Planungshilfen bereit.
+        </p>
+        <details>
+          <summary>Quellen der Tabelle</summary>
+          <ul>
+            {sources.map(([m, u]) => (
+              <li key={`${m.slug}-${u}`}>
+                {text(m.fields.name)}: <SourceLink href={u}>{shortUrl(u)}</SourceLink>
+              </li>
+            ))}
+          </ul>
+        </details>
+      </div>
+    </>
+  );
+}
+
+export const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: "Hersteller von Kraft- und Cardiogeräten für Fitnessstudios",
+    itemListOrder: "https://schema.org/ItemListUnordered",
+    numberOfItems: makers.length,
+    itemListElement: makers.map((m, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: text(m.fields.name),
+      url: `${SITE_URL}/kraftgeraete-und-cardiogeraete-mix#hersteller-${m.slug}`,
+    })),
+  },
+];
+
+export const faqs = [
+  {
+    "q": "Wie viel Fläche braucht der Kraftbereich im Fitnessstudio?",
+    "a": "Der Kraftbereich nimmt nach Erfahrungswerten von Telju Fitness 40 bis 70 % der Fläche ein. Wo Ihr Studio in dieser Spanne liegt, hängt von der Zielgruppe ab. Trainieren Ihre Mitglieder vor allem für Muskelaufbau, planen Sie den Kraftbereich am oberen Ende. Ein gemischtes Publikum braucht einen kleineren Anteil."
+  },
+  {
+    "q": "Wie viele Laufbänder braucht ein Fitnessstudio?",
+    "a": "Eine feste Zahl an Laufbändern gibt es nicht. Nach Erfahrungswerten von Telju Fitness brauchen Studios weniger Laufbänder, als Käufer erwarten. Leiten Sie die Zahl aus der Spitzenzeit ab und zählen Sie, wie viele Mitglieder dann gleichzeitig laufen wollen. Jedes Laufband mit Motor braucht Netzstrom, und bei Telju Fitness bekommt es einmal im Jahr Service."
+  },
+  {
+    "q": "Welche Cardiogeräte gehören in ein Gym?",
+    "a": "In ein Gym gehören Laufbänder, Ergometer oder Bikes, Crosstrainer, Rudergeräte und Stepper. Den Mix bestimmt Ihre Zielgruppe. Ein Kraftstudio stellt wenige Cardiogeräte zum Aufwärmen auf. Ein Studio mit großem Cardiobereich braucht ein breites Angebot und fragt nach vernetzten Konsolen, wie Matrix Fitness sie nennt."
+  },
+  {
+    "q": "Welche Cardiogeräte sind die besten für ein Fitnessstudio?",
+    "a": "Eine allgemeine Antwort gibt es nicht, und der Vergleich der elf Hersteller stellt keine Rangliste auf. Schicken Sie allen Herstellern dieselbe Geräteliste. Vergleichen Sie dann die Garantie für Cardiogeräte und den Service in Ihrer Region. Prüfen Sie auch, welche Geräte Netzstrom brauchen."
+  },
+  {
+    "q": "Sollten Kraft- und Cardiogeräte vom selben Hersteller kommen?",
+    "a": "Vom selben Hersteller bekommen Sie einen Ansprechpartner für Reparaturen und eine Optik für beide Bereiche. Acht von elf verglichenen Herstellern führen Kraft und Cardio. Kaufen Sie Kraftgeräte bei einem Spezialisten wie Atlantis Strength, gym80 oder PRIME Fitness, kommen die Cardiogeräte von einem zweiten Hersteller."
+  }
+];
+
+<p className="stand">Daten der Hersteller von deren Websites, Stand November 2026.</p>
+
+## Wie verteilen Sie Kraftgeräte und Cardiogeräte im Fitnessstudio?
+
+Kraftgeräte im Fitnessstudio belegen nach Erfahrungswerten von Telju Fitness 40 bis 70 % der Fläche. Nach denselben Erfahrungswerten brauchen Studios weniger Laufbänder, als Käufer erwarten.
+
+Zu den Kraftgeräten zählen Geräte mit Steckgewicht, Plate-Loaded-Geräte und Freigewichte. Cardiogeräte sind Laufbänder, Ergometer oder Bikes, Crosstrainer, Rudergeräte und Stepper.
+
+Drei Kriterien bestimmen den Mix:
+
+1. Zielgruppe und Trainingsziele der Mitglieder
+2. Fläche und Spitzenzeit: Wie viele Mitglieder trainieren gleichzeitig?
+3. Strom, Service und Hersteller: Laufbänder mit Motor brauchen Netzstrom, und Kraft und Cardio kommen von einem oder zwei Herstellern.
+
+Die Angaben gelten für neue gewerbliche Studios in Deutschland und im DACH-Raum. Die Herstellerdaten haben den Stand November 2026.
+
+Die Zielgruppe legt fest, wie groß der Kraftbereich wird. Mitglieder mit dem Ziel Muskelaufbau suchen <a href="https://de.wikipedia.org/wiki/Krafttraining" target="_blank" rel="noopener">Krafttraining</a> an Steckgewicht, Plate Loaded und Freigewichten. Wer vor allem <a href="https://de.wikipedia.org/wiki/Ausdauertraining" target="_blank" rel="noopener">Ausdauertraining</a> macht, nutzt die Cardiogeräte.
+
+Nach Erfahrungswerten von Telju Fitness rechnet ein reguläres Studio mit rund 2 Mitgliedern je m² Fläche. Für die Zahl der Geräte zählt die Spitzenzeit, also die Zeit, in der die meisten Mitglieder gleichzeitig trainieren.
+
+Laufbänder mit Motor brauchen Netzstrom, deshalb muss Ihr Elektriker ihre Plätze früh kennen. Kommen Kraft und Cardio von einem Hersteller, haben Sie für Reparaturen einen Ansprechpartner. Mit zwei Herstellern wählen Sie Kraft und Cardio getrennt aus.
+
+Die [Geräteliste für Fitnessstudios](/fitnessstudio-geraete) zeigt die Geräte für ein neues Studio im Überblick.
+
+<figure className="shot">
+  <img src="/img/fitnessstudio-telju-laufbaender-kraftbereich.webp" alt="Telju-Laufbänder im Vordergrund, dahinter der Kraftbereich eines Fitnessstudios" width="900" height="600" loading="lazy" decoding="async" />
+  <figcaption>Laufbänder vorn, Kraftbereich dahinter: Cardio und Kraft auf einer Fläche.</figcaption>
+</figure>
+
+## Schnell wählen: Welcher Mix und welche Hersteller passen zu welchem Studiotyp?
+
+Der Studiotyp bestimmt, wie Sie Kraft und Cardio aufteilen. Kraftstudios planen den Kraftbereich am oberen Ende und stellen wenige Cardiogeräte auf. Steckgewicht-Blöcke über 200 kg veröffentlichen gym80, Panatta, PRIME Fitness und Technogym.
+
+Gemischte Neubauten mit 300 bis 800 m² wollen Kraft und Cardio vom selben Hersteller. Cardio im eigenen Sortiment haben Telju Fitness, DHZ Fitness, Gymleco, Life Fitness, Matrix Fitness, Panatta, Precor und Technogym. Atlantis Strength, gym80 und PRIME Fitness führen kein Cardio, und wer dort Kraftgeräte kauft, holt die Cardiogeräte im Gym bei einem zweiten Hersteller.
+
+Für Studios mit großem Cardiobereich nennt Matrix Fitness vernetzte Cardio-Konsolen (Engage 360, Community 360, Asset Management). Die Reihenfolge der Hersteller ist keine Rangliste. Die Zuordnung zeigt den Stand vom 25. und 26. November 2026 auf den Websites der Hersteller.
+
+<div className="zones">
+  <table>
+    <caption>Schnell wählen: Mix und Hersteller nach Studiotyp</caption>
+    <thead>
+      <tr>
+        <th scope="col">Studiotyp</th>
+        <th scope="col">Worauf es ankommt</th>
+        <th scope="col">Passende Hersteller</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Kraftstudio mit schweren Lasten</th>
+        <td>Kraftbereich am oberen Ende, wenige Cardiogeräte zum Aufwärmen, Blöcke über 200 kg</td>
+        <td>gym80, Panatta, PRIME Fitness, Technogym (Block über 200 kg veröffentlicht)</td>
+      </tr>
+      <tr>
+        <th scope="row">Gemischter Neubau mit 300 bis 800 m²</th>
+        <td>Kraft und Cardio vom selben Hersteller, eine Optik</td>
+        <td>Cardio im eigenen Sortiment: Telju Fitness, DHZ Fitness, Gymleco, Life Fitness, Matrix Fitness, Panatta, Precor, Technogym</td>
+      </tr>
+      <tr>
+        <th scope="row">Studio mit großem Cardiobereich</th>
+        <td>breites Cardio-Angebot, vernetzte Konsolen</td>
+        <td>Matrix Fitness (vernetzte Konsolen), Precor (Laufbänder bis Peloton- und Stages-Bikes), Life Fitness, Technogym</td>
+      </tr>
+      <tr>
+        <th scope="row">Kraftsortiment von einem Spezialisten</th>
+        <td>Cardio kommt von einem zweiten Hersteller</td>
+        <td>Atlantis Strength, gym80, PRIME Fitness (kein Cardio im Sortiment)</td>
+      </tr>
+      <tr>
+        <th scope="row">PT- oder Boutique-Studio</th>
+        <td>Kraft im Vordergrund, wenige Cardiogeräte</td>
+        <td>Steckgewicht und Cardio im eigenen Sortiment, siehe Zeile 2</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+In der Zeile für Kraftstudios fehlt Telju Fitness. Die Heavy Lifters Line reicht bis 160 kg, und nur die horizontale Beinpresse gibt es optional mit 200 kg.
+
+Auch in der Zeile für große Cardiobereiche steht Telju Fitness nicht. Telju Fitness nennt für seine Cardiogeräte keine vernetzten Konsolen.
+
+Für kleinere Studios mit Personal Training lohnt der Blick auf die [Geräte für Boutique-Studios](/geraete-fuer-boutique-und-pt-studios). Wie viele Geräte auf Ihre Fläche passen, zeigt die Seite [Ausstattung nach Quadratmetern](/geraeteausstattung-nach-studiogroesse).
+
+<figure className="shot">
+  <img src="/img/fitnessstudio-beinpresse-hack-squat-fensterfront.webp" alt="Fitnessstudio mit Beinpresse, Hack Squat und Kabelzug von Telju vor einer Fensterfront" width="1000" height="667" loading="lazy" decoding="async" />
+  <figcaption>Kraftbereich mit Beinpresse, Hack Squat und Kabelzug.</figcaption>
+</figure>
+
+## Was Telju Fitness für Kraft und Cardio bietet
+
+Telju Fitness bietet Kraftgeräte in drei Linien und Cardiogeräte im eigenen Sortiment. SHOCK und die Heavy Lifters Line arbeiten mit Steckgewicht, PEAK ist eine Plate-Loaded-Linie. Bei Cardio führt Telju Fitness Laufbänder, Ergometer, Crosstrainer, Rudergeräte und Stairmaster. SHOCK und die Heavy Lifters Line übertragen die Kraft 1:1, und PEAK läuft ohne Seilrollen. Ein Studio bestellt damit Kraft und Cardio bei einem Hersteller.
+
+Telju Fitness ist ein spanischer Hersteller und baut seit 1985 Fitnessgeräte. Die Fabriken stehen in Alcabón und Torrijos. Den Direktverkauf ohne Händler übernimmt Telju Fitness BeNeLux B.V. mit Sitz in Moerdijk in den Niederlanden.
+
+Die Cardiogeräte bauen eigene Lieferanten nach Entwürfen von Telju Fitness, außerhalb der eigenen Fabriken. Von der Auftragsbestätigung bis zur Übergabe vergehen durchschnittlich 90 Arbeitstage. Alle Angaben stammen vom Hersteller und haben den Stand November 2026.
+
+### Steckgewicht: SHOCK und Heavy Lifters Line
+
+SHOCK ist die Steckgewicht-Linie von Telju Fitness. Sie überträgt die Kraft 1:1, die Last am Griff entspricht also dem gesteckten Gewicht.
+
+Jedes SHOCK-Gerät gibt es auch als Heavy Lifters Line mit schwererem Steckgewicht bis 160 kg. Nur die horizontale Beinpresse gibt es optional mit 200 kg.
+
+### Plate Loaded und Functional: PEAK und Iron Captain
+
+PEAK ist die Plate-Loaded-Linie. Die Geräte arbeiten ohne Seilrollen und übertragen die Last deshalb immer 1:1. Iron Captain ist die Functional-Linie von Telju Fitness.
+
+Bei den Freigewichten führt Telju Fitness:
+
+- Trainingsbänke
+- Power Racks und Ständer
+- Kurz- und Langhanteln
+- Gewichtsscheiben
+
+Welches System zu Ihrem Kraftbereich passt, klärt der Vergleich [Plate-Loaded oder Steckgewicht](/plate-loaded-oder-steckgewicht).
+
+### Cardio aus derselben Hand
+
+Telju Fitness liefert Laufbänder, Ergometer, Crosstrainer, Rudergeräte und Stairmaster. Für Reparaturen an Kraft und Cardio haben Sie damit einen Ansprechpartner.
+
+Laufbänder mit Motor brauchen Netzstrom und einmal im Jahr Service. Ohne Netzstrom laufen bei Telju Fitness das Rudergerät, der Ski-Ergometer, das Airbike und das stromlose Laufband.
+
+### Garantie für Kraft und Cardio
+
+Telju Fitness gibt diese Garantien:
+
+- Kraftgeräte, Rahmen und Metallstruktur: 6 Jahre
+- Cardiogeräte, Struktur: unbegrenzt
+- Laufband-Motor: 2 Jahre
+- Mechanik der Cardiogeräte: 2 Jahre
+- Bildschirme und Elektronik: 1 Jahr
+
+Im Garantiefall zahlt Telju Fitness die Teile und die Arbeitszeit. Die Anfahrt ist ebenfalls abgedeckt.
+
+### Eine Optik für beide Bereiche
+
+Für den Rahmen stehen 40 RAL-Farben zur Wahl. Die Polsterfarbe wählen Sie frei, und Kontrastnähte gibt es auch.
+
+Ihr Logo kommt als Stickerei auf das Polster oder als Prägung oder Lasergravur an den Rahmen. Das alles kostet keinen Aufpreis und gilt ab einem Gerät. Die Lieferzeit verlängert sich dadurch nicht.
+
+<figure className="shot shot--narrow">
+  <img src="/img/kraftgeraet-gruene-naht-gesticktes-logo.webp" alt="Telju-Kraftgerät mit schwarzem Polster, grüner Naht und gesticktem Studio-Logo" width="667" height="1000" loading="lazy" decoding="async" />
+  <figcaption>Polster mit Kontrastnaht und gesticktem Studio-Logo.</figcaption>
+</figure>
+
+### Planung, 90 Arbeitstage und Leasing
+
+Den Gym-Konfigurator von Telju Fitness nutzen Sie kostenlos. Eine 3D-Planung kostet 1.500 €. Bei Bestellungen über 50.000 € rechnet Telju Fitness den vollen Betrag an, bei kleineren Bestellungen 1.000 €.
+
+Bis zur Übergabe vergehen durchschnittlich 90 Arbeitstage. Produktion und Lieferung zählen dazu, die Montage auch. Für eine Eröffnung in wenigen Wochen reicht diese Zeit nicht.
+
+Leasing bietet Telju Fitness ab 10.000 € Auftragswert an, nur für Unternehmen. Sie können die Cardiogeräte leasen und die Kraftgeräte kaufen. Jedes Angebot gilt einen Monat.
+
+### Beispiele: Pillars of Strength und HolyFit
+
+Pillars of Strength in Dordrecht (Niederlande) hat 220 m², und Telju Fitness hat das ganze Studio ausgebaut. Auf der Fläche stehen diese Geräte von Telju Fitness:
+
+- 4 Cardiogeräte: 2 Laufbänder und 2 Bikes
+- ein Kabelzugturm mit 8 Stationen
+- 15 weitere Kraftstationen, unter anderem Beinpresse, Hack Squat, Multipresse und Brustpressen
+- 4 verstellbare Bänke und Kurzhanteln bis 70 kg
+
+Die Produktion dauerte 83 Tage, und der Aufbau dauerte 3 Tage. Das Studio begrenzt die Mitgliederzahl auf 200 und war nach einem Jahr voll. Die Geräte haben einen dunkelgrauen Rahmen, braunes Leder und weiße Nähte, ohne Aufpreis.
+
+Offenlegung: Damian Stal, der Verfasser dieser Seite, betreibt Pillars of Strength gemeinsam mit Jan Willem van der Klis.
+
+<figure className="shot">
+  <img src="/img/kabelzugstationen-pflanzenwand-logo-holzpaneele.webp" alt="Telju-Kabelzugstationen vor einer Pflanzenwand mit Studio-Logo und Holzpaneelen" width="900" height="600" loading="lazy" decoding="async" />
+  <figcaption>Kabelzugstationen von Telju Fitness vor einer Pflanzenwand.</figcaption>
+</figure>
+
+HolyFit in Arnhem (Niederlande) hat 2024 eröffnet. Das Studio ist ein Neubau im ersten Stock einer umgebauten Kirche. Die Geräteliste nennt Kraftgeräte und Freigewichte, aber keine Cardiogeräte:
+
+- 8 Steckgewicht-Stationen
+- eine Kombination aus Beinstrecker und Beinbeuger
+- eine horizontale Beinpresse mit 200 kg
+- Kurzhantelablage, 3 verstellbare Bänke, Squat Rack sowie Dip- und Klimmzugstation
+
+Beide Studios sind kraftlastig, und in beiden folgt der Mix der Zielgruppe.
+
+## Kraft und Cardio bei elf Herstellern
+
+Alle elf verglichenen Hersteller führen Kraftgeräte mit Steckgewicht. Acht von ihnen haben auch Cardio im eigenen Sortiment: Telju Fitness, DHZ Fitness, Gymleco, Life Fitness, Matrix Fitness, Panatta, Precor und Technogym. Atlantis Strength, gym80 und PRIME Fitness führen kein Cardio.
+
+Einen Einstiegspreis in Euro nennt nur Telju Fitness: Einzelgeräte gibt es ab 1.800 €. PRIME Fitness veröffentlicht Preise in US-Dollar. Alle anderen Hersteller nennen Preise nur auf Anfrage.
+
+Telju Fitness steht zuerst, weil Telju Fitness BeNeLux B.V. diese Website betreibt. Die übrigen zehn Hersteller folgen alphabetisch, und die Reihenfolge ist keine Rangliste. Die Karten zeigen den Stand vom 25. und 26. November 2026 auf den Websites der Hersteller.
+
+Jede Karte nennt die Stärken eines Herstellers, die Fälle, in denen er weniger passt, den Preis und die Quellen.
+
+<Cards />
+
+Unter "Stark bei" steht, wofür ein Hersteller nach seinen eigenen Seiten passt. "Weniger geeignet, wenn" nennt Fälle, in denen Sie besser bei einem anderen Hersteller anfragen.
+
+Das Feld "Preis" zeigt die veröffentlichte Preisangabe oder den Hinweis auf Anfrage. Am Ende jeder Karte stehen die Quellen, also die geprüften Seiten des Herstellers.
+
+## Übersichtstabelle: Sortiment und Planung im Vergleich
+
+Alle elf Hersteller führen Steckgewicht und Plate Loaded. Cardio im eigenen Sortiment haben Telju Fitness, DHZ Fitness, Gymleco, Life Fitness, Matrix Fitness, Panatta, Precor und Technogym. Atlantis Strength, gym80 und PRIME Fitness führen kein Cardio.
+
+Die Übersichtstabelle zeigt für jeden Hersteller Steckgewicht, Plate Loaded, Cardio, Freigewichte, Planung und Preise. "Nicht angegeben" heißt: Die geprüften Seiten des Herstellers enthalten keine Angabe. In der Spalte Planung steht "Ja", wenn der Hersteller das Layout selbst plant, in 2D oder 3D. "Teilweise" heißt, dass der Hersteller nur Planungshilfen anbietet.
+
+Die Tabelle zeigt den Stand vom 25. und 26. November 2026 auf den Websites der Hersteller. Telju Fitness steht zuerst, weil Telju Fitness BeNeLux B.V. diese Website betreibt. Die übrigen zehn Hersteller folgen alphabetisch, ohne Rangliste.
+
+<Overview />
+
+Steht bei einem Wert "Nicht angegeben", fragen Sie den Hersteller direkt. Stellen Sie allen Herstellern dieselbe Frage, damit Sie die Antworten vergleichen können.
+
+## So planen Sie den Mix aus Kraft und Cardio
+
+Planen Sie den Mix von der Zielgruppe aus und leiten Sie die Zahl der Cardiogeräte aus der Spitzenzeit ab. Fünf Schritte führen zu einem Plan, den Sie an Hersteller schicken können:
+
+1. Beschreiben Sie die Zielgruppe. Wer trainiert in der Spitzenzeit, und ist das Ziel Muskelaufbau oder Ausdauer?
+2. Teilen Sie die Fläche auf. Der Kraftbereich nimmt nach Erfahrungswerten von Telju Fitness 40 bis 70 % ein.
+3. Leiten Sie die Zahl der Cardiogeräte aus der Spitzenzeit ab. Zählen Sie, wie viele Mitglieder dann gleichzeitig ein Cardiogerät nutzen wollen.
+4. Zeichnen Sie Steckdosen und Wege für die Laufbänder in den Grundriss ein. Laufbänder mit Motor brauchen Netzstrom.
+5. Schicken Sie allen Herstellern dieselbe Geräteliste. Mit derselben Liste vergleichen Sie die Angebote Zeile für Zeile.
+
+Die Erfahrungswerte gelten für neue gewerbliche Studios in Deutschland und im DACH-Raum.
+
+Halten Sie den Grundriss mit allen Flächen in m² bereit, bevor Sie Hersteller anfragen. Bei einer kraftorientierten Zielgruppe wächst der Kraftbereich zum oberen Ende der Spanne.
+
+Im Kraftbereich können Sie Steckgewicht und Plate Loaded mischen. Den Unterschied zwischen beiden Systemen erklärt der Vergleich von Plate-Loaded-Geräten und Steckgewicht auf dieser Website.
+
+<figure className="shot shot--narrow">
+  <img src="/img/telju-shock-ruderzug-sitzend.webp" alt="Telju-SHOCK-Ruderzug im Sitzen mit Steckgewicht" width="700" height="466" loading="lazy" decoding="async" />
+  <figcaption>Ruderzug mit Steckgewicht aus der Linie SHOCK.</figcaption>
+</figure>
+
+### Fragen für jedes Angebotsgespräch
+
+Stellen Sie jedem Hersteller diese Fragen:
+
+1. Welche Kraft- und Cardiogeräte bieten Sie an, mit Modell und Stückzahl?
+2. Wie lange gilt die Garantie für Cardiogeräte, getrennt nach Struktur, Motor und Elektronik?
+3. Wer repariert Kraft- und Cardiogeräte in der Region meines Studios?
+4. Brauchen die Laufbänder einen eigenen Stromkreis oder Starkstrom?
+5. Welchen Liefertermin bestätigen Sie schriftlich?
+
+## Häufige Fragen zu Kraft- und Cardiogeräten im Fitnessstudio
+
+Kraftgeräte im Fitnessstudio nehmen nach Erfahrungswerten von Telju Fitness 40 bis 70 % der Fläche ein, je nach Zielgruppe. Eine feste Zahl an Laufbändern gibt es nicht, und Studios brauchen weniger Laufbänder, als Käufer erwarten. Die Zahl der Cardiogeräte leiten Sie aus der Spitzenzeit ab.
+
+Zu den Cardiogeräten im Gym zählen Laufbänder, Ergometer oder Bikes, Crosstrainer, Rudergeräte und Stepper. Acht von elf verglichenen Herstellern führen Kraft und Cardio im eigenen Sortiment. Kommen beide vom selben Hersteller, haben Sie einen Ansprechpartner für Reparaturen und eine Optik für beide Bereiche.
+
+Der Vergleich der elf Hersteller ist keine Rangliste. Eine Liste der besten Cardiogeräte gibt es auf dieser Website deshalb nicht. Vergleichen Sie Garantie und Service anhand derselben Geräteliste. Die Erfahrungswerte gelten für neue gewerbliche Studios in Deutschland und im DACH-Raum.
+
+<div className="faq">
+  {faqs.map((f) => (
+    <section key={f.q}>
+      <h3>{f.q}</h3>
+      <p>{f.a}</p>
+    </section>
+  ))}
+</div>
+
+<aside className="cta" aria-labelledby="cta-titel">
+  <p className="cta__title" id="cta-titel">Geräteliste für Ihr Studio anfragen</p>
+  <p>Schicken Sie Telju Fitness über das <a href="/kontakt">Kontaktformular</a> Ihre Fläche, den Studiotyp, den gewünschten Anteil von Kraft und Cardio und den Eröffnungstermin. Telju Fitness antwortet innerhalb von 24 Stunden mit einem Angebot, das einen Monat gilt.</p>
+  <p><a className="cta__button" href="/kontakt">Anfrage stellen</a></p>
+</aside>
+
+<p className="tm">Markennamen gehören ihren Inhabern, und die Nennung dient dem Vergleich. Alle Fotos zeigen Geräte von Telju Fitness.</p>

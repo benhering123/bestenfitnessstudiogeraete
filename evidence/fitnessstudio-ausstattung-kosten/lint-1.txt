@@ -1,0 +1,38 @@
+
+  DE  |  blog  |  1854 words, 142 sentences, 48 paragraphs
+  Wiener Sachtextformel: 7.4
+  sentences: mean 13.1, spread 4.2, longest 25
+
+  pass  reading level           Wiener Sachtextformel 7.4, cap 9, rewrite above 11
+  pass  sentence length         longest 25 words, cap 25, 0 over
+  pass  length variety          standard deviation 4.2, mean 13.1, longest 25
+  pass  no metronome            12 runs of three near-identical sentence lengths, budget 17
+  pass  banned fillers          0 hits
+  pass  banned words            0 hits
+  pass  banned phrases          0 hits
+  pass  banned structures       0 hits
+  pass  no em dash              0 em dashes, 0 en dashes
+  FAIL  no landing sentence     1 paragraphs end on 4 words or fewer
+  pass  fragment budget         1 fragments, budget 4
+  FAIL  no rule of three        24 three-item lists
+  pass  active voice            0 passive sentences, 0% of the text
+  pass  wh- openers             6 sentences open on a wh- word, 4%
+  note  nominalisation          2.8 per 100 words, cap 2.0
+  pass  noun stacks             0 runs of 3+ stacked nouns
+  pass  formatting              0 curly quotes, 0 emoji or symbols
+  pass  sentence case headings  0 of 14 headings use title case
+
+    landing sentence: Anfrage stellen
+    rule of three: Wo ein Studio in der Spanne landet, hängt von Materialien, Konzept und Zahl der Geräte ab.
+    rule of three: Miete, Personal und Marketing bis zur Eröffnung sind darin nicht enthalten.
+    rule of three: Die drei Spannen enthalten Geräte und Innenausbau, also auch Boden, Licht, Spiegel und Umk
+    rule of three: Miete, Personal und Marketing rechnen Sie getrennt und legen sie Ihrer Bank zusammen mit d
+    rule of three: Das Budget für eine Fitnessstudio-Ausstattung besteht aus sieben Posten: Geräte, Innenausb
+    rule of three: Zu den Geräten zählen Kraftgeräte mit Steckgewicht oder Plate Loaded, Cardiogeräte und Fre
+    rule of three: Der Innenausbau umfasst Boden, Licht, Spiegel und Umkleiden.
+    rule of three: Atlantis Strength, DHZ Fitness, gym80, Gymleco, Life Fitness, Matrix Fitness, Panatta, Pre
+    rule of three: Kürzen Sie die Liste, sinkt der Betrag, und auf der Fläche bleibt mehr Platz für Freigewic
+    rule of three: Fragen Sie jeden Hersteller, ob Farben, Leder oder Logo den Preis ändern.
+
+  FAIL, 2 hard failures
+

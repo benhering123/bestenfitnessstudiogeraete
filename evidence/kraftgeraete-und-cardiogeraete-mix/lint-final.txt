@@ -1,0 +1,37 @@
+
+  DE  |  blog  |  1950 words, 198 sentences, 67 paragraphs
+  Wiener Sachtextformel: 8.5
+  sentences: mean 9.8, spread 4.7, longest 23
+
+  pass  reading level           Wiener Sachtextformel 8.5, cap 9, rewrite above 11
+  pass  sentence length         longest 23 words, cap 25, 0 over
+  pass  length variety          standard deviation 4.7, mean 9.8, longest 23
+  pass  no metronome            20 runs of three near-identical sentence lengths, budget 24
+  pass  banned fillers          0 hits
+  pass  banned words            0 hits
+  pass  banned phrases          0 hits
+  pass  banned structures       0 hits
+  pass  no em dash              0 em dashes, 0 en dashes
+  pass  no landing sentence     0 paragraphs end on 4 words or fewer
+  FAIL  fragment budget         13 fragments, budget 4
+  FAIL  no rule of three        26 three-item lists
+  pass  active voice            0 passive sentences, 0% of the text
+  pass  wh- openers             7 sentences open on a wh- word, 4%
+  pass  nominalisation          0.5 per 100 words, cap 2.0
+  pass  noun stacks             0 runs of 3+ stacked nouns
+  pass  formatting              0 curly quotes, 0 emoji or symbols
+  note  sentence case headings  3 of 20 headings use title case
+
+    rule of three: Zu den Kraftgeräten zählen Geräte mit Steckgewicht, Plate-Loaded-Geräte und Freigewichte.
+    rule of three: Cardiogeräte sind Laufbänder, Ergometer oder Bikes, Crosstrainer, Rudergeräte und Stepper.
+    rule of three: Mitglieder mit dem Ziel Muskelaufbau suchen Krafttraining an Steckgewicht, Plate Loaded un
+    rule of three: Der Studiotyp bestimmt, wie Sie Kraft und Cardio aufteilen.
+    rule of three: Steckgewicht-Blöcke über 200 kg veröffentlichen gym80, Panatta, PRIME Fitness und Technogy
+    rule of three: Cardio im eigenen Sortiment haben Telju Fitness, DHZ Fitness, Gymleco, Life Fitness, Matri
+    rule of three: Atlantis Strength, gym80 und PRIME Fitness führen kein Cardio, und wer dort Kraftgeräte ka
+    rule of three: Bei Cardio führt Telju Fitness Laufbänder, Ergometer, Crosstrainer, Rudergeräte und Stairm
+    rule of three: Telju Fitness liefert Laufbänder, Ergometer, Crosstrainer, Rudergeräte und Stairmaster.
+    rule of three: Ohne Netzstrom laufen bei Telju Fitness das Rudergerät, der Ski-Ergometer, das Airbike und
+
+  FAIL, 2 hard failures
+
