@@ -3,8 +3,7 @@
 import { startTransition, useActionState } from "react";
 
 // Formspree form that receives this site's enquiries.
-// PENDING is a stand-in: the orchestrator fills in the real form ID.
-const FORM_URL = "https://formspree.io/f/PENDING";
+const FORM_URL = "https://formspree.io/f/mnjygjdp";
 
 // Unicode domain in the subject line, so each lead shows its source site.
 const SUBJECT_LINE = "Projektanfrage von bestenfitnessstudiogeräte.de";

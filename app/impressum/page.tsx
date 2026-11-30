@@ -91,7 +91,7 @@ export default function ImpressumPage() {
         <li>
           <div>
             <h2>Redaktionell verantwortlich (§ 18 Abs. 2 MStV)</h2>
-            <p>Ben Heringhaus, Martinus Houttuynhof 67, 2341 PP Oegstgeest, Niederlande</p>
+            <p>Ben Heringhaus, Telju Fitness BeNeLux B.V., Havenkant 2, 4781 AA Moerdijk, Niederlande</p>
           </div>
         </li>
         <li>
