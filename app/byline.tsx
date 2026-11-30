@@ -5,6 +5,11 @@ type BylineProps = {
 
 const fmt = new Intl.DateTimeFormat("de-DE", { day: "numeric", month: "long", year: "numeric" });
 
+/** Formats an ISO date (YYYY-MM-DD) as a German long date, e.g. "30. November 2026". */
+export function fmtDate(date: string): string {
+  return fmt.format(new Date(`${date}T12:00:00Z`));
+}
+
 /** Byline row under every H1: author, date and the short ownership disclosure (UWG §5a(4)). */
 export function Byline({ author, date }: BylineProps) {
   return (
@@ -16,7 +21,7 @@ export function Byline({ author, date }: BylineProps) {
       <div>
         <dt>Stand</dt>
         <dd>
-          <time dateTime={date}>{fmt.format(new Date(`${date}T12:00:00Z`))}</time>
+          <time dateTime={date}>{fmtDate(date)}</time>
         </dd>
       </div>
       <div className="byline__disclosure">

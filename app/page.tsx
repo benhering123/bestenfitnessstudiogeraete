@@ -2,6 +2,9 @@ import Link from "next/link";
 import { Byline } from "./byline";
 import { breadcrumbSchema, jsonLd, organizationSchema } from "@/lib/schema";
 
+// Date this page's content last changed. The byline and the sitemap both read it.
+const UPDATED = "2026-11-26";
+
 const REGISTER = [
   { sheet: "A-01", title: "Geräteliste für ein neues Studio", scope: "Welche Geräte jede Zone braucht." },
   { sheet: "B-01 bis B-05", title: "Vergleiche", scope: "Fünf Gegenüberstellungen von Gerätetypen und Bauweisen." },
@@ -103,7 +106,7 @@ export default function Home() {
       <section className="lead">
         <div className="lead__text">
           <h1>Welche Geräte braucht Ihr Fitnessstudio?</h1>
-          <Byline author="Damian Stal" date="2026-11-25" />
+          <Byline author="Damian Stal" date={UPDATED} />
           <div className="lead__intro">
             <p>
               Sie richten ein neues Studio ein oder bauen ein bestehendes um. Dieses Handbuch geht die

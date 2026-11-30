@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Byline } from "../byline";
+import { Byline, fmtDate } from "../byline";
 import { breadcrumbSchema, jsonLd, organizationSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
@@ -9,6 +9,9 @@ export const metadata: Metadata = {
     "Was mit Ihren Daten passiert, Schritt für Schritt: Aufruf über Vercel, Reichweitenmessung ohne Cookies, Anfrage über Formspree, Ihre Rechte.",
   alternates: { canonical: "/datenschutz" },
 };
+
+// Date this page's content last changed. The byline and the sitemap both read it.
+const UPDATED = "2026-11-27";
 
 // The privacy page follows a visit through the site, one numbered stage per section.
 const routeCss = `
@@ -152,7 +155,7 @@ export default function DatenschutzPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(breadcrumbSchema([{ name: "Startseite", path: "/" }, { name: "Datenschutz", path: "/datenschutz" }])) }} />
       <style>{routeCss}</style>
       <h1>Datenschutz</h1>
-      <Byline author="Redaktion" date="2026-11-26" />
+      <Byline author="Redaktion" date={UPDATED} />
       <p className="route__lead">
         Wir gehen Ihren Besuch hier Schritt für Schritt durch. Bei jedem Schritt sehen Sie, welche Daten
         anfallen. Dazu nennen wir den Dienst, der sie verarbeitet.
@@ -169,7 +172,9 @@ export default function DatenschutzPage() {
           </li>
         ))}
       </ol>
-      <p className="route__stand">Stand: 26. November 2026</p>
+      <p className="route__stand">
+        Stand: <time dateTime={UPDATED}>{fmtDate(UPDATED)}</time>
+      </p>
     </>
   );
 }

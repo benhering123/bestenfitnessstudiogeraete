@@ -11,6 +11,9 @@ export const metadata: Metadata = {
   alternates: { canonical: "/kontakt" },
 };
 
+// Date this page's content last changed. The byline and the sitemap both read it.
+const UPDATED = "2026-11-26";
+
 const STEPS = [
   "Wir lesen Ihre Anfrage mit allen Angaben zu Ihrem Projekt.",
   "Innerhalb von 24 Stunden melden wir uns bei Ihnen, am Telefon unter der Nummer, die Sie angegeben haben.",
@@ -126,7 +129,7 @@ export default function KontaktPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(breadcrumbSchema([{ name: "Startseite", path: "/" }, { name: "Kontakt", path: "/kontakt" }])) }} />
       <style>{sheetCss}</style>
       <h1>Sprechen wir über Ihre Studioplanung</h1>
-      <Byline author="Redaktion" date="2026-11-26" />
+      <Byline author="Redaktion" date={UPDATED} />
 
       <div className="contact-sheet">
         <div>

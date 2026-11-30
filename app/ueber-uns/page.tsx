@@ -24,6 +24,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/ueber-uns" },
 };
 
+// Date this page's content last changed. The byline and the sitemap both read it.
 const UPDATED = "2026-11-26";
 
 function FactList({ items }: { items: Fact[] }) {

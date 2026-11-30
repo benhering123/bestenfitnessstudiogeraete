@@ -9,6 +9,9 @@ export const metadata: Metadata = {
   alternates: { canonical: "/impressum" },
 };
 
+// Date this page's content last changed. The byline and the sitemap both read it.
+const UPDATED = "2026-11-30";
+
 // Legal sheets are laid out as a drawing legend: numbered key on the left, entry on the right.
 const legendCss = `
 .legend { max-width: 52rem; margin: 1rem 0 0; padding: 0; list-style: none; counter-reset: legend; }
@@ -39,7 +42,7 @@ export default function ImpressumPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(breadcrumbSchema([{ name: "Startseite", path: "/" }, { name: "Impressum", path: "/impressum" }])) }} />
       <style>{legendCss}</style>
       <h1>Impressum</h1>
-      <Byline author="Redaktion" date="2026-11-26" />
+      <Byline author="Redaktion" date={UPDATED} />
       <p className="legend__lead">
         Diese Seite nennt die Angaben nach § 5 DDG. Hinter der Website steht Telju Fitness BeNeLux B.V., ein
         Unternehmen, das selbst Studiogeräte baut und verkauft.
